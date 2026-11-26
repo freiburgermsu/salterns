@@ -1,6 +1,6 @@
 # Salterns manuscript: figures and tables, and the scripts that make them
 
-Paths are relative to `salterns/`. Run every Python script with `~/Documents/py_venv/bin/python`. "Original" means the figure in the Google Doc was made by the authors outside this repository and was not regenerated in the 2026 revision.
+Paths are relative to the repository root (the `salterns/` folder of MicrobiomeNotebooks until 2026-11-26). Run every Python script with `~/Documents/py_venv/bin/python`. "Original" means the figure in the Google Doc was made by the authors outside this repository and was not regenerated in the 2026 revision.
 
 The read-survey version behind every read-based number is named in `reassembly_2026/read_survey_current.json`, and all downstream scripts read it.
 
