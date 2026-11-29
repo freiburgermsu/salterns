@@ -15,6 +15,6 @@ This repository was split from the `salterns/` folder of [ModelSEED/MicrobiomeNo
 | Metabolic models, Figure 7, Figure 10 synthesis | `reassembly_2026/modelling_2026/` |
 | Abundance, guild correlations, network (Figures 8, 9, S8, S11) | `correlational/final585/` |
 | Review documents, edit generators and Google Doc tools | `clauded_insights/` |
-| Data deposit (archives on Zenodo; manifest and upload script) | `zenodo/` |
+| Data deposit (Zenodo DOIs 10.5281/zenodo.24571881, .24571883, .24571885; manifest and upload script) | `zenodo/` |
 
-The reads are public in NCBI SRA; Table S4 lists the accessions. The large derived data, including MAGs, assemblies, annotations and read-survey tables, are deposited on Zenodo, as listed in `zenodo/MANIFEST.tsv`. Run Python with the project's virtual environment.
+The reads are public in NCBI SRA; Table S4 lists the accessions. The large derived data, including MAGs, assemblies, annotations and read-survey tables, are on Zenodo in three records: [part 1](https://doi.org/10.5281/zenodo.24571881) (MAGs, assemblies, binning, quality, taxonomy), [part 2](https://doi.org/10.5281/zenodo.24571883) (gene calls, annotations, read surveys, gene profiles, models) and [part 3](https://doi.org/10.5281/zenodo.24571885) (DIAMOND hit tables); `zenodo/MANIFEST.tsv` lists every archive. Run Python with the project's virtual environment.

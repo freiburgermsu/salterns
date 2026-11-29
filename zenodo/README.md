@@ -1,0 +1,107 @@
+# Salterns metagenomes re-analysis (2026): derived data
+
+Derived data of the 2026 re-analysis of 39 shotgun metagenomes from South San Francisco Bay salterns and wetlands: unrestored salterns R1 and R2, restored saltern SF2, reference wetland R2A (each 3 cores × sediment layers D1 and D2 + water), and 3 additional samples of the restored pond R2 (`R2_restored_*`). It supports the manuscript "Substrates and metabolic shifts associated with increased methane emissions in unrestored hypersaline salterns" (TODO: journal, DOI). Version 2026-11.
+
+- **Reads** are not in this deposit. They are public in NCBI SRA: 39 runs under 39 BioProjects (PRJNA365331–PRJNA365363 and PRJNA405998–PRJNA406003). Table S4 of the manuscript ("Table S4 - metagenomes, accessions and re-assembly (2026).xlsx") and `species_clusters_abundance/metagenomes_manifest.tsv` list run, BioSample, BioProject, GOLD and IMG identifiers.
+- **Code** is in https://github.com/ModelSEED/MicrobiomeNotebooks, folder `salterns/`: `reassembly_2026/WORKFLOW.md` (the full workflow, environments, databases and exact commands), `reassembly_2026/README.md`, `FIGURES.md` (which script makes which figure and table), and the READMEs of `read_markers/`, `read_markers_v2/`, `community_ko/`, `community_ko/assembly_based/`, `comparison_rollout/`, `annotation_runs/*` and `modelling_2026/*`. Explicit conda environment specs are in `reassembly_2026/workflow_envs/`.
+- **No data were modified for this deposit.** Every archived file is byte-identical to the file the analyses used (the co-assembly FASTA were re-downloaded from KBase and verified, with the bare contig ids the binning used); `archive_contents.tsv.gz` gives the original path of every member. Only the three MAG tables (`MAGs_*.tsv`) were written for the deposit.
+
+## Files
+
+| Record | Archive | Size | Files | Contents |
+|---|---|---|---|---|
+| 1 | `MAGs_final_1455.tar.zst` | 1.21 GB | 1,456 | The final MAG set: 1,455 MAGs in 585 species clusters = 935 second-pass per-sample MAGs (rollout_per_sample/<sample>__<bin>.fa) + 520 MAGs of the four site co-assemblies that pass the same QC (coassembly/<site>_sediment__<bin>.fa). KEEP rule: CheckM2 >= 50 % complete, < 10 % contaminated and GUNC pass. MAGs_final_1455.tsv = Table S8 per FASTA (species label, species cluster and representative, CheckM2/CheckM1/GUNC, GTDB R232, size/contigs/N50, guilds, abundance) + FASTA md5. |
+| 1 | `MAGs_firstpass_1324.tar.zst` | 1.04 GB | 1,325 | The 1,324 first-pass 2026 MAGs (KBase metaSPAdes/MEGAHIT assemblies, KBase binners, local DAS Tool 1.1.7, KBase CheckM >= 50/<10), one folder per assembly unit (39 samples + 4 co-assemblies), named <bin>.fasta__<unit>.fna. MAGs_firstpass_1324.tsv: QC, GTDB R232, species cluster, FASTA md5. Comparator only. |
+| 1 | `MAGs_original_450.tar.zst` | 414.54 MB | 453 | The 450 original (2020) MAGs: 310 dereplicated + 140 non-dereplicated, as downloaded from KBase ws 77580 and 163264 (kbase_index.tsv: KBase refs and md5). MAGs_original_450.tsv adds CheckM2 1.1.0 and GUNC 1.1.1 for all 450 and GTDB-Tk 2.8.0/R232 and the species cluster for the 310 dereplicated MAGs (the 140 have no R232 run). |
+| 1 | `assemblies_coassembly4.tar.zst` | 2.05 GB | 8 | Final contigs of the four MEGAHIT 1.2.9 site co-assemblies of the sediment cores (R1, R2, R2A, SF2; KBase ws 275645 objects 317, 356, 376, 378), re-downloaded 2026-11-26 from the KBase Blobstore and verified (download md5 = handle md5; contig ids, lengths and md5s = the Assembly object); FASTA headers are the bare contig ids used by binning. <site>.kbase_fetch.json holds the verification record. |
+| 1 | `assemblies_persample39.tar.zst` | 2.80 GB | 234 | Final contigs (SPAdes 3.15.3 default mode, Arm C read preparation, scaffolds >= 1 kb) of the 39 second-pass per-sample assemblies, <sample>/<sample>.contigs.fa, with asm_meta.json, asm_stats.json and the SPAdes params.txt/spades.log/warnings.log. Assembly graphs and intermediate k-mer folders are not included. |
+| 1 | `assemblies_firstpass39.tar.zst` | 2.48 GB | 78 | The 39 first-pass per-sample assemblies (KBase metaSPAdes 3.15.3 on Trimmomatic 0.39 reads, contigs as stored in KBase narrative 275645), re-downloaded read-only on 2026-11-27 and verified against the KBase handle and node md5 and the Assembly object's contig ids, lengths and md5s (logs/<sample>.fetch.log). Comparator for the second pass; the first-pass MAGs (MAGs_firstpass_1324) and binning tables (binning_firstpass_kbase) refer to these contigs. |
+| 1 | `binning_firstpass_kbase.tar.zst` | 70.16 MB | 689 | First-pass binning (43 units): the KBase binners' contig2bin tables, local DAS Tool 1.1.7 outputs (contig2bin, summary, eval, log), the KBase CheckM 1.1.2 tables and selection per unit, the fetch/worker records, and the first-pass pipeline ledger (every KBase job with its parameters and app versions). |
+| 1 | `binning_secondpass.tar.zst` | 514.86 MB | 2,463 | Second-pass binning per sample: DAS Tool 1.1.7 contig-to-bin table, summary, allBins.eval, log and contig lengths; MetaBAT2/MaxBin2/CONCOCT contigs2bin tables and logs (MaxBin2 summary, CONCOCT clustering and coverage table); per-library contig depth tables (jgi_summarize_bam_contig_depths, >= 1 kb and >= 2.5 kb); the KEEP decision per bin (keep/bins.tsv, kept.txt, summary.json); rollout_results/ (bins_all, bins_dropped, mags_kept, samples_summary, REPORT.md); KEEP tables of the co-assembly bins. Bin FASTA files are not included: every bin is reproducible from its contig2bin table and the assembly, and the kept ones are in MAGs_final_1455. R1_A_D1 and SF2_C_D1 binner/depth tables come from the binning test, as in the run. |
+| 1 | `qc_taxonomy_firstpass_original.tar.zst` | 1.68 GB | 77 | GTDB-Tk 2.8.0 / R232 of the 1,324 first-pass MAGs (full output) and of the 310 dereplicated originals; KBase CheckM output of the original MAGs (MAG_QC/checkm). |
+| 1 | `qc_taxonomy_secondpass.tar.zst` | 853.57 MB | 2,937 | QC and taxonomy of the second pass: CheckM2 1.1.0 (quality_report.tsv), GUNC 1.1.1 (proGenomes 2.1 maxCSS tables) and CheckM 1.1.3 (qa.tsv, bin_stats, marker_gene_stats, lineage.ms) of every DAS Tool bin of the 39 samples ('new') and of the first-pass bins of the same units ('old'), and of the 718 co-assembly bins; GTDB-Tk 2.8.0 / R232 classify_wf output (summaries, classify, align MSAs, identify) of the 935 rollout and 520 co-assembly MAGs; CheckM2/GUNC of the 450 originals and the first-pass co-assembly MAGs, and the skani 0.3.2 recovery tables (vs2020/). Protein calls and DIAMOND outputs written internally by CheckM2/GUNC are not included. |
+| 1 | `run_records_poplar.tar.zst` | 1.03 MB | 2,058 | Run records of the second pass on poplar: driver ledger and state, config and the generated task scripts, driver/task logs, per-library read QC counts and BBDuk logs (read_counts.json), read-preparation and SPAdes logs, import manifests of the samples run on the workstation, co-assembly QC script and logs, CoverM run script and logs. |
+| 1 | `run_records_workstation.tar.zst` | 223.24 KB | 816 | Run records of the 15 samples assembled and binned on the workstation (driver ledger, state, configs, task scripts, logs). |
+| 1 | `species_clusters_abundance.tar.zst` | 1.08 MB | 68 | Species clustering and abundance: comparison_rollout/ (mags_three_way.tsv for every MAG of all sets, final_dereplicated.tsv = the 585 species representatives, skani 0.4.0 edges, guild tables, modelling species), comparison of first pass vs originals, abundance_final/ (CoverM 0.7.0 genome mode per sample vs the 585 representatives: counts, covered fraction, mean depth; relative-abundance tables; QC read totals), and the 39-run metagenome manifest (SRA run, BioSample, BioProject, IMG, GOLD). |
+| 2 | `bakta_test9.tar.zst` | 115.64 MB | 309 | Bakta 1.12.0 (DB v6.0 full) test on 9 MAGs with eggNOG-mapper and KOfam on the Bakta CDS, and the grd pre-scan used to choose them (hmmsearch tables, Sec windows, cmscan). |
+| 2 | `community_ko_assembly_based.tar.zst` | 754.59 MB | 2,818 | Assembly-based community KO profile (two-pass KOfam on the 12.06 M genes of the 39 assemblies): per-gene KO calls genes_ko/<s>.tsv.gz (all genes: representative, best KO, passing KOs, marker rescue, contig depth, status, MAG, domain), gene-to-representative tables (meta/genes), pass-1 screen and pass-2 confirmation hit tables and calls, no-threshold supplement, results (ko_by_sample, by status/domain, GE), logs and scripts; the 4 full-database chunks that finished (equivalence check). Not included: chunks/ (deduplicated protein FASTA of genes_prodigal_assemblies39) and the 86 partial chunks of the stopped full run (optional record). |
+| 2 | `dram_species_reps558.tar.zst` | 1.68 GB | 1,175 | DRAM 1.5.0 annotation of the 558 first-pass species representatives: merged annotations.tsv, genes.faa/.fna/.gff, GenBank files, tRNA/rRNA tables, distill (product, metabolism summary, custom salterns distillate, with gene names), inputs (taxonomy, quality), logs. The per-MAG run folders (same content as merged/) and the MAG FASTA copies are not included. |
+| 2 | `genes_prodigal_MAGs.tar.zst` | 2.22 GB | 6,897 | Prodigal 2.6.3 gene calls of the MAG sets used for KOfam: first pass 1,324 (per MAG .faa/.gff/.genes.tsv), rollout 935 (per MAG), the 38 final co-assembly MAGs without first-pass KOfam calls, and the 520 co-assembly MAGs of the final set (concatenated coasm520.faa/.fna/.gff, IDs <MAG>/<contig>_<n>); genes_all tables. |
+| 2 | `genes_prodigal_assemblies39.tar.zst` | 4.72 GB | 117 | Prodigal 2.6.3 (-p meta -g 11) gene calls on all contigs >= 1 kb of the 39 second-pass assemblies: <sample>.faa (protein), .fna (nucleotide), .gff; 12,055,118 genes, IDs <sample>/<contig>_<n>. Input of the read survey DB and of the assembly-based community KO profile. |
+| 2 | `kofam_MAGs_calls.tar.zst` | 1.00 GB | 3,915 | KOfam (2026-10-26 release; HMMER 3.4; DRAM 1.5 call rule) calls of the MAG sets: per-gene best KO and all passing KOs, per-MAG KO counts, marker and no-threshold hits, selenocysteine read-through rescue, guild tables, validation and READMEs (tracks: kofam = the 1,324 first-pass MAGs, which include 482 of the 520 final co-assembly MAGs; kofam_rollout = the 935 rollout MAGs; kofam_coasm38 = the other 38 final co-assembly MAGs). |
+| 2 | `kofam_MAGs_hmmsearch.tar.zst` | 7.59 GB | 678 | Raw hmmsearch tables (tblout + domtblout, gzip) of the three KOfam MAG tracks against all 27,981 KOfam profiles, the Sec read-through search files, hmm_info.tsv (threshold and score type per KO), manifests and logs. The hmmsearch standard output (.out.gz) is not included (same hits as the tables). |
+| 2 | `metabolic_models.tar.zst` | 588.72 MB | 3,087 | Metabolic models of the guild species (ModelSEED templates; cobra JSON, reports, models_summary.tsv), the simulations behind Figures 7 and 10 and Figure S10, the pre-registered annotation comparison (RAST vs KOfam/eggNOG/Bakta) and the alternative annotations of the 57 modelling representatives (annot57: Bakta 1.12.0, eggNOG-mapper 2.1.13, KOfam, Prodigal), RAST service functions and the templates used. |
+| 2 | `read_survey_v1.tar.zst` | 322.39 MB | 1,119 | Read survey v1 (methane-relevant KO panel): per-sample per-read classification tables (results/per_sample/<s>.reads.tsv.gz, <s>.counts.tsv), all result tables, the survey reference DB (db/survey.faa = 137,012 labelled representatives; md5), labelled reference FASTA, cluster tables (refs/clu), panel hmmsearch tables of the assemblies and external sets, re-mapping summaries, hold-out validation sets and grids, metadata, scripts and logs. The DIAMOND database file (.dmnd) is not included (rebuild with diamond makedb from survey.faa). |
+| 2 | `read_survey_v2.tar.zst` | 1.20 GB | 2,679 | Read survey v2 (138-KO methylated-compound panel; the survey used for Figures 1, S4, S6 and Table S1): per-sample per-read classification tables, all contract result tables (per_sample_KO, read_taxonomy, mcrA/CP-lyase/methanol taxonomy, binned/unbinned split, marker genus profile, regression v1->v2), the survey DB FASTA (338,105 representatives; md5), labelled references and cluster tables, taxonomy-transfer hits, panel hmmsearch tables, hold-out validation sets and grids, re-mapping summaries, scripts and logs. Not included: .dmnd files, the taxonomy-transfer reference FASTA refs/tx/r.faa (1.5 GB; KEGG/UniProt + first-pass proteins, listed by id in r.ids), the superseded labelling attempt refs/label_try1. |
+| 3 | `community_ko_full_run_stopped_partial.tar.zst` | 381.16 MB | 180 | OPTIONAL: the 86 partial tblouts and chunk logs of the full all-profile KOfam search of the assembly genes that was stopped on 2026-11-25 (superseded by the two-pass design). |
+| 3 | `read_survey_v1_diamond_hits.tar.zst` | 6.93 GB | 156 | OPTIONAL, regenerable: raw DIAMOND 2.2.8 blastx hit tables (gzip, -k 5) of all 2.08 billion QC reads against the v1 survey DB, per sample and mate, with /usr/bin/time reports. |
+| 3 | `read_survey_v2_diamond_hits_part1.tar.zst` | 10.96 GB | 80 | OPTIONAL, regenerable: raw DIAMOND 2.2.8 blastx hit tables against the v2 survey DB, first 20 samples of the manifest order. |
+| 3 | `read_survey_v2_diamond_hits_part2.tar.zst` | 9.12 GB | 76 | OPTIONAL, regenerable: as part1, the other 19 samples. |
+
+Also deposited as plain files: `README.md` (this file), `MANIFEST.tsv` (per archive: record, size, sha256, md5, number of files, uncompressed size, compression, source paths, description, manuscript use; plus one row per kind of data deliberately not deposited, with the reason), `archive_contents.tsv.gz` (every member of every archive with its size and source path), and the three MAG tables `MAGs_final_1455.tsv`, `MAGs_firstpass_1324.tsv` and `MAGs_original_450.tsv` (also inside the MAG archives).
+
+Records: record 1 (genomes, assemblies, binning, QC, abundance): 12 archives, 10.63 GB; record 2 (genes, annotations, read surveys, community KO profile, models): 10 archives, 20.20 GB; record 3 (OPTIONAL regenerable intermediates): 4 archives, 27.38 GB. Total of records 1 + 2: 30.82 GB; with record 3: 58.21 GB.
+
+## How the files map to the manuscript
+
+| Manuscript item | Archive(s) |
+|---|---|
+| Table S8 (final MAG set) | `MAGs_final_1455` (its TSV is Table S8 per FASTA), `qc_taxonomy_secondpass`, `species_clusters_abundance` |
+| Table S5 (original MAGs, R232) | `MAGs_original_450`, `qc_taxonomy_firstpass_original` |
+| Table S4 (metagenomes, re-assembly) | `species_clusters_abundance/metagenomes_manifest.tsv`, `assemblies_persample39`, `binning_secondpass/rollout_results`, `run_records_poplar` (read counts) |
+| Figure 1, Table S1 (gene panel, read-based) | `read_survey_v2` (`results/per_sample_KO.tsv`, per-read tables) |
+| Figure 1 assembly-based version | `community_ko_assembly_based`, `genes_prodigal_assemblies39` |
+| Figure S4 (methanogen-lineage reads vs metabolites) | `read_survey_v2` (`results/methanogenesis_pathway_archaeal_share.tsv`, `per_sample_KO.tsv`) |
+| Figure S6 (genus profile) | `read_survey_v2` (`results/marker_genus_profile.tsv`), `species_clusters_abundance` |
+| Figures 8, 9, S8, S11; Tables 3, 4, 5, S6, S7 (species abundance, guilds, correlations) | `species_clusters_abundance` (CoverM tables, species representatives, guild tables), `kofam_MAGs_calls` |
+| Figures 7, 10, S10 (metabolic models) | `metabolic_models` |
+| Read-vs-MAG guild comparison (Results text) | `read_survey_v1`, `read_survey_v2` (`results/key_unrestored_cores*.tsv`, `per_guild_read_vs_MAG.tsv`) |
+| Comparison of MAG sets (original / first pass / second pass) | `MAGs_firstpass_1324`, `MAGs_original_450`, `species_clusters_abundance/comparison_rollout`, `qc_taxonomy_*` |
+
+## The data sets
+
+**Second pass ("Arm C rollout"; the final per-sample workflow).** Per sample: BBDuk (BBTools 39.81) adapter/artifact/phiX removal; bbmerge + Tadpole error correction; SPAdes 3.15.3 in default (non-meta) mode, k 33–127, `--only-assembler`; scaffolds ≥ 1 kb = `contigs.fa`. Mapping of every library of the site (bowtie2 2.5.5, samtools 1.25), depth tables (MetaBAT2 2.12.1 `jgi_summarize_bam_contig_depths`), binning with MetaBAT2 2.12.1, MaxBin2 2.2.7 and CONCOCT 1.1.0, refinement with DAS Tool 1.1.7 (diamond, score 0.5, duplicate penalty 0.6, megabin penalty 0.5). QC: CheckM2 1.1.0, GUNC 1.1.1 (proGenomes 2.1), CheckM 1.1.3 (reduced tree, informational). KEEP = CheckM2 ≥ 50 % complete, < 10 % contaminated and GUNC pass. Taxonomy: GTDB-Tk 2.8.0, GTDB R232 (`classify_wf`, `--min_perc_aa 10`).
+
+**Site co-assemblies.** The six sediment cores of each site were co-assembled in KBase (narrative 275645) with MEGAHIT 1.2.9 (meta-large) and binned with site coverage in the 2026 first pass; their 718 DAS Tool bins were re-scored with the second-pass QC, and the 520 that pass KEEP join the final set.
+
+**Final set.** 935 + 520 = 1,455 MAGs, clustered into 585 species (skani 0.4.0, ANI ≥ 95 % and aligned fraction ≥ 50 %, greedy centroids ranked by completeness − 5 × contamination; representative = best MAG of the cluster).
+
+**First pass (comparator).** KBase pipeline (Trimmomatic 0.39, metaSPAdes 3.15.3 / MEGAHIT 1.2.9, KBase MetaBAT2/MaxBin2/CONCOCT, local DAS Tool 1.1.7, KBase CheckM 1.1.2 ≥ 50/< 10): 1,324 MAGs in 558 species clusters.
+
+**Original MAGs (comparator).** The 450 MAGs of the 2020 study (310 dereplicated + 140 non-dereplicated), downloaded from KBase (ws 77580 and 163264), re-scored with CheckM2 + GUNC; the 310 were classified with GTDB-Tk 2.8.0 / R232.
+
+**Annotation.** Prodigal 2.6.3 (`-p meta -g 11`, contigs ≥ 1 kb). KOfam 2026-10-26 release (27,981 profiles; `ko_list` md5 697af5b3b22a919306a1e60f99cec1a6, `profiles.tar.gz` md5 bc68ad2a52ed48812b5496d15c215a7d), HMMER 3.4, DRAM 1.5 call rule (score > KO threshold; best KO = lowest full E-value), selenocysteine read-through rescue for grdA/B/F/H (Infernal 1.1.5 SECIS evidence). DRAM 1.5.0 (Pfam 39.0, dbCAN V11, MEROPS; no UniRef/KEGG Genes) on the 558 first-pass species representatives. Bakta 1.12.0 (DB v6.0 full) and eggNOG-mapper 2.1.13 (eggNOG DB 5.0.2) on 9 test MAGs and on the 57 modelling representatives.
+
+**Abundance.** CoverM 0.7.0 genome mode (minimap2 2.30 `-x sr`), QC reads of each sample against the 585 species representatives, ≥ 95 % identity, ≥ 75 % aligned; counts, covered fraction and mean depth.
+
+**Read surveys.** v1 and v2: DIAMOND 2.2.8 `blastx --mid-sensitive -k 5 -e 1e-3` of all 2,084,152,888 QC reads (each mate separately) against a curated, labelled protein database (KEGG GENES members of the panel KOs, UniProtKB Pfam-family members, salterns proteins of the assemblies and co-assembly MAGs, with decoys; MMseqs2 18.8cc5c clustering), best-hit classification with per-label cut-offs validated on held-out genes, normalisation to genome equivalents from eight ribosomal-protein genes. v2 (138-KO methylated-compound panel; 338,105 representatives) is the survey used in the manuscript; v1 is the earlier methane-gene survey.
+
+**Assembly-based community KO profile.** KOfam on all 12,055,118 genes of the 39 assemblies (9,764,756 distinct proteins) with a two-pass hmmsearch (148 panel + marker profiles, then all profiles on the candidates), which gives the same calls as a full search for these 148 KOs; copies per genome equivalent from contig depth.
+
+**Metabolic models.** ModelSEED-template models (ModelSEEDpy build and MSGapfill; templates GramNeg/GramPos V7 and Archaea V6) of the guild species, RAST annotations; simulations and pathway synthesis behind Figures 7, 10 and S10. See `metabolic_models/models/README.md` and `simulations/README.md` inside the archive.
+
+## File naming
+
+- Samples: `<site>_<core>_<layer>`, e.g. `R1_A_D1` (site R1, core A, sediment layer D1; D2 = deeper layer, H2O = water); restored-pond samples `R2_restored_C_black`, `R2_restored_D_shore`, `R2_restored_H2O`. Co-assemblies: `<site>_sediment`.
+- Second-pass MAGs: `<sample>__<binner>.<bin>[_sub].fa` (e.g. `R1_A_D1__concoct.bin.007.fa`; `_sub` = a bin DAS Tool refined); co-assembly MAGs: `<site>_sediment__<bin>.fa`. Contig names are the SPAdes `NODE_…` names (per-sample) or MEGAHIT `k127_…` ids (co-assemblies). The MAG name is the `MAG` column of Table S8.
+- First-pass MAGs: `<binner>.<bin>.fasta__<unit>.fna`; original MAGs: the KBase Assembly names (`Salt_Pond_MetaG…_DASTool_bins….fna`).
+- Gene IDs: `<sample>|<contig>_<n>` (assemblies) or `<MAG>|<contig>_<n>` (MAGs).
+
+## Formats and decompression
+
+Archives are tar files compressed with zstd 1.5.5 (`.tar.zst`; the level of each is in MANIFEST.tsv). Each archive unpacks into one folder named like the archive.
+
+```
+zstd -dc <archive>.tar.zst | tar -xf -        # or: tar --zstd -xf <archive>.tar.zst  (GNU tar >= 1.31)
+sha256sum -c <(awk -F'\t' 'NR>1 && $5!="" {print $5"  "$1}' MANIFEST.tsv)
+```
+
+FASTA (`.fa`, `.fna`, `.faa`), GFF3, tab-separated tables (`.tsv`, some gzip-compressed), JSON, HMMER `tblout`/`domtblout`, cobra JSON models. Tables with a header line unless the tool's own format has none (DAS Tool contig2bin: contig, bin).
+
+## Not deposited (details in MANIFEST.tsv)
+
+Raw and QC'd reads (public in SRA), BAM files, the read-processing experiments (binning test, Tadpole pilot), public reference databases (GTDB, CheckM/CheckM2, GUNC, KOfam, DRAM, eggNOG, Bakta), conda environments (specs on GitHub), assembler intermediates, bin FASTA files reproducible from the contig2bin tables, tool-internal intermediates and duplicate copies.
+
+## Contact and license
+
+TODO: corresponding author. Data released under CC BY 4.0.

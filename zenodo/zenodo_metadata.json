@@ -1,0 +1,289 @@
+{
+ "metadata": {
+  "title": "Salterns metagenomes re-analysis (2026): MAGs, assemblies, binning, annotations, read surveys and metabolic models",
+  "upload_type": "dataset",
+  "description": "<p>Derived data of the 2026 re-analysis of 39 shotgun metagenomes (JGI proposal 1890; Illumina HiSeq 2500 2x151) from unrestored, restored and reference solar-saltern ponds (South San Francisco Bay; sites R1, R2, R2A, SF2), supporting the manuscript \"Substrates and metabolic shifts associated with increased methane emissions in unrestored hypersaline salterns\" (TODO: final title, journal and DOI).</p><p>Contents: the final set of 1,455 metagenome-assembled genomes (MAGs; 585 species clusters; 935 per-sample second-pass MAGs + 520 site co-assembly MAGs; CheckM2 &ge; 50 % complete, &lt; 10 % contaminated, GUNC pass; GTDB-Tk 2.8.0 / GTDB R232), the 1,324 first-pass 2026 MAGs and the 450 original (2020) MAGs as comparators; final contigs of the 39 per-sample SPAdes 3.15.3 assemblies and the 4 MEGAHIT 1.2.9 site co-assemblies; DAS Tool 1.1.7 binning tables and contig depths; CheckM2, CheckM, GUNC and GTDB-Tk outputs; Prodigal gene calls; KOfam (2026-10-26), DRAM 1.5, Bakta and eggNOG-mapper annotations; CoverM 0.7.0 abundance; two read-based surveys of a methylated-compound / methanogenesis gene panel (per-read classifications, curated reference database, validation); an assembly-based community KO profile; and genome-scale metabolic models with their simulations.</p><p>Raw reads are not included: they are public in NCBI SRA under the 39 BioProjects listed as related identifiers (Table S4 of the manuscript lists runs, BioSamples, GOLD and IMG identifiers). Code: https://github.com/ModelSEED/MicrobiomeNotebooks (folder salterns/). See README.md and MANIFEST.tsv (archive contents, checksums, manuscript mapping).</p><p>TODO: if the deposit is split over several records, state here which record this is and link the others.</p>",
+  "creators": [
+   {
+    "name": "Freiburger, Andrew"
+   }
+  ],
+  "keywords": [
+   "metagenomics",
+   "metagenome-assembled genomes",
+   "MAGs",
+   "salterns",
+   "hypersaline",
+   "methanogenesis",
+   "methane",
+   "methylated compounds",
+   "methylphosphonate",
+   "glycine betaine",
+   "GTDB R232",
+   "KOfam",
+   "genome-scale metabolic models",
+   "ModelSEED",
+   "wetland restoration",
+   "San Francisco Bay"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "2026-11",
+  "language": "eng",
+  "related_identifiers": [
+   {
+    "identifier": "https://github.com/ModelSEED/MicrobiomeNotebooks",
+    "relation": "isSupplementTo",
+    "scheme": "url",
+    "resource_type": "software"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365331",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365332",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365333",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365334",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365335",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365336",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365337",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365338",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365339",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365340",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365341",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365342",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365343",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365344",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365345",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365346",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365347",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365348",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365349",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365350",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365351",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365352",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365353",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365354",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365355",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365356",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365357",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365358",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365359",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365360",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365361",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365362",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA365363",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA405998",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA405999",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA406000",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA406001",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA406002",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA406003",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   },
+   {
+    "identifier": "https://narrative.kbase.us/narrative/275645",
+    "relation": "isDerivedFrom",
+    "scheme": "url",
+    "resource_type": "dataset"
+   }
+  ],
+  "notes": "Archives are tar + zstd (.tar.zst; zstd 1.5.5). Decompress with: zstd -dc <file>.tar.zst | tar -xf -  (or tar --zstd -xf). Checksums (sha256, md5) and file counts are in MANIFEST.tsv. Times in the documentation are US Central."
+ },
+ "_todo": [
+  "Add the remaining creators (names, affiliations, ORCIDs) and Freiburger's affiliation/ORCID before the upload; do not leave placeholder creators (Zenodo rejects them).",
+  "Replace the TODOs in metadata.description (final title, journal, DOI; which record this is and links to the others).",
+  "If the deposit is split over records, set a per-record title suffix (e.g. 'record 1 of 2: genomes') and add isPartOf/hasPart related identifiers once DOIs exist.",
+  "Remove this _todo key before sending the metadata to the Zenodo API."
+ ]
+}

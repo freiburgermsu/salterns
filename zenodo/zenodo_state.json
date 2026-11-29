@@ -1,0 +1,35 @@
+{
+ "1": {
+  "id": 24571881,
+  "bucket": "https://zenodo.org/api/files/4eee4d6c-042b-4626-ab0b-cab670f6c3c2",
+  "html": "https://zenodo.org/deposit/24571881",
+  "published": {
+   "id": 24571881,
+   "doi": "10.5281/zenodo.24571881",
+   "record": "https://zenodo.org/record/24571881",
+   "conceptdoi": "10.5281/zenodo.24571880"
+  }
+ },
+ "2": {
+  "id": 24571883,
+  "bucket": "https://zenodo.org/api/files/28bdea91-d280-4b40-8af6-970f1dd9a70b",
+  "html": "https://zenodo.org/deposit/24571883",
+  "published": {
+   "id": 24571883,
+   "doi": "10.5281/zenodo.24571883",
+   "record": "https://zenodo.org/record/24571883",
+   "conceptdoi": "10.5281/zenodo.24571882"
+  }
+ },
+ "3": {
+  "id": 24571885,
+  "bucket": "https://zenodo.org/api/files/7e3821b2-aef9-4861-a70f-fcd28bc377ba",
+  "html": "https://zenodo.org/deposit/24571885",
+  "published": {
+   "id": 24571885,
+   "doi": "10.5281/zenodo.24571885",
+   "record": "https://zenodo.org/record/24571885",
+   "conceptdoi": "10.5281/zenodo.24571884"
+  }
+ }
+}
