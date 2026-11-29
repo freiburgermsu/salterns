@@ -1,6 +1,6 @@
 """Build gdoc_sync_2026-11-17.json from the 11-03 spec + the Docs API read of 2026-11-19 (revision of 2026-11-17)."""
 import copy, json, sys
-GS = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/clauded_insights/gdoc_sync/"
+GS = "/home/freiburger/Documents/salterns/clauded_insights/gdoc_sync/"
 old = json.load(open(GS + "gdoc_sync_2026-11-03.json"))
 api = json.load(open("raw/read_doc_comments_2026-11-19.json"))["content"]
 body = api["tabs"][0]["documentTab"]["body"]["content"]

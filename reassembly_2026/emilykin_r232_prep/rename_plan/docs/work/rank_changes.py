@@ -1,6 +1,6 @@
 import csv
 from collections import defaultdict, Counter
-P='/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/results/r220_vs_r232_per_mag.tsv'
+P='/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/results/r220_vs_r232_per_mag.tsv'
 ranks=['d','p','c','o','f','g','s']
 ch=defaultdict(lambda: defaultdict(set))
 for r in csv.DictReader(open(P),delimiter='\t'):

@@ -1,7 +1,7 @@
 """Collect gate_scratch/*/result.json into apply_log/gate_results.tsv (one row per written file) and print a step table."""
 import json, csv
 from pathlib import Path
-RP = Path("/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan")
+RP = Path("/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan")
 rows = []; steps = []
 for p in sorted((RP / "gate_scratch").glob("*/result.json")):
     r = json.loads(p.read_text())

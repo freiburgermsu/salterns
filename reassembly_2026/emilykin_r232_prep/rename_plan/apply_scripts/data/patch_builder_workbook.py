@@ -9,7 +9,7 @@ import csv, json, os, sys
 import openpyxl
 csv.field_size_limit(sys.maxsize)
 R = os.path.expanduser("~/Documents/EmilyKin")
-OUT = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scratch/data/builder_workbook_changes.tsv"
+OUT = "/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scratch/data/builder_workbook_changes.tsv"
 RANKS = ["Domain", "Phylum", "Class", "Order", "Family", "Genus", "Species"]
 idmap = json.load(open(f"{R}/mag_iterativeID_old_to_new.json"))
 gt = {r["user_genome"]: r["classification"] for r in csv.DictReader(open(f"{R}/gtdbtk.bac120.summary.tsv", newline=""), delimiter="\t")}

@@ -17,8 +17,8 @@ import gzip, io, json, os, re, subprocess, sys, zipfile, csv
 from collections import defaultdict
 
 REPO = os.path.expanduser('~/Documents/EmilyKin')
-PLAN = '/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan'
-OUT = '/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scratch/verify_ids/critic_rescan'
+PLAN = '/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan'
+OUT = '/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scratch/verify_ids/critic_rescan'
 os.makedirs(OUT, exist_ok=True)
 CAP = 400 * 1024 * 1024
 

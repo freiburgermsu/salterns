@@ -10,7 +10,7 @@ from pathlib import Path
 import pandas as pd
 
 SCRATCH = Path(__file__).resolve().parent
-S = Path("/home/freiburger/Documents/MicrobiomeNotebooks/salterns")
+S = Path("/home/freiburger/Documents/salterns")
 CORR = S / "correlational"
 RAST_DIR = S / "jplfaria" / "Cliff MAGs" / "RASTified_MAG_json"
 BASE_MODELS = CORR / "models"                      # symlink -> cliff_mags/mac/salterns/models

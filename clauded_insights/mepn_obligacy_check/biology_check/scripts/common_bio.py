@@ -2,7 +2,7 @@
 import csv, json, re, sys
 from pathlib import Path
 sys.dont_write_bytecode = True
-S = Path("/home/freiburger/Documents/MicrobiomeNotebooks/salterns")
+S = Path("/home/freiburger/Documents/salterns")
 VB = Path("/tmp/claude-1000/-home-freiburger-Documents-MicrobiomeNotebooks-salterns/a24fbb2e-9d33-5e05-aeea-a07d777ccde7/scratchpad/mepn_verify/verify_bio")
 MEPN_MODELS = S / "models" / "MePn_consumers"
 RAST_DIR = S / "jplfaria" / "Cliff MAGs" / "RASTified_MAG_json"

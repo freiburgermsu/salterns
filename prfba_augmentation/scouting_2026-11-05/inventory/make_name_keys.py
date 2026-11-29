@@ -3,7 +3,7 @@
 import json, os, re, sys
 from pathlib import Path
 import pandas as pd
-S = Path("/home/freiburger/Documents/MicrobiomeNotebooks/salterns")
+S = Path("/home/freiburger/Documents/salterns")
 PAT = re.compile(r"Salt_Pond_MetaG_?(.+?)_MG_DASTool_bins[._](concoct_out|metabat|maxbin)\.(\d+)")
 key = lambda n: (lambda m: f"{m[1]}|{m[2]}|{int(m[3])}" if m else None)(PAT.search(str(n)))
 g = pd.read_csv(S / "correlational/r232/guilds_r232.csv")

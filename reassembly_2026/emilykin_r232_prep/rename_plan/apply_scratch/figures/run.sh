@@ -1,6 +1,6 @@
 #!/bin/bash
 # usage: run.sh <logname> <cmd...>   (cwd = repo root)
-SC=/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scratch/figures
+SC=/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scratch/figures
 name=$1; shift
 cd /home/freiburger/Documents/EmilyKin
 export OMP_NUM_THREADS=24 OPENBLAS_NUM_THREADS=24 MKL_NUM_THREADS=24 NUMEXPR_NUM_THREADS=24 MPLBACKEND=Agg PYTHONDONTWRITEBYTECODE=1

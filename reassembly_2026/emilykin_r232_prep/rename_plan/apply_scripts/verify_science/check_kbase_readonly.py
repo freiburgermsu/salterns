@@ -1,6 +1,6 @@
 """READ-ONLY KBase check: ws 262319 Assemblies carry the R232 name and GTDB lineage metadata (get_object_info3 only)."""
 import json, os, urllib.request, csv
-REPO="/home/freiburger/Documents/EmilyKin"; PREP="/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep"
+REPO="/home/freiburger/Documents/EmilyKin"; PREP="/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep"
 WS="https://kbase.us/services/ws"
 tok=open(os.path.expanduser("~/.kbase/token")).read().strip()
 def rpc(method, params):

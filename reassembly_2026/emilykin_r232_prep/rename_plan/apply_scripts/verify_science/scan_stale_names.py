@@ -2,7 +2,7 @@
 and for the 51 old MAG IDs, printing each hit with context, for manual classification."""
 import csv, re, sys, zipfile, json
 from lxml import etree
-REPO="/home/freiburger/Documents/EmilyKin"; PLAN="/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan"
+REPO="/home/freiburger/Documents/EmilyKin"; PLAN="/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan"
 names=set()
 for r in csv.DictReader(open(f"{PLAN}/data/taxon_name_changes_r220_r232.tsv"),delimiter="\t"):
     if r["r220_name_still_used_in_r232_mag_taxonomy"]=="False" and r["r220_name"]:

@@ -3,7 +3,7 @@
 from the R220 (HEAD) and R232 (repo) GTDB-Tk summaries and cross-checked against docs/table1_plan.tsv."""
 import csv, io, os, subprocess
 R = os.path.expanduser("~/Documents/EmilyKin")
-P = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan"
+P = "/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan"
 gt = {r["user_genome"]: r["classification"] for r in csv.DictReader(open(f"{R}/gtdbtk.bac120.summary.tsv", newline=""), delimiter="\t")}
 h = {r["user_genome"]: r["classification"] for r in csv.DictReader(io.StringIO(subprocess.check_output(
     ["git", "-C", R, "show", "HEAD:gtdbtk.bac120.summary.tsv"]).decode().replace("\r\n", "\n")), delimiter="\t")}

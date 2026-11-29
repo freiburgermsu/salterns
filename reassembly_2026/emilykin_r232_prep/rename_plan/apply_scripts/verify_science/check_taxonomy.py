@@ -9,7 +9,7 @@ import csv, io, json, re, subprocess, sys
 from collections import Counter, defaultdict
 
 REPO = "/home/freiburger/Documents/EmilyKin"
-PREP = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep"
+PREP = "/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep"
 RANKS = ["Domain", "Phylum", "Class", "Order", "Family", "Genus", "Species"]
 PFX = dict(zip(RANKS, ["d__", "p__", "c__", "o__", "f__", "g__", "s__"]))
 

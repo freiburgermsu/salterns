@@ -15,7 +15,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-S = Path("/home/freiburger/Documents/MicrobiomeNotebooks/salterns")
+S = Path("/home/freiburger/Documents/salterns")
 COMMITTED = S / "Table S5 - MAG taxonomy, quality and guilds (GTDB R232).xlsx"
 
 

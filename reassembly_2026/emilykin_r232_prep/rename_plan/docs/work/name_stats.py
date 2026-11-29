@@ -1,6 +1,6 @@
 import csv
 from collections import defaultdict, Counter
-P='/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/results/r220_vs_r232_per_mag.tsv'
+P='/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/results/r220_vs_r232_per_mag.tsv'
 ranks='dpcofgs'
 tot=Counter(); chg=defaultdict(Counter); r232names=Counter()
 rows=list(csv.DictReader(open(P),delimiter='\t'))

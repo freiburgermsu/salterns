@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from docx_track import Doc
 
 U = sys.argv[1]; DATE = sys.argv[2]
-P = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan"
+P = "/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan"
 d = Doc(U, DATE)
 
 D2 = ("GTDB R232 update (2026-11-12), decision D2: renaming MAGs must not change the network. The MAG link is now "

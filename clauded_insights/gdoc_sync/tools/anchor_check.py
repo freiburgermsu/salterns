@@ -2,8 +2,8 @@ import ast, json, re, sys
 from docx import Document
 from docx.oxml.ns import qn
 from lxml import etree
-CI = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/clauded_insights/"
-SAL = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/"
+CI = "/home/freiburger/Documents/salterns/clauded_insights/"
+SAL = "/home/freiburger/Documents/salterns/"
 old = Document(SAL + "Metabolic Manuscript - Google Doc mirror (2026-11-03).docx").paragraphs
 new = Document(SAL + "Metabolic Manuscript - Google Doc mirror (2026-11-17).docx").paragraphs
 def ser(p): return re.sub(r'(<w:(?:ins|del|rPrChange)[^>]*?) w:id="\d+"', r'\1', etree.tostring(p._p).decode())

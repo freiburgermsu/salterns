@@ -15,7 +15,7 @@ sum       : for each reaction, sum the relative abundance of MAGs carrying it, p
             sample; pathway score = union of MAGs carrying ANY pathway reaction
             (avoids double-counting) plus the literal per-reaction sum.
 
-Reaction IDs validated against ../../ModelSEEDDatabase/Objects/Reactions.json.gz.
+Reaction IDs validated against ~/Documents/ModelSEEDDatabase/Objects/Reactions.json.gz.
 Run: ~/Documents/py_venv/bin/python read_abundance_by_reaction.py
 """
 from __future__ import annotations

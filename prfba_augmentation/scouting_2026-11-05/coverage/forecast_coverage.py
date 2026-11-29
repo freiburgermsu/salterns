@@ -26,7 +26,7 @@ import re
 import statistics
 import sys
 
-SAL = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns"
+SAL = "/home/freiburger/Documents/salterns"
 GT = f"{SAL}/MAG_QC/gtdbtk_local_r232/classify"
 GUILDS = f"{SAL}/correlational/r232/guilds_r232.csv"
 PRFBA = "/home/freiburger/Documents/prFBA"

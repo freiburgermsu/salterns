@@ -2,7 +2,7 @@
 import csv, json, os, re, sys, subprocess, collections, io
 csv.field_size_limit(10**9)
 R='/home/freiburger/Documents/EmilyKin'
-PLAN='/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan'
+PLAN='/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan'
 m=json.load(open('ref_map.json')); NEW=m['new']; OLD=m['old']
 BIN_RE=re.compile(r'^(CAN_[1-5]_bin\.\d+|coasm_bin\.\d+)$')
 # all-era MAG IDs

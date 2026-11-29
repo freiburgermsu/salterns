@@ -16,7 +16,7 @@ import pandas as pd  # noqa: E402
 cobra.Configuration().solver = "glpk"
 
 OUT = Path(__file__).resolve().parent
-S = Path("/home/freiburger/Documents/MicrobiomeNotebooks/salterns")
+S = Path("/home/freiburger/Documents/salterns")
 CORR = S / "correlational"
 MEPN_MODELS = S / "models" / "MePn_consumers"                    # analysis(1).ipynb cell 7
 DRAFTS = S / "cliff_mags" / "mac" / "salterns" / "models"       # fliu's pre-gapfill drafts  <id>__.RAST.json

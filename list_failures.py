@@ -25,7 +25,7 @@ from collections import Counter
 from datetime import datetime, timezone
 
 _KBUTILLIB_SRC = os.path.normpath(
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "KBUtilLib", "src")
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "KBUtilLib", "src")
 )
 if os.path.isdir(_KBUTILLIB_SRC) and _KBUTILLIB_SRC not in sys.path:
     sys.path.insert(0, _KBUTILLIB_SRC)

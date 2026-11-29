@@ -6,7 +6,7 @@ from docx_track import Doc, W, fix_settings_track_revisions
 
 U = sys.argv[1]; DATE = sys.argv[2]
 R = os.path.expanduser("~/Documents/EmilyKin")
-P = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan"
+P = "/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan"
 d = Doc(U, DATE)
 
 # ---- para 209 (ppk1 text): genome-level GTDB R232 species (D7)

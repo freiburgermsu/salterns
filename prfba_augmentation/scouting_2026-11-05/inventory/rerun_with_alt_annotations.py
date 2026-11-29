@@ -38,7 +38,7 @@ from pathlib import Path
 
 sys.dont_write_bytecode = True                         # never write __pycache__ into the repo
 
-SALTERNS = Path("/home/freiburger/Documents/MicrobiomeNotebooks/salterns")
+SALTERNS = Path("/home/freiburger/Documents/salterns")
 R232 = SALTERNS / "correlational/r232"
 ORIG_RAST = SALTERNS / "jplfaria/Cliff MAGs/RASTified_MAG_json"
 HOME = Path.home() / "Documents"

@@ -82,7 +82,7 @@ from datetime import datetime, timezone
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOCAL = os.path.join(HERE, "local")
 WORK = os.path.join(HERE, "work")                      # large local intermediates (git-ignored)
-_KBUTILLIB_SRC = os.path.normpath(os.path.join(HERE, "..", "..", "..", "KBUtilLib", "src"))
+_KBUTILLIB_SRC = os.path.normpath(os.path.join(HERE, "..", "..", "KBUtilLib", "src"))
 if os.path.isdir(_KBUTILLIB_SRC) and _KBUTILLIB_SRC not in sys.path:
     sys.path.insert(0, _KBUTILLIB_SRC)
 

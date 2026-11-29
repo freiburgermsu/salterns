@@ -11,7 +11,7 @@ Outputs in rename_plan/data/:
 """
 import collections, csv, json, os, re
 csv.field_size_limit(1 << 30)
-D = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/data"
+D = "/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/data"
 S = os.path.join(D, "scan")
 def rd(n): return list(csv.DictReader(open(os.path.join(S, n)), delimiter="\t"))
 _cw = csv.DictWriter.writerows

@@ -6,7 +6,7 @@
 #   poplar annot57/logs/*, driver.log, monitor.log, fasta.md5 -> annotations/logs/
 # md5: computed on poplar (find -type f | md5sum), path-mapped, then md5sum -c here.
 set -euo pipefail
-A=/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/modelling_2026/annotations
+A=/home/freiburger/Documents/salterns/reassembly_2026/modelling_2026/annotations
 W=/scratch1/afreiburger/salterns_2026/annot57
 SSH="ssh -o BatchMode=yes"
 cd $A

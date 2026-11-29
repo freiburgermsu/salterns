@@ -1,7 +1,7 @@
 #!/bin/bash
 # Re-runnable: copy the TF build outputs back (md5-checked) into ../annotation_comparison/{runs,tf_logs,tf_env}.
 set -euo pipefail
-M26=/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/modelling_2026
+M26=/home/freiburger/Documents/salterns/reassembly_2026/modelling_2026
 RUN=tf_runs/salterns_modelling
 AC=$M26/annotation_comparison
 mkdir -p $AC/runs $AC/tf_logs $AC/tf_env

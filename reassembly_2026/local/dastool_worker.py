@@ -22,7 +22,7 @@ from datetime import datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-KBUTILLIB = os.path.normpath(os.path.join(HERE, "..", "..", "..", "..", "KBUtilLib", "src"))
+KBUTILLIB = os.path.normpath(os.path.join(HERE, "..", "..", "..", "KBUtilLib", "src"))
 if os.path.isdir(KBUTILLIB):
     sys.path.insert(0, KBUTILLIB)
 DASTOOL_BIN = os.path.expanduser("~/Documents/dastool_env/env/bin")

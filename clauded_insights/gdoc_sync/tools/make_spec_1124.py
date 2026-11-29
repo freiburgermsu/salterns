@@ -7,7 +7,7 @@
     by A. Freiburger; the review's identical P37 edit is marked in_doc_since 2026-11-24 and skipped on this mirror.
 Usage: python make_spec_1124.py <read_doc JSON with comments> <out spec>"""
 import copy, json, sys
-GS = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/clauded_insights/gdoc_sync/"
+GS = "/home/freiburger/Documents/salterns/clauded_insights/gdoc_sync/"
 old = json.load(open(GS + "gdoc_sync_2026-11-20.json"))
 d = json.load(open(sys.argv[1])); api = d["content"] if "content" in d else d
 body = api["tabs"][0]["documentTab"]["body"]["content"]

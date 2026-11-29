@@ -1,6 +1,6 @@
 import csv, json, sys, subprocess
 R='/home/freiburger/Documents/EmilyKin'
-P='/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep'
+P='/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep'
 sim={}
 for r in csv.DictReader(open(f'{P}/results/iterativeid_simulation_r232.tsv'),delimiter='\t'):
     sim[r['MAG']]=r

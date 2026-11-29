@@ -1,6 +1,6 @@
 import csv, hashlib, os, collections
 R='/home/freiburger/Documents/EmilyKin'
-A='/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_log'
+A='/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_log'
 rows=list(csv.DictReader(open(f'{A}/asv_md5_before.tsv'),delimiter='\t'))
 print(collections.Counter(r['asv_keyed'] for r in rows))
 print(collections.Counter(r['action'] for r in rows).most_common(20))

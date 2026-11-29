@@ -1,7 +1,7 @@
 #!/bin/bash
 # Runs validate_build.py for the three test MAGs on both template arms (6 processes, 2 Gurobi threads each).
 cd "$(dirname "$0")"
-G="/home/freiburger/Documents/MicrobiomeNotebooks/salterns/jplfaria/Cliff MAGs/RASTified_MAG_json"
+G="/home/freiburger/Documents/salterns/jplfaria/Cliff MAGs/RASTified_MAG_json"
 PY=/home/freiburger/Documents/py_venv/bin/python
 declare -A GEN=( [Roseovarius_R2BD2_mb38]="Salt_Pond_MetaG_R2_B_D2_MG_DASTool_bins_metabat.38.contigs__.RAST.json gramneg"
                  [BM714_R1AD1_mb51]="Salt_Pond_MetaG_R1_A_D1_MG_DASTool_bins.metabat.51.contigs__.RAST.json grampos"

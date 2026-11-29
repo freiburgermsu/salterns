@@ -226,8 +226,8 @@ def _(cobra, mepe, os, tqdm):
 @app.cell
 def _(media):
     from modelseedpy.biochem import from_local
-    # msdb = from_local("../../../shared/code/ModelSEEDDatabase")
-    msdb = from_local("../../../ModelSEEDDatabase")
+    # msdb = from_local("../../shared/code/ModelSEEDDatabase")
+    msdb = from_local("../../ModelSEEDDatabase")
 
     for cpd in media:
         print(msdb.compounds.get_by_id(cpd.split("_")[1]).name, "\t", cpd.id)

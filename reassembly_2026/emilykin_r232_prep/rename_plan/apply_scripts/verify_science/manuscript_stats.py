@@ -1,7 +1,7 @@
 """Recompute manuscript taxonomy numbers from the R232 GTDB-Tk summary and repo tables (independent)."""
 import csv, json, io, subprocess, re
 from collections import Counter
-REPO="/home/freiburger/Documents/EmilyKin"; PREP="/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep"
+REPO="/home/freiburger/Documents/EmilyKin"; PREP="/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep"
 S={r["user_genome"]:r for r in csv.DictReader(open(f"{PREP}/results/gtdbtk.r232.summary.tsv"),delimiter="\t")}
 def lin(s): return {t[:3]:t[3:] for t in s.split(";")}
 L={b:lin(r["classification"]) for b,r in S.items()}

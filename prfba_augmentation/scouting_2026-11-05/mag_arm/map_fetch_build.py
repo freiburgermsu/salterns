@@ -34,7 +34,7 @@ import prefetch_gene_families as PF   # noqa: E402
 import build_synthetic_genomes as BSG  # noqa: E402  (inserts codiffusion_bioreactor on sys.path)
 
 ACC_MAP = f"{PRFBA}/reference_maps/gtdb_r226_acc_to_bvbrc.tsv.gz"
-RAST_DIR = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/jplfaria/Cliff MAGs/RASTified_MAG_json"
+RAST_DIR = "/home/freiburger/Documents/salterns/jplfaria/Cliff MAGs/RASTified_MAG_json"
 UA = "Mozilla/5.0 prFBA"
 
 # ---- marker genes (RAST / BV-BRC product-name patterns, lower-case). The first five reuse

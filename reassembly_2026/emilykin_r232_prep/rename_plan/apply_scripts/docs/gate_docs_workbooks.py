@@ -7,7 +7,7 @@ import csv, json, os, re, sys, zipfile
 import openpyxl
 csv.field_size_limit(sys.maxsize)
 R = os.path.expanduser("~/Documents/EmilyKin")
-P = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan"
+P = "/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan"
 FILES = ["MAG_target_gene_filled_UPDATED (1)", "cladeexcel", "abundance and coverage (1)"]
 idmap = json.load(open(f"{R}/mag_iterativeID_old_to_new.json"))
 ch = list(csv.DictReader(open(f"{P}/apply_scratch/docs/workbook_changes.tsv"), delimiter="\t"))

@@ -6,7 +6,7 @@ write call / an output-path variable). Writes scan/generators.tsv (file, writers
 import collections, csv, os, re, subprocess
 
 EK = os.path.expanduser("~/Documents/EmilyKin")
-SCAN = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/data/scan"
+SCAN = "/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/data/scan"
 files = [r["file"] for r in csv.DictReader(open(os.path.join(SCAN, "files_raw.tsv")), delimiter="\t")]
 # basenames to search; too-generic names (summary.json, README.md ...) are still searched but flagged
 base = collections.defaultdict(list)

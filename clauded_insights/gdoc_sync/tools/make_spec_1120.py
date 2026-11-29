@@ -3,7 +3,7 @@
 Usage: python make_spec_1120.py <read_doc JSON> <out spec>"""
 import copy, json, sys
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
-GS = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/clauded_insights/gdoc_sync/"
+GS = "/home/freiburger/Documents/salterns/clauded_insights/gdoc_sync/"
 old = json.load(open(GS + "gdoc_sync_2026-11-17.json"))
 d = json.load(open(sys.argv[1])); api = d["content"] if "content" in d else d
 body = api["tabs"][0]["documentTab"]["body"]["content"]

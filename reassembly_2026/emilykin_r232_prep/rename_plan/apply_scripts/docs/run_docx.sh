@@ -5,8 +5,8 @@
 set -euo pipefail
 NAME="$1"; SCRIPT="$2"; TAG="$3"
 R=$HOME/Documents/EmilyKin
-S=/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scratch/docs
-A=/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scripts/docs
+S=/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scratch/docs
+A=/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scripts/docs
 SK=/home/freiburger/.claude/skills/synced/49be370f-b8a1-4df3-8125-e9d4302adaab_67b17de6-c8a0-459f-85ef-8dd13a27989a/docx/scripts
 PY=$HOME/Documents/py_venv/bin/python
 STEM="${NAME%.docx}"

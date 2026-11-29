@@ -5,7 +5,7 @@ Targets narrative https://narrative.kbase.us/narrative/155805 (workspace 155805,
 cliff_bueno's Salt Pond narrative) and pulls every KBaseGenomes.Genome whose
 latest version was saved within the last --days days (default 14).
 
-Uses KBUtilLib (../../KBUtilLib) for all KBase access: KBGenomeUtils gives the
+Uses KBUtilLib (../KBUtilLib) for all KBase access: KBGenomeUtils gives the
 Workspace client, ref-path object retrieval, and Blobstore/Shock downloads.
 
 For each genome three artifacts are written:
@@ -40,7 +40,7 @@ from datetime import datetime, timedelta, timezone
 # KBUtilLib is used from its checkout rather than site-packages (it is not
 # installed into the venv); keep the repo-relative path working from anywhere.
 _KBUTILLIB_SRC = os.path.normpath(
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "KBUtilLib", "src")
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "KBUtilLib", "src")
 )
 if os.path.isdir(_KBUTILLIB_SRC) and _KBUTILLIB_SRC not in sys.path:
     sys.path.insert(0, _KBUTILLIB_SRC)

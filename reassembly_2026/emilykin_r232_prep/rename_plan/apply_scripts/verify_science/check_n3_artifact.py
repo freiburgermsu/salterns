@@ -2,8 +2,8 @@
 skani search (same DB, --min-af 0, no -n) with the Table S6 rule. Input: apply_scratch/verify_science/skani_lowaf_non/all_hits.tsv."""
 import csv, os, re, gzip
 from collections import Counter
-V="/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scratch/verify_science"
-REPO="/home/freiburger/Documents/EmilyKin"; P="/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep"
+V="/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scratch/verify_science"
+REPO="/home/freiburger/Documents/EmilyKin"; P="/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep"
 tax={}
 for l in gzip.open(f"{P}/gtdb_downloads/r232/bac120_taxonomy_r232.tsv.gz","rt"):
     a,t=l.rstrip("\n").split("\t"); tax[a[3:]]=t

@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Writes rename_plan/data/regeneration_order.tsv (the ordered plan, machine-readable)."""
 import csv, os
-D = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/data"
+D = "/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/data"
 P = "rename_plan/data/"
 S = [
  # step, phase, action/script, inputs, outputs, data not in repo?, runtime, depends_on, notes

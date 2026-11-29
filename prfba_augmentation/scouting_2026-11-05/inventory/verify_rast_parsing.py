@@ -22,7 +22,7 @@ from pathlib import Path
 
 import pandas as pd
 
-S = Path("/home/freiburger/Documents/MicrobiomeNotebooks/salterns")
+S = Path("/home/freiburger/Documents/salterns")
 RAST = S / "jplfaria/Cliff MAGs/RASTified_MAG_json"
 GENES = {   # verbatim from correlational/r232/rerun_correlational_r232.py lines 52-60
     "phnJ": r"c-p lyase|ec 4\.7\.1\.1\b",

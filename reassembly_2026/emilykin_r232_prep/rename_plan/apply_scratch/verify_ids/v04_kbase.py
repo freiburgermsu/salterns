@@ -24,7 +24,7 @@ data=rpc("Workspace.get_objects2",[{"objects":refs}])[0]["data"]
 objid2bin={}; bad=[]; lin_bad=0
 import csv
 lin={}
-for r in csv.DictReader(open('/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/results/gtdbtk.r232.summary.tsv'),delimiter='\t'): lin[r['user_genome']]=r['classification']
+for r in csv.DictReader(open('/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/results/gtdbtk.r232.summary.tsv'),delimiter='\t'): lin[r['user_genome']]=r['classification']
 for d in data:
     info=d['info']; b=d['data'].get('assembly_id')
     objid2bin[info[0]]=b

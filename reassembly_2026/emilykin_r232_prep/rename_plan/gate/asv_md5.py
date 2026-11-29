@@ -3,7 +3,7 @@ Rows: every files_plan.tsv row whose action starts with 'leave', plus core ASV f
 (not listed in files_plan.tsv because it only lists files that contain an old ID)."""
 import csv, glob, hashlib, os, subprocess, sys
 REPO = os.path.expanduser("~/Documents/EmilyKin")
-RP = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan"
+RP = "/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan"
 OUT = f"{RP}/apply_log/asv_md5_before.tsv"
 tracked = set(subprocess.run(["git", "-C", REPO, "ls-files", "-z"], capture_output=True, check=True).stdout.decode().split("\0"))
 plan = list(csv.DictReader(open(f"{RP}/data/files_plan.tsv"), delimiter="\t"))

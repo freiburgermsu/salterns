@@ -1,6 +1,6 @@
 """Independent check of Table S7 / guild CSV: tier rules on R220 vs R232 names; HEAD vs working tree."""
 import csv, io, re, subprocess, json
-REPO="/home/freiburger/Documents/EmilyKin"; PREP="/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep"
+REPO="/home/freiburger/Documents/EmilyKin"; PREP="/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep"
 def lin(s):
     d={}
     for t in s.split(";"):

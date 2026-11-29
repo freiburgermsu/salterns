@@ -1,6 +1,6 @@
 """Boundary-aware scan of text files for: 51 old MAG IDs (with bin), R220-only GTDB names, release strings."""
 import csv, re, sys, json
-P="/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan"
+P="/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan"
 idm=list(csv.DictReader(open(f"{P}/docs/id_change_map.tsv"),delimiter="\t"))
 tx=list(csv.DictReader(open(f"{P}/data/taxon_name_changes_r220_r232.tsv"),delimiter="\t"))
 r220only=sorted({r["r220_name"] for r in tx if r["r220_name_still_used_in_r232_mag_taxonomy"]=="False" and r["r220_name"]})

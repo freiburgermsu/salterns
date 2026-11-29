@@ -5,7 +5,7 @@ import csv, json, re, sys
 from collections import Counter, defaultdict
 import openpyxl
 EK='/home/freiburger/Documents/EmilyKin/'
-RES='/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/results/'
+RES='/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/results/'
 H=json.load(open('id_history.json'))
 ERAS={'HEAD':H['head']}
 for c in ['ffe668c','6a04588','924fa18']:

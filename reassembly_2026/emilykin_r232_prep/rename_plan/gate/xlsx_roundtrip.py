@@ -8,7 +8,7 @@ import io, json, sys, zipfile, warnings
 from pathlib import Path
 import openpyxl
 warnings.filterwarnings("ignore")
-RP = Path("/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan")
+RP = Path("/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan")
 WT = RP / "head_worktree"
 OUT = RP / "gate_scratch" / "D6_xlsx_roundtrip"
 OUT.mkdir(parents=True, exist_ok=True)

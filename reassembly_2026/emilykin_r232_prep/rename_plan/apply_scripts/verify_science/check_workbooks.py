@@ -1,7 +1,7 @@
 """Workbook taxonomy / ID cells vs R232 by bin (read-only, openpyxl)."""
 import csv, json, re, sys
 import openpyxl
-REPO="/home/freiburger/Documents/EmilyKin"; PREP="/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep"
+REPO="/home/freiburger/Documents/EmilyKin"; PREP="/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep"
 S={r["user_genome"]:r for r in csv.DictReader(open(f"{PREP}/results/gtdbtk.r232.summary.tsv"),delimiter="\t")}
 L={b:{t[:3]:t[3:] for t in r["classification"].split(";")} for b,r in S.items()}
 ID={b:v["new_id"] for b,v in json.load(open(f"{REPO}/mag_iterativeID_r220_to_r232.json")).items()}

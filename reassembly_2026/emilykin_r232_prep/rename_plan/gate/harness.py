@@ -20,7 +20,7 @@ Nothing here writes to ~/Documents/EmilyKin.
 import argparse, csv, difflib, hashlib, io, json, math, os, re, shutil, subprocess, sys, time, zipfile
 from pathlib import Path
 
-RP = Path("/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan")
+RP = Path("/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan")
 WT = RP / "head_worktree"
 MAIN = Path.home() / "Documents" / "EmilyKin"
 SCR = RP / "gate_scratch"

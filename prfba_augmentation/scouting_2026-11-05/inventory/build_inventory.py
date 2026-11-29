@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Writes inventory.json + inventory.csv: every salterns R232 analysis, whether it depends on MAG gene content, and
 how to point it at another annotation source. Line numbers refer to the working tree on 2026-11-04 (branch
-clauded-insights-figure7). Paths are relative to /home/freiburger/Documents/MicrobiomeNotebooks/salterns unless absolute.
+clauded-insights-figure7). Paths are relative to /home/freiburger/Documents/salterns unless absolute.
 """
 import json
 from pathlib import Path

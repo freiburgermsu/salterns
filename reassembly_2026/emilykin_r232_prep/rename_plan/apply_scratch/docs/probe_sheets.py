@@ -1,7 +1,7 @@
 import openpyxl
 from collections import Counter
 R="/home/freiburger/Documents/EmilyKin"
-B="/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scratch/data/backups/MAG_target_gene_filled.HEAD.xlsx"
+B="/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scratch/data/backups/MAG_target_gene_filled.HEAD.xlsx"
 sub=openpyxl.load_workbook(f"{R}/MAG_target_gene_filled_UPDATED (1).xlsx")
 bh=openpyxl.load_workbook(B)
 for sh in sub.sheetnames:

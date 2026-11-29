@@ -22,7 +22,7 @@ import collections, csv, gzip, io, json, os, re, subprocess, sys, zipfile
 
 csv.field_size_limit(1 << 30)
 EK = os.path.expanduser("~/Documents/EmilyKin")
-OUT = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/data"
+OUT = "/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/data"
 SCAN = os.path.join(OUT, "scan"); os.makedirs(SCAN, exist_ok=True)
 RANKS = ["Domain", "Phylum", "Class", "Order", "Family", "Genus", "Species"]
 PFX = dict(zip(RANKS, ["d__", "p__", "c__", "o__", "f__", "g__", "s__"]))

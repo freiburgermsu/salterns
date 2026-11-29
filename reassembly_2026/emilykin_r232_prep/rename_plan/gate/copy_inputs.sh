@@ -2,7 +2,7 @@
 # copy untracked input files (not symlinks) from the main repo into the HEAD worktree; log each one.
 # usage: copy_inputs.sh REASON RELPATH...
 set -euo pipefail
-RP=/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan
+RP=/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan
 WT=$RP/head_worktree; MAIN=$HOME/Documents/EmilyKin; LST=$RP/gate_scratch/copied_inputs.tsv
 reason=$1; shift
 [ -f "$LST" ] || printf "# relpath\tbytes\tmd5\treason\n" > "$LST"

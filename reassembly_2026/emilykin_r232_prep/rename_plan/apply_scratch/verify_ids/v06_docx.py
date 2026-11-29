@@ -17,8 +17,8 @@ def tables(x):
         out.append(rows)
     return out
 if __name__=='__main__':
-    m=json.load(open('/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scratch/verify_ids/ref_map.json'));NEW=m['new'];OLD=m['old']
-    sets=json.load(open('/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scratch/verify_ids/id_sets.json'))
+    m=json.load(open('/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scratch/verify_ids/ref_map.json'));NEW=m['new'];OLD=m['old']
+    sets=json.load(open('/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan/apply_scratch/verify_ids/id_sets.json'))
     binrx=re.compile(r'(CAN_[1-5]_bin\.\d+|coasm_bin\.\d+)')
     for f in sys.argv[1:]:
         x=accepted_paras(f)

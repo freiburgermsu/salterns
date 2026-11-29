@@ -18,7 +18,7 @@ import collections, csv, json, os, re, sys, importlib.util
 sys.dont_write_bytecode = True
 
 EK = os.path.expanduser("~/Documents/EmilyKin")
-PREP = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep"
+PREP = "/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep"
 OUT = os.path.join(PREP, "rename_plan", "data")
 RANKS = ["Domain", "Phylum", "Class", "Order", "Family", "Genus", "Species"]
 log_lines = []

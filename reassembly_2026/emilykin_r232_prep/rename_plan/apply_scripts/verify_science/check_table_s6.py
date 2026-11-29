@@ -9,7 +9,7 @@ import csv, gzip, io, os, re, subprocess
 from collections import Counter
 
 REPO = "/home/freiburger/Documents/EmilyKin"
-PREP = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep"
+PREP = "/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep"
 SK = f"{REPO}/reprocess_291/skani_novelty_r232/mag_vs_gtdb_r232_skani.tsv"
 
 tax = {}

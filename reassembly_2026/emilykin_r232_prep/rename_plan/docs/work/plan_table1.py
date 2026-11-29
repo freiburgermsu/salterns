@@ -1,6 +1,6 @@
 import json, csv, re
 EK='/home/freiburger/Documents/EmilyKin/'
-RES='/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/results/'
+RES='/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/results/'
 H=json.load(open('id_history.json'))
 R220={r['user_genome']:r['classification'] for r in csv.DictReader(open(EK+'gtdbtk.bac120.summary.tsv'),delimiter='\t')}
 R232={r['user_genome']:r['classification'] for r in csv.DictReader(open(RES+'gtdbtk.r232.summary.tsv'),delimiter='\t')}

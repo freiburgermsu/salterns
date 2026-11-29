@@ -4,7 +4,7 @@ image) to MAG bins through the map eras, then to the R232 ID.  Era priority: the
 import csv, json, subprocess, io, os
 import openpyxl
 R = os.path.expanduser("~/Documents/EmilyKin")
-P = "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/emilykin_r232_prep/rename_plan"
+P = "/home/freiburger/Documents/salterns/reassembly_2026/emilykin_r232_prep/rename_plan"
 LAB = {
  "Complete": "Ca_Accumulibacter.6 Thauera.34 Ancalomicrobiaceae.1_m Ca_Accumulibacter.8 Ca_Competibacter.49 Accumulibacter.2_m Ca_Competibacter.26 alphaI_cluster.1 Giesbergeria.1_m Azospira.3 Gammaproteobacteria.1_m Zoogloea.11 Ca_Competibacter.32",
  "N2O sink": "Ca_Accumulibacter.23 Azonexus.12 Terrimonas.22 Ca_Leptovillus.11 Thermoanaerobaculia.1_m Ignavibacteria.21 Desulfobacillus.1_m Terrimonas.3 Azonexus.1_m Ca_Sarcinithrix.2 Accumulibacter.1_m Anaerolineae.2 Flavobacteriales.7 Rhodothermaceae.1 Thermoanaerobaculia.2_m",

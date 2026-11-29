@@ -1,7 +1,7 @@
 #!/bin/bash
 # Re-runnable: push code + inputs to TF (~/tf_runs/salterns_modelling), checked by md5.
 set -euo pipefail
-M26=/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/modelling_2026
+M26=/home/freiburger/Documents/salterns/reassembly_2026/modelling_2026
 RUN=tf_runs/salterns_modelling
 ssh TF "mkdir -p ~/$RUN/inputs/templates ~/$RUN/inputs/evidence ~/$RUN/code ~/$RUN/out ~/$RUN/logs"
 rsync -a $M26/templates/{GramNegModelTemplateV7,GramPosModelTemplateV7,ArchaeaTemplateV6,Core-V6}.json TF:$RUN/inputs/templates/
