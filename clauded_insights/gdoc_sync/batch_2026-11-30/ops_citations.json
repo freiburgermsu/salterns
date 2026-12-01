@@ -1,0 +1,240 @@
+[
+ {
+  "key": "kegg",
+  "anchor": "we compiled a panel of 138 KEGG orthologs",
+  "kind": "insert_before",
+  "old": " and the literature (49, 50)",
+  "new": " (103)"
+ },
+ {
+  "key": "kofam31",
+  "anchor": "we compiled a panel of 138 KEGG orthologs",
+  "kind": "insert_before",
+  "old": " assigns to unrelated functions",
+  "new": " (104)"
+ },
+ {
+  "key": "kbase",
+  "anchor": "To test whether the original assemblies and bins limited these analyses",
+  "kind": "insert_before",
+  "old": ", reads were trimmed with Trimmomatic",
+  "new": " (51)"
+ },
+ {
+  "key": "trimmomatic",
+  "anchor": "To test whether the original assemblies and bins limited these analyses",
+  "kind": "insert_before",
+  "old": " (ILLUMINACLIP",
+  "new": " (105)"
+ },
+ {
+  "key": "metaspades",
+  "anchor": "To test whether the original assemblies and bins limited these analyses",
+  "kind": "insert_before",
+  "old": " (k = 33–127; contigs ≥ 1 kb)",
+  "new": " (106)"
+ },
+ {
+  "key": "megahit",
+  "anchor": "To test whether the original assemblies and bins limited these analyses",
+  "kind": "insert_before",
+  "old": ". Contigs were binned with",
+  "new": " (46)"
+ },
+ {
+  "key": "metabat2",
+  "anchor": "To test whether the original assemblies and bins limited these analyses",
+  "kind": "insert_before",
+  "old": ", MaxBin2 v2.2.4 and CONCOCT",
+  "new": " (107)"
+ },
+ {
+  "key": "maxbin2",
+  "anchor": "To test whether the original assemblies and bins limited these analyses",
+  "kind": "insert_before",
+  "old": " and CONCOCT v1.1 using",
+  "new": " (108)"
+ },
+ {
+  "key": "concoct",
+  "anchor": "To test whether the original assemblies and bins limited these analyses",
+  "kind": "insert_before",
+  "old": " using the coverage of every library",
+  "new": " (109)"
+ },
+ {
+  "key": "dastool",
+  "anchor": "To test whether the original assemblies and bins limited these analyses",
+  "kind": "insert_before",
+  "old": "; bins were assessed with CheckM v1.1.2",
+  "new": " (110)"
+ },
+ {
+  "key": "checkm",
+  "anchor": "To test whether the original assemblies and bins limited these analyses",
+  "kind": "insert_before",
+  "old": " (lineage workflow, reduced tree); and bins",
+  "new": " (67)"
+ },
+ {
+  "key": "gtdbtk",
+  "anchor": "To test whether the original assemblies and bins limited these analyses",
+  "kind": "insert_before",
+  "old": " against GTDB R232.",
+  "new": " (68)"
+ },
+ {
+  "key": "bbduk",
+  "anchor": "A second pass reproduced the read preparation of the original assemblies",
+  "kind": "insert_before",
+  "old": "; read pairs were merged with BBMerge",
+  "new": " (111)"
+ },
+ {
+  "key": "bbmerge",
+  "anchor": "A second pass reproduced the read preparation of the original assemblies",
+  "kind": "insert_before",
+  "old": " with k-mer extension",
+  "new": " (112)"
+ },
+ {
+  "key": "spades",
+  "anchor": "A second pass reproduced the read preparation of the original assemblies",
+  "kind": "insert_before",
+  "old": " in its standard (non-metagenomic) mode",
+  "new": " (66)"
+ },
+ {
+  "key": "bowtie2",
+  "anchor": "A second pass reproduced the read preparation of the original assemblies",
+  "kind": "insert_before",
+  "old": ", and contigs were binned with MetaBAT2 v2.12.1",
+  "new": " (113)"
+ },
+ {
+  "key": "checkm2",
+  "anchor": "A second pass reproduced the read preparation of the original assemblies",
+  "kind": "insert_before",
+  "old": ", CheckM v1.1.3 and GUNC",
+  "new": " (114)"
+ },
+ {
+  "key": "gunc",
+  "anchor": "A second pass reproduced the read preparation of the original assemblies",
+  "kind": "insert_before",
+  "old": " (proGenomes 2.1)",
+  "new": " (115)"
+ },
+ {
+  "key": "skani",
+  "anchor": "A second pass reproduced the read preparation of the original assemblies",
+  "kind": "insert_before",
+  "old": " (ANI ≥ 95% over ≥ 50% of the shorter genome)",
+  "new": " (116)"
+ },
+ {
+  "key": "prodigal",
+  "anchor": "Genes of the 1,324 first-pass MAGs, the 935 second-pass MAGs",
+  "kind": "insert_before",
+  "old": " (metagenomic mode) and assigned",
+  "new": " (117)"
+ },
+ {
+  "key": "hmmer",
+  "anchor": "Genes of the 1,324 first-pass MAGs, the 935 second-pass MAGs",
+  "kind": "insert_before",
+  "old": " against KOfam (release 2026-10-26)",
+  "new": " (118)"
+ },
+ {
+  "key": "kofam37",
+  "anchor": "Genes of the 1,324 first-pass MAGs, the 935 second-pass MAGs",
+  "kind": "insert_before",
+  "old": " (release 2026-10-26)",
+  "new": " (104)"
+ },
+ {
+  "key": "dram",
+  "anchor": "Genes of the 1,324 first-pass MAGs, the 935 second-pass MAGs",
+  "kind": "insert_before",
+  "old": " (KOfam, Pfam, dbCAN and MEROPS",
+  "new": " (119)"
+ },
+ {
+  "key": "coverm",
+  "anchor": "The relative abundance of each of the 585 species of the final set",
+  "kind": "insert_before",
+  "old": " (genome mode; minimap2 v2.30",
+  "new": " (120, 121)"
+ },
+ {
+  "key": "diamond",
+  "anchor": "To count the methylated-compound and guild genes independently of assembly and binning",
+  "kind": "insert_before",
+  "old": " (blastx, --mid-sensitive)",
+  "new": " (122)"
+ },
+ {
+  "key": "uniprot",
+  "anchor": "To count the methylated-compound and guild genes independently of assembly and binning",
+  "kind": "insert_before",
+  "old": " members of the corresponding Pfam families",
+  "new": " (123)"
+ },
+ {
+  "key": "pfam",
+  "anchor": "To count the methylated-compound and guild genes independently of assembly and binning",
+  "kind": "insert_before",
+  "old": " families labeled with KOfam",
+  "new": " (124)"
+ },
+ {
+  "key": "eggnog",
+  "anchor": "Metabolic models were built for the representative MAG of each MPn-consumer",
+  "kind": "insert_before",
+  "old": " and Bakta v1.12.0 annotations",
+  "new": " (125)"
+ },
+ {
+  "key": "bakta",
+  "anchor": "Metabolic models were built for the representative MAG of each MPn-consumer",
+  "kind": "insert_before",
+  "old": " annotations by criteria fixed in advance",
+  "new": " (126)"
+ },
+ {
+  "key": "bbtools58",
+  "anchor": "Upon identification of two Halomonas isolates",
+  "kind": "insert_before",
+  "old": ", low-complexity filtered with PRINSEQ",
+  "new": " (111)"
+ },
+ {
+  "key": "stats_fig1",
+  "anchor": "Differences in gene abundances (copies per genome equivalent) among the three habitat types",
+  "kind": "insert_before",
+  "old": " The abundances of the cultured genera (Figure S6)",
+  "new": " For Figure 1, the copies per genome equivalent of the genes of each of 31 pathways were summed (Figure S12 lists the genes of each pathway) and tested in the same way, with FDR correction across the 31 pathways."
+ },
+ {
+  "key": "s12_results",
+  "anchor": "Hierarchical clustering of the metagenomes by these KOs separated the three sample types exactly",
+  "kind": "insert_before",
+  "old": "). The unrestored salterns had the most C–P lyase",
+  "new": "; Figure S12"
+ },
+ {
+  "key": "modules_results",
+  "anchor": "Hierarchical clustering of the metagenomes by these KOs separated the three sample types exactly",
+  "kind": "insert_before",
+  "old": " The unrestored salterns had the most C–P lyase",
+  "new": " Of the 31 pathways into which these KOs were summed for Figure 1, 28 differed."
+ },
+ {
+  "key": "imgm",
+  "anchor": "Metagenomic data is available on IMG/M and NCBI SRA.",
+  "kind": "insert_before",
+  "old": " and NCBI SRA. The accessions",
+  "new": " (47)"
+ }
+]

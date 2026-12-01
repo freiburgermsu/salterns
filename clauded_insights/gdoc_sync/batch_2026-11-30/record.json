@@ -1,0 +1,18 @@
+{
+ "document": "1idf01km9tbuGXXXMU4Hw7BvU0UGpdX2BgShv7BVHcTw",
+ "date": "2026-11-30",
+ "account": "A. Freiburger (suggestions)",
+ "image_commit": "9dcc0558f76231eaac10ac8369c3905f8ed21aac (freiburgermsu/salterns)",
+ "chunks": [
+  {"part": "high", "what": "references 103-126 appended after 102; Figure S12 (image + caption, page break before) after the Figure S11 caption",
+   "base_revision": "AHj4eMSEnLb9mGVml2g3beoRqHSNjw255TsO2ZJSQ_B6pYmKNuvrSxApOopyEyP33h_V8vR4ugEcYlfGQJIVHA", "requests": 113},
+  {"part": "low", "what": "Figure 1 image and caption replaced (own earlier suggestion removed); 34 citation / text insertions (ops_citations.json)",
+   "base_revision": "AHj4eMSABlE7WmzslfS0QSSyw7OTgIDpydkTU5yzYWiQel9tvZ7_Y8BjemxhGIzdbnBBrOg1N5U5qc-oldlEug", "requests": 73}
+ ],
+ "verified": "make_batch_2026-11-30.py verify on a fresh read: every op, both captions, both images and references 103-126 present; the old Figure 1 suggested image is gone. (Its checker's 'MISSING' for adjacent ops is an artefact: the neighbouring op's citation now sits inside the expected string.)",
+ "notes": [
+  "The S12 caption's Times 12 formatting is stored as a separate formatting suggestion next to the insertion (the paragraph-style suggestion for pageBreakBefore came first); accepting both gives Times 12 with italic gene names.",
+  "Reference 48 (DESeq2) is no longer cited anywhere; 46 (MEGAHIT) and 47 (IMG/M) are cited again.",
+  "New references are numbered 103-126 by first citation, after the existing list; a reference manager should renumber the whole list at submission."
+ ]
+}
