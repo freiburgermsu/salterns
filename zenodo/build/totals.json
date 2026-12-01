@@ -1,0 +1,17 @@
+{
+ "records": {
+  "1": {
+   "bytes": 10626891389,
+   "archives": 12
+  },
+  "2": {
+   "bytes": 20196740722,
+   "archives": 10
+  },
+  "3": {
+   "bytes": 27381551226,
+   "archives": 4
+  }
+ },
+ "missing": []
+}

@@ -30,7 +30,8 @@ See `assembly_based/README.md` for details.
 |---|---|
 | `make_table_s4.py` | `../../Table S4 - metagenomes, accessions and re-assembly (2026).xlsx` |
 | `panel_stats.py --source read` / `--source assembly` | `results/panel_stats_{read,assembly}.tsv`: Kruskal–Wallis across unrestored (n = 12), restored (n = 6) and reference (n = 6), BH FDR over all detected panel KOs, Dunn/Holm letters |
-| `figure1.py` (`--source assembly` for the assembly version) | `figures/figure1_2026.png`, `results/figure1_stats.tsv`, `results/figure1_meta.json` |
+| `figure1.py` (Figure S12, the gene-level Figure 1; `--source assembly` for the assembly version) | `figures/figureS12_2026.png`, `results/figure1_stats.tsv`, `results/figure1_meta.json` |
+| `figure1_modules.py` (Figure 1: the Figure S12 genes summed into 31 pathway modules; run after `figure1.py`) | `figures/figure1_2026.png`, `results/figure1_modules.tsv`, `results/figure1_modules_stats.tsv`, `results/figure1_modules_meta.json` |
 | `metabolome_taxonomy.py` | `results/metabolome_taxonomy.json` (Mantel and Bray–Curtis ranges, metabolome vs MAG species and read genera) |
 | `figureS4.py` | `figures/figureS4_2026.png`, `results/figureS4_rho.tsv`, `results/figureS4_meta.json` |
 | `figureS6.py` | `figures/figureS6_2026.png`, `results/figureS6_{values,stats,read_sensitivity}.tsv` |

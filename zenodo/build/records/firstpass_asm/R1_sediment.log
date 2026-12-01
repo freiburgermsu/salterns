@@ -1,0 +1,30 @@
+{
+ "ref": "275645/317/1",
+ "name": "R1_sediment.MEGAHIT.coassembly.Assembly",
+ "type": "KBaseGenomeAnnotations.Assembly-5.1",
+ "hid": "KBH_12545215",
+ "node": "abe997bd-87d3-420f-923e-c831174497f7",
+ "handle_url": "https://services.kbase.us/services/shock-api",
+ "handle_file_name": "final.contigs.fa",
+ "remote_md5": "d840513e57fdc5797883e20396a95fb1",
+ "node_file": "final.contigs.fa",
+ "node_size": 1870633333,
+ "node_md5": "d840513e57fdc5797883e20396a95fb1",
+ "download_md5": "d840513e57fdc5797883e20396a95fb1",
+ "bytes": 1870633333,
+ "seconds": 51.8,
+ "gzip": false,
+ "n_fasta": 711784,
+ "bp_fasta": 1839401295,
+ "headers_with_description": 711784,
+ "assembly_md5_recomputed": "6b173a8b6f55012cf8b72e3b732c4ab7",
+ "obj_md5": "6b173a8b6f55012cf8b72e3b732c4ab7",
+ "obj_num_contigs": 711784,
+ "obj_dna_size": 1839401295,
+ "first_ids": [
+  "k127_1806900",
+  "k127_2746488",
+  "k127_3180144"
+ ],
+ "contig_check": "711784 ids, lengths and md5s identical to the Assembly object"
+}

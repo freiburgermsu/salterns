@@ -1,5 +1,6 @@
 #!/usr/bin/env python
-"""Figure 1 (2026): relative abundance of the methylated-compound genes in the 24 sediment metagenomes.
+"""Figure S12 (2026; the full, gene-level version of Figure 1): relative abundance of the methylated-compound genes in
+the 24 sediment metagenomes. figure1_modules.py sums these genes into pathway modules for the main-text Figure 1.
 
 Genes: the 108 KOs of ko_panel_methylated.tsv outside the Figure S4 set (methanogenesis core and acetate genes), kept
 when detected (>= 1 read) in at least one of the 24 sediment metagenomes, as in the original Figure 1.
@@ -9,7 +10,7 @@ Columns: Ward clustering (Ward.D2 criterion, Euclidean distance on the z-scores)
 Statistics (panel_stats.py): Kruskal-Wallis across the three restoration types (unrestored R1 + R2, n = 12; restored
 SF2, n = 6; reference R2A, n = 6), Benjamini-Hochberg FDR over all detected panel KOs (shared with Table S1), Dunn's
 test with Holm adjustment.
-Writes figures/figure1_2026.png, results/figure1_stats.tsv, results/figure1_meta.json.
+Writes figures/figureS12_2026.png, results/figure1_stats.tsv, results/figure1_meta.json (read by figure1_modules.py).
 """
 import argparse
 import json
@@ -50,7 +51,7 @@ def main():
     ap.add_argument("--out", default=None)
     a = ap.parse_args()
     tag = "" if a.source == "read" else "_assembly"
-    a.out = a.out or os.path.join(HERE, "figures", f"figure1_2026{tag}.png")
+    a.out = a.out or os.path.join(HERE, "figures", f"figureS12_2026{tag}.png")
     P = PR.panel()
     P1 = P[P.status != "FigS4"].set_index("ko")
     t = PR.profile(a.source, a.results)

@@ -10,7 +10,7 @@ The review document `Metabolic Manuscript - R232 review (tracked changes).docx` 
 
 | Figure | Script (run in this order) | Output |
 |---|---|---|
-| 1 | `reassembly_2026/community_ko/panel_stats.py` → `figure1.py` (read survey v2; `--source assembly` gives the assembly-based version, `figure1_2026_assembly.png`) | `reassembly_2026/community_ko/figures/figure1_2026.png` |
+| 1 | `reassembly_2026/community_ko/panel_stats.py` → `figure1.py` (Figure S12) → `figure1_modules.py` (the genes of Figure S12 summed into 31 pathway modules, same sample clustering; 6.5 in wide, all text ≥ 12 pt; modules in `results/figure1_modules.tsv`) | `reassembly_2026/community_ko/figures/figure1_2026.png` |
 | 2, 3, 4, 6 | Original (NMR heatmap, metabolite–methane correlations, substrate additions, isolate growth) | — |
 | 5 | Original (KBase SpeciesTree, narrative 139158); only the caption is revised | — |
 | 7 | `reassembly_2026/modelling_2026/simulations/per_gram_yields.py` → `specific_rates.py` → `figure7_pergram.py` | `reassembly_2026/modelling_2026/simulations/figure7_pergram.png` |
@@ -28,6 +28,7 @@ The review document `Metabolic Manuscript - R232 review (tracked changes).docx` 
 | S8 | `correlational/final585/rerun_correlational_final585.py --parts guilds,corr` | `correlational/final585/guild_methane_dnanorm_final585.png` |
 | S10 | `reassembly_2026/modelling_2026/figureS10/figureS10_final.py` | `reassembly_2026/modelling_2026/figureS10/figureS10_final.png` |
 | S11 | `rerun_correlational_final585.py --parts heatmap,network` → `correlational/final585/figureS11_final585.py` | `correlational/final585/figureS11_final585.png` |
+| S12 | `reassembly_2026/community_ko/panel_stats.py` → `figure1.py` (the full, gene-level Figure 1: 107 genes; read survey v2; `--source assembly` gives the assembly-based version, `figureS12_2026_assembly.png`) | `reassembly_2026/community_ko/figures/figureS12_2026.png` |
 
 ## Tables
 

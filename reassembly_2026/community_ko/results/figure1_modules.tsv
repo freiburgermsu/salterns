@@ -1,0 +1,32 @@
+module	compound_class	genes	kos
+TMAO → TMA	TMA and TMAO	torA, torZ	K07811, K07812
+TMA, TMAO oxidation	TMA and TMAO	tmm, tdm, tmd	K18277, K28979, K00317
+TMA methyl transfer	TMA and TMAO	mttB, mttC	K14083, K14084
+Choline → TMA	Choline and carnitine	cutC, cutD	K20038, K20037
+Carnitine → TMA	Choline and carnitine	cntA, cntB	K22443, K22444
+Choline → GB	Choline and carnitine	betA, gbsB, betB, CMO	K00108, K11440, K00130, K00499
+GB → TMA (grd)	GB, DMG and sarcosine	grdH, grdI	K21579, K21578
+GB methyl transfer	GB, DMG and sarcosine	mtgB	K25220
+GB synthesis (methylation)	GB, DMG and sarcosine	gsdmt, sdmt	K24071, K18897
+GB → DMG → sarcosine	GB, DMG and sarcosine	gbcA, gbcB, dmgdh, dmgo, dgcA, bhmt	K00479, K21832, K00315, K00309, K21833, K00544
+Sarcosine oxidation	GB, DMG and sarcosine	soxA (monomeric), soxA, soxB, soxD, soxG, sardh	K00301, K00302, K00303, K00304, K00305, K00314
+DMA oxidation	DMA	dmmA, dmmB, dmmC	K22342, K22343, K22344
+DMA methyl transfer	DMA	mtbB, mtbC	K16178, K16179
+MMA oxidation (mau)	MMA	mauA, mauB	K15228, K15229
+MMA, N-methylglutamate	MMA	gmaS, mgsA, mgsB, mgsC, mgdA, mgdB, mgdC, mgdD	K01949, K22081, K22082, K22083, K22084, K22085, K22086, K22087
+MMA methyl transfer	MMA	mtmB, mtmC, mtbA	K16176, K16177, K14082
+Methanol oxidation	Methanol	mxaF, mxaI, xoxF, mdh, mdo	K14028, K14029, K23995, K00093, K17067
+Methanol methyl transfer	Methanol	mtaA, mtaB, mtaC	K14080, K04480, K14081
+Formaldehyde oxidation	Formaldehyde and C1	frmA, gfa, fghA, fdhA, fae	K00121, K03396, K01070, K00148, K10713
+C1 via H4F	Formaldehyde and C1	folD, fhs, purU	K01491, K01938, K01433
+DMS production	DMS and sulfonates	dmsA, mddA	K07306, K21310
+DMS, MeSH oxidation	DMS and sulfonates	ddhA, ddhB, ddhC, dmoA, MTO	K16964, K16965, K16966, K16967, K17285
+Methylsulfonate oxidation	DMS and sulfonates	ssuD/msuD, sfnG, msmA, msmB	K04091, K17228, K16968, K16969
+MeSH methyl transfer	DMS and sulfonates	mtsA	K16954
+DMSP cleavage (ddd)	DMSP and MMPA	dddL, dddP, dddW, dddY, dddX, dddD	K16953, K28067, K28068, K28069, K28072, K28073
+DMSP demethylation	DMSP and MMPA	dmdA, dmdB, dmdC, dmdD	K17486, K20034, K20035, K20036
+MPn synthesis (mpnS)	Phosphonates	mpnS	K18049
+C–P lyase (phn)	Phosphonates	phnG, phnH, phnI, phnJ, phnK, phnL, phnM	K06166, K06165, K06164, K06163, K05781, K05780, K06162
+Oxidative MPn (phnYZ)	Phosphonates	phnY, phnZ	K23996, K05915
+Phosphonate uptake (phnD)	Phosphonates	phnD	K02044
+Methyl-CoM reductase	Methane	mcrA, mcrB, mcrG	K00399, K00401, K00402

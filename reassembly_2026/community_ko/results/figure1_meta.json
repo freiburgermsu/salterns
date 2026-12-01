@@ -1,6 +1,6 @@
 {
  "source": "read",
- "survey": "/home/freiburger/Documents/MicrobiomeNotebooks/salterns/reassembly_2026/read_markers_v2/results",
+ "survey": "/home/freiburger/Documents/salterns/reassembly_2026/read_markers_v2/results",
  "n_panel": 108,
  "n_surveyed": 108,
  "n_detected": 107,

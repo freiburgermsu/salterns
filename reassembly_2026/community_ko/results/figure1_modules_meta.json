@@ -1,0 +1,44 @@
+{
+ "n_modules": 31,
+ "n_genes": 102,
+ "left_out": [
+  "glyA",
+  "sdaA",
+  "amtB",
+  "fdh",
+  "hepD"
+ ],
+ "n_q05": 28,
+ "highest_q05": {
+  "reference": 12,
+  "restored": 8,
+  "unrestored": 8
+ },
+ "column_order": [
+  "R2_A_D2",
+  "R1_A_D1",
+  "R1_A_D2",
+  "R1_B_D2",
+  "R1_C_D2",
+  "R1_B_D1",
+  "R2_B_D2",
+  "R2_C_D1",
+  "R1_C_D1",
+  "R2_B_D1",
+  "R2_A_D1",
+  "R2_C_D2",
+  "SF2_C_D2",
+  "SF2_B_D1",
+  "SF2_B_D2",
+  "SF2_C_D1",
+  "SF2_A_D1",
+  "SF2_A_D2",
+  "R2A_B_D2",
+  "R2A_C_D2",
+  "R2A_A_D1",
+  "R2A_C_D1",
+  "R2A_A_D2",
+  "R2A_B_D1"
+ ],
+ "font_pt": 12.0
+}

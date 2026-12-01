@@ -1,0 +1,42 @@
+{
+ "MAGs_final_1455": {
+  "files": 1456,
+  "bytes": 4439692281
+ },
+ "MAGs_firstpass_1324": {
+  "files": 1325,
+  "bytes": 3821486127
+ },
+ "MAGs_original_450": {
+  "files": 453,
+  "bytes": 1523758976
+ },
+ "assemblies_coassembly4": {
+  "files": 8,
+  "bytes": 7829953134
+ },
+ "binning_firstpass_kbase": {
+  "files": 689,
+  "bytes": 608053114
+ },
+ "qc_taxonomy_firstpass_original": {
+  "files": 77,
+  "bytes": 1700614050
+ },
+ "species_clusters_abundance": {
+  "files": 68,
+  "bytes": 14352206
+ },
+ "kofam_MAGs_calls": {
+  "files": 3915,
+  "bytes": 1699002533
+ },
+ "metabolic_models": {
+  "files": 3087,
+  "bytes": 3322372540
+ },
+ "run_records_workstation": {
+  "files": 816,
+  "bytes": 3807409
+ }
+}

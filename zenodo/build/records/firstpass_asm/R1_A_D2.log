@@ -1,0 +1,30 @@
+{
+ "ref": "275645/240/1",
+ "name": "R1_A_D2.metaSPAdes.Assembly",
+ "type": "KBaseGenomeAnnotations.Assembly-5.1",
+ "hid": "KBH_12539916",
+ "node": "88674e98-c6c7-49f4-9622-15a3d616a4f9",
+ "handle_url": "https://services.kbase.us/services/shock-api",
+ "handle_file_name": "scaffolds.fasta.filtered.fa",
+ "remote_md5": "934563f5af6215205bbab0a1866aff15",
+ "node_file": "scaffolds.fasta.filtered.fa",
+ "node_size": 335898660,
+ "node_md5": "934563f5af6215205bbab0a1866aff15",
+ "download_md5": "934563f5af6215205bbab0a1866aff15",
+ "bytes": 335898660,
+ "seconds": 9.8,
+ "gzip": false,
+ "n_fasta": 145479,
+ "bp_fasta": 324990021,
+ "headers_with_description": 0,
+ "assembly_md5_recomputed": "d690440972b6e811f7d8c95aa2a21732",
+ "obj_md5": "d690440972b6e811f7d8c95aa2a21732",
+ "obj_num_contigs": 145479,
+ "obj_dna_size": 324990021,
+ "first_ids": [
+  "NODE_1_length_212551_cov_3.179344",
+  "NODE_2_length_151173_cov_2.096818",
+  "NODE_3_length_150122_cov_3.112610"
+ ],
+ "contig_check": "145479 ids, lengths and md5s identical to the Assembly object"
+}

@@ -27,6 +27,7 @@ FIGURES = {
     "Figure S8": "correlational/final585/guild_methane_dnanorm_final585.png",
     "Figure S10": "reassembly_2026/modelling_2026/figureS10/figureS10_final.png",
     "Figure S11": "correlational/final585/figureS11_final585.png",
+    "Figure S12": "reassembly_2026/community_ko/figures/figureS12_2026.png",
 }
 
 
