@@ -1,0 +1,48 @@
+{
+ "R2_C_D1": {
+  "pairs": 1000000,
+  "unassembled_share": 0.498315,
+  "unassembled_classified": 0.39683332831642637,
+  "unassembled_named_genus": 0.3640488446063233,
+  "unassembled_domains": {
+   "unclassified": 0.6031666716835736,
+   "Bacteria": 0.3456829515467124,
+   "Archaea": 0.05026539437905742,
+   "Viruses": 0.0006361438046215747,
+   "null": 0.00024883858603493773
+  },
+  "unassembled_genus_calls_in_genera_without_MAG": 0.6474083710469597,
+  "methanogen_pairs_unassembled": 873,
+  "methanogen_pairs_all": 1334,
+  "marker_profile_top30_genera_found_by_kaiju": 16,
+  "marker_vs_kaiju_genus_spearman": {
+   "rho": 0.5547166088697679,
+   "p": 3.9938410805631774e-81,
+   "n": 992
+  },
+  "contigs_in_kept_MAGs": 19894
+ },
+ "R2A_B_D1": {
+  "pairs": 1000000,
+  "unassembled_share": 0.916914,
+  "unassembled_classified": 0.3082175645698506,
+  "unassembled_named_genus": 0.2776683527571833,
+  "unassembled_domains": {
+   "unclassified": 0.6917824354301494,
+   "Bacteria": 0.30287464255099167,
+   "Archaea": 0.005121527209749224,
+   "null": 0.00012869254913765087,
+   "Viruses": 9.270225997203664e-05
+  },
+  "unassembled_genus_calls_in_genera_without_MAG": 0.8666171768827721,
+  "methanogen_pairs_unassembled": 354,
+  "methanogen_pairs_all": 374,
+  "marker_profile_top30_genera_found_by_kaiju": 7,
+  "marker_vs_kaiju_genus_spearman": {
+   "rho": 0.5567780175722575,
+   "p": 5.795003056279223e-99,
+   "n": 1204
+  },
+  "contigs_in_kept_MAGs": 5009
+ }
+}

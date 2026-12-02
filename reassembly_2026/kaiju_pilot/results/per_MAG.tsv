@@ -1,0 +1,54 @@
+sample	MAG	label	gtdb_phylum	gtdb_family	gtdb_genus	genus_is_placeholder	pairs	kaiju_classified	phylum_correct_harmonized	genus_correct	top_kaiju_genera	completeness
+R2A_B_D1	R2A_B_D1__concoct.bin.029	SZUA-36.1	Pseudomonadota	SZUA-36		True	6197	0.449	0.927		Elongatibacter 44%; Marinihelvus 5%; Wenzhouxiangella 2%	94.790
+R2A_B_D1	R2A_B_D1__concoct.bin.039	CAZLBJ01.2	Acidobacteriota	JBCCEF01	CAZLBJ01	True	6143	0.195	0.094		Thermoanaerobaculum 2%; Streptomyces 2%; Luteitalea 1%	84.530
+R2A_B_D1	R2A_B_D1__concoct.bin.045	Kiloniellaceae.1	Pseudomonadota	Kiloniellaceae		True	3485	0.490	0.954		Pelagibius 9%; Denitrobaculum 2%; Roseovarius 2%	74.150
+R2A_B_D1	R2A_B_D1__maxbin2.Bin.022	JAUZRW01.1	Chloroflexota	Phototrophicaceae	JAUZRW01	True	2270	0.197	0.577		Phototrophicus 45%; Aggregatilinea 3%; Roseiflexus 2%	56.110
+R2A_B_D1	R2A_B_D1__maxbin2.Bin.038	JAJFGI01.1	Pseudomonadota	J153	JAJFGI01	True	1767	0.532	0.944		Pelagibius 10%; Denitrobaculum 5%; Limibacillus 2%	70.470
+R2_C_D1	R2_C_D1__metabat2.bin.028_sub	JASJAR01.1	Pseudomonadota	Rhodobacteraceae	JASJAR01	True	20009	0.691	0.990		Roseovarius 5%; Roseicyclus 4%; Paracoccus 3%	100.000
+R2_C_D1	R2_C_D1__metabat2.bin.002	JAWLFI01.1	Bacteroidota	Saprospiraceae	JAWLFI01	True	19487	0.288	0.904		Phaeodactylibacter 7%; Neolewinella 5%; Portibacter 4%	97.240
+R2_C_D1	R2_C_D1__maxbin2.Bin.003	GCA-2722315.3	Pseudomonadota	Wenzhouxiangellaceae	GCA-2722315	True	18387	0.434	0.913		Wenzhouxiangella 45%; Marinobacter 2%; Elongatibacter 1%	51.550
+R2_C_D1	R2_C_D1__maxbin2.Bin.012_sub	SW132.2	Bacteroidota	Balneolaceae	SW132	True	16684	0.499	0.917		Rhodohalobacter 52%; Gracilimonas 12%; Fodinibius 10%	97.430
+R2_C_D1	R2_C_D1__maxbin2.Bin.013_sub	GCA-2722315.5	Pseudomonadota	Wenzhouxiangellaceae	GCA-2722315	True	12600	0.441	0.945		Wenzhouxiangella 48%; Marinicella 1%; Elongatibacter 1%	56.160
+R2_C_D1	R2_C_D1__metabat2.bin.079	Marinobacter.1	Pseudomonadota	Oleiphilaceae	Marinobacter	False	12397	0.833	0.993	0.923	Marinobacter 92%; Halomonas 1%; Vreelandella 1%	99.930
+R2_C_D1	R2_C_D1__metabat2.bin.045_sub	Roseovarius.10	Pseudomonadota	Rhodobacteraceae	Roseovarius	False	10991	0.925	0.999	0.894	Roseovarius 89%; Salinihabitans 1%; Sulfitobacter 0%	92.250
+R2_C_D1	R2_C_D1__metabat2.bin.042	DATFKA01.1	Bacteroidota	Saprospiraceae	DATFKA01	True	10400	0.384	0.924		Phaeodactylibacter 13%; Flavilitoribacter 8%; Neolewinella 7%	99.630
+R2_C_D1	R2_C_D1__maxbin2.Bin.016	Lentisalinibacter.3	Pseudomonadota	Woeseiaceae	Lentisalinibacter	False	9638	0.901	0.994	0.957	Lentisalinibacter 96%; Roseovarius 0%; Jannaschia 0%	97.000
+R2_C_D1	R2_C_D1__maxbin2.Bin.019	SW132.1	Bacteroidota	Balneolaceae	SW132	True	8694	0.468	0.932		Rhodohalobacter 53%; Gracilimonas 14%; Fodinibius 10%	94.370
+R2_C_D1	R2_C_D1__maxbin2.Bin.026	Marivita.2	Pseudomonadota	Rhodobacteraceae	Marivita	False	8415	0.833	0.995	0.459	Marivita 46%; Roseovarius 7%; Lacimonas 2%	99.760
+R2_C_D1	R2_C_D1__metabat2.bin.054	Marinobacter.2	Pseudomonadota	Oleiphilaceae	Marinobacter	False	8042	0.950	1.000	0.992	Marinobacter 99%; Marinobacterium 0%; Halomonas 0%	99.840
+R2_C_D1	R2_C_D1__metabat2.bin.031_sub	XN24.1	Pseudomonadota	XN24	XN24	True	7730	0.486	0.907		Lentisalinibacter 8%; Wenzhouxiangella 5%; Woeseia 2%	92.430
+R2_C_D1	R2_C_D1__metabat2.bin.069	CAZWDL01.1	Bacteroidota	Saprospiraceae	CAZWDL01	True	7693	0.352	0.876		Phaeodactylibacter 15%; Flavilitoribacter 12%; Neolewinella 4%	99.190
+R2_C_D1	R2_C_D1__concoct.bin.049	JAJRXK01.1	Krumholzibacteriota	JAJRXK01	JAJRXK01	True	7628	0.207	0.000		Marinobacter 1%; Geothrix 1%; Tautonia 1%	98.780
+R2_C_D1	R2_C_D1__metabat2.bin.014	Salibaculum.1	Pseudomonadota	Rhodobacteraceae	Salibaculum	False	7411	0.856	0.998	0.678	Salibaculum 68%; Roseovarius 5%; Rhodovulum 1%	99.950
+R2_C_D1	R2_C_D1__maxbin2.Bin.027_sub	GCA-2722315.4	Pseudomonadota	Wenzhouxiangellaceae	GCA-2722315	True	7234	0.448	0.923		Wenzhouxiangella 44%; Lentisalinibacter 3%; Marinobacter 1%	85.630
+R2_C_D1	R2_C_D1__metabat2.bin.003	DT-110.1	Bacteroidota	Saprospiraceae	DT-110	True	7142	0.384	0.925		Phaeodactylibacter 21%; Flavilitoribacter 8%; Neolewinella 7%	100.000
+R2_C_D1	R2_C_D1__metabat2.bin.048_sub	GCA-2722315.1	Pseudomonadota	Wenzhouxiangellaceae	GCA-2722315	True	7133	0.447	0.932		Wenzhouxiangella 49%; Marinihelvus 2%; Marinobacter 1%	80.790
+R2_C_D1	R2_C_D1__concoct.bin.003	GCA-2722315.2	Pseudomonadota	Wenzhouxiangellaceae	GCA-2722315	True	7091	0.416	0.933		Wenzhouxiangella 49%; Marinicella 1%; Marinihelvus 1%	99.650
+R2_C_D1	R2_C_D1__concoct.bin.044	Salinivirga.1	Bacteroidota	Salinivirgaceae	Salinivirga	False	6652	0.870	0.996	0.974	Salinivirga 97%; Carboxylicivirga 0%; Perlabentimonas 0%	99.540
+R2_C_D1	R2_C_D1__metabat2.bin.021	Tangfeifania.2	Bacteroidota	Prolixibacteraceae	Tangfeifania	False	6402	0.711	0.977	0.433	Tangfeifania 43%; Mariniphaga 16%; Maribellus 13%	95.720
+R2_C_D1	R2_C_D1__metabat2.bin.034	DATFJZ01.1	Desulfobacterota	Desulfobacteraceae	DATFJZ01	True	6312	0.494	0.887		Desulfocicer 15%; Desulforapulum 13%; Desulfotignum 8%	89.190
+R2_C_D1	R2_C_D1__metabat2.bin.057_sub	Desulfotignum.1	Desulfobacterota	Desulfobacteraceae	Desulfotignum	False	5943	0.640	0.931	0.546	Desulfotignum 55%; Desulfospira 7%; Desulfobacter 6%	95.710
+R2_C_D1	R2_C_D1__concoct.bin.004	Psychroflexus.3	Bacteroidota	Flavobacteriaceae	Psychroflexus	False	5135	0.581	0.987	0.113	Mesohalobacter 50%; Psychroflexus 11%; Winogradskyella 4%	99.700
+R2_C_D1	R2_C_D1__metabat2.bin.070_sub	DAINOF01.1	Pseudomonadota	Rhodobacteraceae	DAINOF01	True	4536	0.757	0.993		Roseovarius 4%; Roseicyclus 4%; Paracoccus 3%	86.050
+R2_C_D1	R2_C_D1__concoct.bin.036	Albimonas.1	Pseudomonadota	Rhodobacteraceae	Albimonas	False	4329	0.544	0.980	0.201	Albimonas 20%; Oceanicella 4%; Roseovarius 2%	88.000
+R2_C_D1	R2_C_D1__concoct.bin.014	Gracilimonas.1	Bacteroidota	Balneolaceae	Gracilimonas	False	4309	0.823	0.995	0.950	Gracilimonas 95%; Rhodohalobacter 1%; Fodinibius 1%	97.690
+R2_C_D1	R2_C_D1__maxbin2.Bin.077	JAWLGC01.1	Desulfobacterota	Desulfomicrobiaceae	JAWLGC01	True	3671	0.458	0.824		Desulfomicrobium 11%; Desulfovibrio 7%; Pseudodesulfovibrio 6%	96.010
+R2_C_D1	R2_C_D1__concoct.bin.017	Desulfobacter.1	Desulfobacterota	Desulfobacteraceae	Desulfobacter	False	3600	0.910	0.985	0.943	Desulfobacter 94%; Desulfotignum 1%; Desulfocicer 0%	87.980
+R2_C_D1	R2_C_D1__metabat2.bin.041_sub	Chromatocurvus.1	Pseudomonadota	Halieaceae	Chromatocurvus	False	3582	0.855	0.993	0.883	Chromatocurvus 88%; Kineobactrum 1%; Pseudohaliea 1%	93.720
+R2_C_D1	R2_C_D1__maxbin2.Bin.110_sub	Phaeodactylibacter.1	Bacteroidota	Saprospiraceae	Phaeodactylibacter	False	3575	0.465	0.960	0.681	Phaeodactylibacter 68%; Flavilitoribacter 3%; Neolewinella 2%	89.020
+R2_C_D1	R2_C_D1__metabat2.bin.036_sub	M55B112.1	Bacteroidota	GCA-2748055	M55B112	True	3366	0.362	0.851		Carboxylicivirga 5%; Marinilabilia 3%; Mariniphaga 2%	89.510
+R2_C_D1	R2_C_D1__maxbin2.Bin.053_sub	Sva-07.1	Actinomycetota	Ilumatobacteraceae	Sva-07	False	3256	0.493	0.894	0.000	Ilumatobacter 60%; Desertimonas 6%; Rhabdothermincola 2%	94.060
+R2_C_D1	R2_C_D1__maxbin2.Bin.006	Roseibacterium.1	Pseudomonadota	Rhodobacteraceae	Roseibacterium	False	3151	0.785	0.995	0.000	Roseicyclus 52%; Roseovarius 4%; Gymnodinialimonas 4%	95.680
+R2_C_D1	R2_C_D1__maxbin2.Bin.022	JAWLFI01.2	Bacteroidota	Saprospiraceae	JAWLFI01	True	2964	0.300	0.880		Phaeodactylibacter 7%; Neolewinella 6%; Portibacter 5%	90.440
+R2_C_D1	R2_C_D1__metabat2.bin.058	Roseimarinus.1	Bacteroidota	Prolixibacteraceae	Roseimarinus	False	2720	0.496	0.936	0.313	Roseimarinus 31%; Marinilabilia 5%; Maribellus 4%	73.150
+R2_C_D1	R2_C_D1__metabat2.bin.052_sub	CAYVBJ01.1	Bacteroidota	Balneolaceae	CAYVBJ01	True	2640	0.473	0.922		Rhodohalobacter 39%; Fodinibius 14%; Gracilimonas 12%	79.850
+R2_C_D1	R2_C_D1__metabat2.bin.076	JACKII01.1	Pseudomonadota	Bin95	JACKII01	True	2623	0.451	0.939		Roseovarius 3%; Thalassobaculum 3%; Azospirillum 2%	76.360
+R2_C_D1	R2_C_D1__concoct.bin.072_sub	SLSQ01.1	Deinococcota	Trueperaceae	SLSQ01	True	2399	0.324	0.462		Truepera 26%; Deinococcus 10%; Thermus 3%	86.400
+R2_C_D1	R2_C_D1__concoct.bin.008_sub	Halalkalibaculum.1	Bacteroidota	Balneolaceae	Halalkalibaculum	False	1969	0.782	0.986	0.841	Halalkalibaculum 84%; Fodinibius 9%; Rhodohalobacter 2%	62.140
+R2_C_D1	R2_C_D1__concoct.bin.040	JAKVAV01.2	Bacteroidota	Cryomorphaceae	JAKVAV01	True	1939	0.418	0.948		Cryomorpha 30%; Algoriphagus 3%; Flavobacterium 2%	60.010
+R2_C_D1	R2_C_D1__metabat2.bin.062	UBA4427.1	Myxococcota_A	UBA4427	UBA4427	True	1906	0.224	0.050		Nitrospira 1%; Anaeromyxobacter 1%; Rubinisphaera 1%	57.260
+R2_C_D1	R2_C_D1__maxbin2.Bin.045_sub	Flagellimonas.1	Bacteroidota	Flavobacteriaceae	Flagellimonas	False	1486	0.937	0.989	0.904	Flagellimonas 90%; Allomuricauda 2%; Maribacter 1%	68.210
+R2_C_D1	R2_C_D1__metabat2.bin.087	JAQIBY01.1	Bacteroidota	ML635J-15	JAQIBY01	True	1429	0.312	0.892		Salinivirga 6%; Carboxylicivirga 5%; Ancylomarina 3%	66.080
+R2_C_D1	R2_C_D1__concoct.bin.020_sub	JAHQVV01.1	Planctomycetota	Phycisphaeraceae	JAHQVV01	True	1419	0.273	0.626		Algisphaera 19%; Poriferisphaera 8%; Natronomicrosphaera 7%	51.560
+R2_C_D1	R2_C_D1__maxbin2.Bin.114_sub	CAZCJJ01.1	Verrucomicrobiota	CAZCJJ01		True	1345	0.289	0.645		Rubellicoccus 13%; Cerasicoccus 11%; Ruficoccus 8%	62.070
+R2_C_D1	R2_C_D1__maxbin2.Bin.015_sub	CAZFJG01.2	Synergistota	JAFGMB01	CAZFJG01	True	788	0.363	0.552		Aminobacterium 15%; Aminivibrio 8%; Lactivibrio 8%	63.860
