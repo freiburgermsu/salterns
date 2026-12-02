@@ -56,3 +56,37 @@ Scripts: `scripts/01_prep_reads.sh` (subsample, map), `02_run_kaiju.sh`, `03_ana
 - replace the nearest-named-genus labels with the GTDB genera the rest of the study uses.
 
 `kaiju-mkbwt`/`kaiju-mkfmi` are built, and the MAG proteins exist (Zenodo `genes_prodigal_MAGs`). It is not done here.
+
+## Follow-up 2026-12-02: nr on poplar, and a custom MAG index
+
+Same 1 M read pairs per sample. Scripts `05_mag_taxonomy.py`, `05b_build_mag_index.sh`, `06_run_kaiju_poplar.sh`,
+`07_compare_dbs.py`, and `fetch_s3_ranges.sh` (parallel S3 range download with ETag check).
+Poplar work folder: `/scratch1/afreiburger/salterns_2026/kaiju_pilot/`.
+
+**Indexes compared:**
+- **nr** (2024-08-25, 201 GB index): NCBI nr subset of bacteria, archaea and viruses. Run on poplar: 219 GB RAM, 54 min for the first sample (mostly loading the index from NFS) and 8 min for the second.
+- **mags:** the Prodigal proteins of the final MAGs labelled with their GTDB R232 lineage. It holds 4.14 M proteins from 1,402 MAGs; the two pilot samples' own MAGs are left out. The index is 1.7 GB, uses 2 GB RAM and takes under a minute per sample.
+- **mags_strict:** like mags, but also without the R2 and R2A site co-assemblies, which were assembled partly from these samples' reads. It holds 1,081 MAGs.
+- **mags+X:** the MAG index's call where it classifies the pair, else index X.
+
+`results/db_comparison.tsv` (unassembled pairs: classified / named at genus; own-MAG pairs: classified, phylum
+precision, genus precision with GTDB names for the MAG indexes):
+
+| Index | R2_C_D1 unassembled | R2_C_D1 own MAGs (classified, genus right) | R2A_B_D1 unassembled | R2A_B_D1 own MAGs |
+|---|---|---|---|---|
+| refseq_ref | 40% / 36% | 57%, 74% (named genera only) | 31% / 28% | 36%, – (no named genera) |
+| nr | 42% / 30% | 61%, 80% (named genera only) | 35% / 19% | 38%, – |
+| mags | 45% / 41% | 96%, 98% | 33% / 28% | 91%, 97% |
+| mags_strict | 42% / 38% | 94%, 96% | 28% / 24% | 64%, 70% |
+| mags+refseq_ref | 54% / 50% | 96%, 98% | 41% / 35% | 92%, 97% |
+| mags+nr | 55% / 49% | 96%, 98% | 44% / 33% | 92%, 97% |
+| mags_strict+refseq_ref | 52% / 47% | 95%, 96% | 38% / 33% | 67%, 70% |
+
+**Findings:**
+- **nr is not worth its cost.** It classifies 2–5 points more of the unassembled reads than refseq_ref, but names fewer at genus, because many nr proteins come from "uncultured bacterium"-type taxa and the LCA rises. It needs 3.3× the RAM and a ~1 h index load.
+- **The MAG index is what helps.** With refseq_ref as the fallback, it classifies 54% (unrestored) and 41% (reference) of the unassembled pairs, against 40% and 31% for refseq_ref alone. The added reads carry GTDB names: 27% and 18% of the unassembled pairs reach species, 24% and 19% genus (mags+nr; `unassembled_rank_reached_mags.tsv`).
+- **Accuracy holds in R2_C_D1:** 96% correct genus with GTDB names, even without the sample's own MAGs and its site co-assembly. In the more diverse R2A_B_D1 it falls to 70% under the strict test, because its organisms are rarer in the MAG set.
+- **Unassembled reads through the MAG index:** they match the same halophile species as the MAG set, many in GTDB-only genera (DSBN01, M55B175, GCA-2722315, DATFJG01). Methanolobus is the only methanogen genus in the MAG index, so Methanohalophilus, Methanococcoides and others still come from the NCBI fallback.
+- **Still unclassified:** 45% and 56% of the unassembled pairs. Plausible causes are lineages absent from both indexes, eukaryotes (neither index has them; nr_euk would), and reads from non-coding DNA.
+
+**Recommendation for all 39 samples:** mags (all 1,455 MAGs) + refseq_ref, run locally. refseq_ref needs 66 GB RAM; at about 4 min per M pairs on 16 threads, all ~1.04 G pairs take about 1–3 days, and the unassembled pairs alone about half of that. Poplar is not needed. kaiju-multi would load the index once for all samples.

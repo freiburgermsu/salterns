@@ -1,0 +1,109 @@
+sample	index	deepest_rank	unassembled_pairs	share
+R2A_B_D1	mags	unclassified	610226	0.6655
+R2A_B_D1	mags	genus	169890	0.1853
+R2A_B_D1	mags	species	82117	0.0896
+R2A_B_D1	mags	family	36929	0.0403
+R2A_B_D1	mags	order	9301	0.0101
+R2A_B_D1	mags	domain	3903	0.0043
+R2A_B_D1	mags	class	3055	0.0033
+R2A_B_D1	mags	phylum	1414	0.0015
+R2A_B_D1	mags	root only	79	0.0001
+R2A_B_D1	mags+nr	unclassified	514048	0.5606
+R2A_B_D1	mags+nr	genus	177942	0.1941
+R2A_B_D1	mags+nr	species	161466	0.1761
+R2A_B_D1	mags+nr	family	39031	0.0426
+R2A_B_D1	mags+nr	order	10453	0.0114
+R2A_B_D1	mags+nr	class	4700	0.0051
+R2A_B_D1	mags+nr	phylum	3963	0.0043
+R2A_B_D1	mags+nr	domain	3903	0.0043
+R2A_B_D1	mags+nr	root only	1408	0.0015
+R2A_B_D1	mags+refseq_ref	unclassified	536947	0.5856
+R2A_B_D1	mags+refseq_ref	genus	176785	0.1928
+R2A_B_D1	mags+refseq_ref	species	144509	0.1576
+R2A_B_D1	mags+refseq_ref	family	38623	0.0421
+R2A_B_D1	mags+refseq_ref	order	10161	0.0111
+R2A_B_D1	mags+refseq_ref	domain	4267	0.0047
+R2A_B_D1	mags+refseq_ref	class	3769	0.0041
+R2A_B_D1	mags+refseq_ref	phylum	1761	0.0019
+R2A_B_D1	mags+refseq_ref	root only	92	0.0001
+R2A_B_D1	mags_strict	unclassified	656706	0.7162
+R2A_B_D1	mags_strict	genus	113792	0.1241
+R2A_B_D1	mags_strict	species	106224	0.1158
+R2A_B_D1	mags_strict	family	25231	0.0275
+R2A_B_D1	mags_strict	order	7235	0.0079
+R2A_B_D1	mags_strict	domain	3542	0.0039
+R2A_B_D1	mags_strict	class	2591	0.0028
+R2A_B_D1	mags_strict	phylum	1510	0.0016
+R2A_B_D1	mags_strict	root only	83	0.0001
+R2A_B_D1	mags_strict+nr	unclassified	541064	0.5901
+R2A_B_D1	mags_strict+nr	species	201423	0.2197
+R2A_B_D1	mags_strict+nr	genus	123433	0.1346
+R2A_B_D1	mags_strict+nr	family	27743	0.0303
+R2A_B_D1	mags_strict+nr	order	8683	0.0095
+R2A_B_D1	mags_strict+nr	phylum	4630	0.0050
+R2A_B_D1	mags_strict+nr	class	4610	0.0050
+R2A_B_D1	mags_strict+nr	domain	3542	0.0039
+R2A_B_D1	mags_strict+nr	root only	1786	0.0019
+R2A_B_D1	mags_strict+refseq_ref	unclassified	568096	0.6196
+R2A_B_D1	mags_strict+refseq_ref	species	181474	0.1979
+R2A_B_D1	mags_strict+refseq_ref	genus	122096	0.1332
+R2A_B_D1	mags_strict+refseq_ref	family	27373	0.0299
+R2A_B_D1	mags_strict+refseq_ref	order	8359	0.0091
+R2A_B_D1	mags_strict+refseq_ref	domain	3988	0.0043
+R2A_B_D1	mags_strict+refseq_ref	class	3499	0.0038
+R2A_B_D1	mags_strict+refseq_ref	phylum	1929	0.0021
+R2A_B_D1	mags_strict+refseq_ref	root only	100	0.0001
+R2_C_D1	mags	unclassified	272968	0.5478
+R2_C_D1	mags	genus	114896	0.2306
+R2_C_D1	mags	species	91521	0.1837
+R2_C_D1	mags	family	11099	0.0223
+R2_C_D1	mags	order	3212	0.0064
+R2_C_D1	mags	domain	2107	0.0042
+R2_C_D1	mags	class	1362	0.0027
+R2_C_D1	mags	phylum	1056	0.0021
+R2_C_D1	mags	root only	94	0.0002
+R2_C_D1	mags+nr	unclassified	223210	0.4479
+R2_C_D1	mags+nr	species	132437	0.2658
+R2_C_D1	mags+nr	genus	119684	0.2402
+R2_C_D1	mags+nr	family	12244	0.0246
+R2_C_D1	mags+nr	order	4127	0.0083
+R2_C_D1	mags+nr	domain	2107	0.0042
+R2_C_D1	mags+nr	class	2022	0.0041
+R2_C_D1	mags+nr	phylum	1873	0.0038
+R2_C_D1	mags+nr	root only	611	0.0012
+R2_C_D1	mags+refseq_ref	unclassified	229147	0.4598
+R2_C_D1	mags+refseq_ref	species	130304	0.2615
+R2_C_D1	mags+refseq_ref	genus	117675	0.2361
+R2_C_D1	mags+refseq_ref	family	11992	0.0241
+R2_C_D1	mags+refseq_ref	order	3899	0.0078
+R2_C_D1	mags+refseq_ref	domain	2272	0.0046
+R2_C_D1	mags+refseq_ref	class	1683	0.0034
+R2_C_D1	mags+refseq_ref	phylum	1233	0.0025
+R2_C_D1	mags+refseq_ref	root only	110	0.0002
+R2_C_D1	mags_strict	unclassified	291088	0.5841
+R2_C_D1	mags_strict	species	96616	0.1939
+R2_C_D1	mags_strict	genus	92672	0.1860
+R2_C_D1	mags_strict	family	10602	0.0213
+R2_C_D1	mags_strict	order	3038	0.0061
+R2_C_D1	mags_strict	domain	1974	0.0040
+R2_C_D1	mags_strict	class	1226	0.0025
+R2_C_D1	mags_strict	phylum	1011	0.0020
+R2_C_D1	mags_strict	root only	88	0.0002
+R2_C_D1	mags_strict+nr	unclassified	235791	0.4732
+R2_C_D1	mags_strict+nr	species	141973	0.2849
+R2_C_D1	mags_strict+nr	genus	97961	0.1966
+R2_C_D1	mags_strict+nr	family	11947	0.0240
+R2_C_D1	mags_strict+nr	order	4041	0.0081
+R2_C_D1	mags_strict+nr	phylum	1977	0.0040
+R2_C_D1	mags_strict+nr	domain	1974	0.0040
+R2_C_D1	mags_strict+nr	class	1962	0.0039
+R2_C_D1	mags_strict+nr	root only	689	0.0014
+R2_C_D1	mags_strict+refseq_ref	unclassified	241662	0.4850
+R2_C_D1	mags_strict+refseq_ref	species	140253	0.2815
+R2_C_D1	mags_strict+refseq_ref	genus	95882	0.1924
+R2_C_D1	mags_strict+refseq_ref	family	11623	0.0233
+R2_C_D1	mags_strict+refseq_ref	order	3813	0.0077
+R2_C_D1	mags_strict+refseq_ref	domain	2163	0.0043
+R2_C_D1	mags_strict+refseq_ref	class	1603	0.0032
+R2_C_D1	mags_strict+refseq_ref	phylum	1210	0.0024
+R2_C_D1	mags_strict+refseq_ref	root only	106	0.0002
