@@ -1,0 +1,313 @@
+sample	guild	scope	n_species	unassembled_pairs	per_million_unassembled	per_million_total	coverm_pairs	coverm_per_million_total	unassembled_over_coverm
+R1_A_D1	methanogen	leaf calls on the guild species	1	593	58.175	20.57	74896	2598	0.0079176
+R1_A_D1	methylamine_user	leaf calls on the guild species	1	593	58.175	20.57	74896	2598	0.0079176
+R1_A_D1	mepn_consumer	leaf calls on the guild species	39	195559	19185	6783.7	1.306e+06	45305	0.14973
+R1_A_D1	betaine_reducer	leaf calls on the guild species	18	146718	14393	5089.4	1.4741e+06	51134	0.099532
+R1_A_D1	tma_candidate_one_sided	leaf calls on the guild species	36	59980	5884.2	2080.6	1.4739e+06	51129	0.040693
+R1_A_D1	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		592	58.077	20.536			
+R1_A_D1	Methanosarcinales_any_call	any call in the lineage		1185	116.25	41.106			
+R1_A_D1	Halobacteria_any_call	any call in the lineage		427782	41966	14839			
+R1_A_D2	methanogen	leaf calls on the guild species	1	662	66.235	23.127	76418	2669.7	0.0086629
+R1_A_D2	methylamine_user	leaf calls on the guild species	1	662	66.235	23.127	76418	2669.7	0.0086629
+R1_A_D2	mepn_consumer	leaf calls on the guild species	39	175101	17519	6117.2	1.4085e+06	49207	0.12432
+R1_A_D2	betaine_reducer	leaf calls on the guild species	18	163538	16363	5713.3	1.5176e+06	53018	0.10776
+R1_A_D2	tma_candidate_one_sided	leaf calls on the guild species	36	50488	5051.5	1763.8	1.7581e+06	61419	0.028718
+R1_A_D2	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		710	71.038	24.804			
+R1_A_D2	Methanosarcinales_any_call	any call in the lineage		1372	137.27	47.931			
+R1_A_D2	Halobacteria_any_call	any call in the lineage		240098	24023	8387.9			
+R1_A_H2O	methanogen	leaf calls on the guild species	1	2327	263.58	88.022	2220	83.975	1.0482
+R1_A_H2O	methylamine_user	leaf calls on the guild species	1	2327	263.58	88.022	2220	83.975	1.0482
+R1_A_H2O	mepn_consumer	leaf calls on the guild species	39	79386	8992.1	3002.9	1.3575e+05	5135.1	0.58478
+R1_A_H2O	betaine_reducer	leaf calls on the guild species	18	33294	3771.2	1259.4	29132	1102	1.1428
+R1_A_H2O	tma_candidate_one_sided	leaf calls on the guild species	36	65955	7470.7	2494.9	1.2027e+05	4549.3	0.54841
+R1_A_H2O	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		60	6.7962	2.2696			
+R1_A_H2O	Methanosarcinales_any_call	any call in the lineage		2387	270.38	90.292			
+R1_A_H2O	Halobacteria_any_call	any call in the lineage		326365	36967	12345			
+R1_B_D1	methanogen	leaf calls on the guild species	1	12152	914.66	405.84	21622	722.12	0.56201
+R1_B_D1	methylamine_user	leaf calls on the guild species	1	12152	914.66	405.84	21622	722.12	0.56201
+R1_B_D1	mepn_consumer	leaf calls on the guild species	39	288509	21716	9635.3	2.1731e+06	72576	0.13276
+R1_B_D1	betaine_reducer	leaf calls on the guild species	18	145966	10987	4874.8	6.3519e+05	21213	0.2298
+R1_B_D1	tma_candidate_one_sided	leaf calls on the guild species	36	87158	6560.2	2910.8	1.5186e+06	50715	0.057396
+R1_B_D1	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		308	23.183	10.286			
+R1_B_D1	Methanosarcinales_any_call	any call in the lineage		12460	937.84	416.12			
+R1_B_D1	Halobacteria_any_call	any call in the lineage		653333	49175	21819			
+R1_B_D2	methanogen	leaf calls on the guild species	1	13384	1272.3	462.72	19176	662.97	0.69796
+R1_B_D2	methylamine_user	leaf calls on the guild species	1	13384	1272.3	462.72	19176	662.97	0.69796
+R1_B_D2	mepn_consumer	leaf calls on the guild species	39	237742	22600	8219.4	1.744e+06	60293	0.13632
+R1_B_D2	betaine_reducer	leaf calls on the guild species	18	157499	14972	5445.2	8.3273e+05	28790	0.18914
+R1_B_D2	tma_candidate_one_sided	leaf calls on the guild species	36	75837	7209.2	2621.9	1.8396e+06	63601	0.041224
+R1_B_D2	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		380	36.123	13.138			
+R1_B_D2	Methanosarcinales_any_call	any call in the lineage		13764	1308.4	475.86			
+R1_B_D2	Halobacteria_any_call	any call in the lineage		279943	26612	9678.4			
+R1_B_H2O	methanogen	leaf calls on the guild species	1	3393	564.16	108.72	3288.5	105.38	1.0318
+R1_B_H2O	methylamine_user	leaf calls on the guild species	1	3393	564.16	108.72	3288.5	105.38	1.0318
+R1_B_H2O	mepn_consumer	leaf calls on the guild species	39	105353	17517	3375.9	2.4588e+05	7878.9	0.42847
+R1_B_H2O	betaine_reducer	leaf calls on the guild species	18	43661	7259.6	1399.1	44240	1417.6	0.98692
+R1_B_H2O	tma_candidate_one_sided	leaf calls on the guild species	36	79818	13272	2557.7	2.136e+05	6844.6	0.37368
+R1_B_H2O	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		76	12.637	2.4353			
+R1_B_H2O	Methanosarcinales_any_call	any call in the lineage		3469	576.8	111.16			
+R1_B_H2O	Halobacteria_any_call	any call in the lineage		218704	36365	7008.1			
+R1_C_D1	methanogen	leaf calls on the guild species	1	7994	763.04	359.32	29043	1305.4	0.27525
+R1_C_D1	methylamine_user	leaf calls on the guild species	1	7994	763.04	359.32	29043	1305.4	0.27525
+R1_C_D1	mepn_consumer	leaf calls on the guild species	39	228364	21798	10265	1.0611e+06	47694	0.21522
+R1_C_D1	betaine_reducer	leaf calls on the guild species	18	135138	12899	6074.3	3.8289e+05	17211	0.35294
+R1_C_D1	tma_candidate_one_sided	leaf calls on the guild species	36	77907	7436.3	3501.8	1.0474e+06	47080	0.07438
+R1_C_D1	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		288	27.49	12.945			
+R1_C_D1	Methanosarcinales_any_call	any call in the lineage		8282	790.53	372.27			
+R1_C_D1	Halobacteria_any_call	any call in the lineage		619037	59088	27825			
+R1_C_D2	methanogen	leaf calls on the guild species	1	10307	955.13	456.24	27030	1196.5	0.38132
+R1_C_D2	methylamine_user	leaf calls on the guild species	1	10307	955.13	456.24	27030	1196.5	0.38132
+R1_C_D2	mepn_consumer	leaf calls on the guild species	39	290664	26935	12866	1.4879e+06	65862	0.19535
+R1_C_D2	betaine_reducer	leaf calls on the guild species	18	134344	12449	5946.7	4.3189e+05	19117	0.31106
+R1_C_D2	tma_candidate_one_sided	leaf calls on the guild species	36	83394	7727.9	3691.4	1.3452e+06	59544	0.061995
+R1_C_D2	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		296	27.43	13.102			
+R1_C_D2	Methanosarcinales_any_call	any call in the lineage		10603	982.56	469.34			
+R1_C_D2	Halobacteria_any_call	any call in the lineage		684896	63468	30317			
+R1_C_H2O	methanogen	leaf calls on the guild species	1	7698	920.55	259.26	7614	256.43	1.011
+R1_C_H2O	methylamine_user	leaf calls on the guild species	1	7698	920.55	259.26	7614	256.43	1.011
+R1_C_H2O	mepn_consumer	leaf calls on the guild species	39	242533	29003	8168.1	4.5412e+05	15294	0.53408
+R1_C_H2O	betaine_reducer	leaf calls on the guild species	18	138590	16573	4667.5	3.3308e+05	11217	0.41609
+R1_C_H2O	tma_candidate_one_sided	leaf calls on the guild species	36	155998	18655	5253.7	3.3005e+05	11116	0.47264
+R1_C_H2O	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		249	29.776	8.3859			
+R1_C_H2O	Methanosarcinales_any_call	any call in the lineage		7947	950.32	267.64			
+R1_C_H2O	Halobacteria_any_call	any call in the lineage		180175	21546	6068			
+R2A_A_D1	methanogen	leaf calls on the guild species	1	11	0.49242	0.40285	10.5	0.38454	1.0476
+R2A_A_D1	methylamine_user	leaf calls on the guild species	1	11	0.49242	0.40285	10.5	0.38454	1.0476
+R2A_A_D1	mepn_consumer	leaf calls on the guild species	39	35429	1586	1297.5	55860	2045.8	0.63425
+R2A_A_D1	betaine_reducer	leaf calls on the guild species	18	2903	129.95	106.32	2857.5	104.65	1.0159
+R2A_A_D1	tma_candidate_one_sided	leaf calls on the guild species	36	90069	4031.9	3298.6	1.6218e+05	5939.6	0.55536
+R2A_A_D1	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		20	0.8953	0.73246			
+R2A_A_D1	Methanosarcinales_any_call	any call in the lineage		31	1.3877	1.1353			
+R2A_A_D1	Halobacteria_any_call	any call in the lineage		6280	281.12	229.99			
+R2A_A_D2	methanogen	leaf calls on the guild species	1	8	0.32974	0.2816	3.5	0.1232	2.2857
+R2A_A_D2	methylamine_user	leaf calls on the guild species	1	8	0.32974	0.2816	3.5	0.1232	2.2857
+R2A_A_D2	mepn_consumer	leaf calls on the guild species	39	40831	1683	1437.2	58239	2050	0.70109
+R2A_A_D2	betaine_reducer	leaf calls on the guild species	18	268	11.046	9.4335	249	8.7647	1.0763
+R2A_A_D2	tma_candidate_one_sided	leaf calls on the guild species	36	93942	3872.1	3306.7	2.6069e+05	9176.2	0.36036
+R2A_A_D2	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		27	1.1129	0.95039			
+R2A_A_D2	Methanosarcinales_any_call	any call in the lineage		35	1.4426	1.232			
+R2A_A_D2	Halobacteria_any_call	any call in the lineage		8662	357.03	304.9			
+R2A_A_H2O	methanogen	leaf calls on the guild species	1	17	1.0114	0.55373	5.5	0.17915	3.0909
+R2A_A_H2O	methylamine_user	leaf calls on the guild species	1	17	1.0114	0.55373	5.5	0.17915	3.0909
+R2A_A_H2O	mepn_consumer	leaf calls on the guild species	39	9652	574.25	314.39	9479	308.75	1.0183
+R2A_A_H2O	betaine_reducer	leaf calls on the guild species	18	998	59.376	32.507	780	25.406	1.2795
+R2A_A_H2O	tma_candidate_one_sided	leaf calls on the guild species	36	20427	1215.3	665.35	3.8503e+05	12541	0.053053
+R2A_A_H2O	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		45	2.6773	1.4658			
+R2A_A_H2O	Methanosarcinales_any_call	any call in the lineage		62	3.6887	2.0195			
+R2A_A_H2O	Halobacteria_any_call	any call in the lineage		58798	3498.2	1915.2			
+R2A_B_D1	methanogen	leaf calls on the guild species	1	49	2.4955	2.2832	36.5	1.7007	1.3425
+R2A_B_D1	methylamine_user	leaf calls on the guild species	1	49	2.4955	2.2832	36.5	1.7007	1.3425
+R2A_B_D1	mepn_consumer	leaf calls on the guild species	39	33075	1684.4	1541.1	77886	3629.1	0.42466
+R2A_B_D1	betaine_reducer	leaf calls on the guild species	18	1532	78.022	71.384	1390	64.768	1.1022
+R2A_B_D1	tma_candidate_one_sided	leaf calls on the guild species	36	125554	6394.2	5850.2	2.3529e+05	10964	0.5336
+R2A_B_D1	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		12	0.61114	0.55914			
+R2A_B_D1	Methanosarcinales_any_call	any call in the lineage		61	3.1066	2.8423			
+R2A_B_D1	Halobacteria_any_call	any call in the lineage		11871	604.57	553.13			
+R2A_B_D2	methanogen	leaf calls on the guild species	1	5	0.25211	0.2199	3	0.13194	1.6667
+R2A_B_D2	methylamine_user	leaf calls on the guild species	1	5	0.25211	0.2199	3	0.13194	1.6667
+R2A_B_D2	mepn_consumer	leaf calls on the guild species	39	11103	559.83	488.31	11128	489.43	0.99771
+R2A_B_D2	betaine_reducer	leaf calls on the guild species	18	336	16.942	14.777	313	13.766	1.0735
+R2A_B_D2	tma_candidate_one_sided	leaf calls on the guild species	36	123937	6249.1	5450.7	2.505e+05	11017	0.49476
+R2A_B_D2	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		29	1.4622	1.2754			
+R2A_B_D2	Methanosarcinales_any_call	any call in the lineage		34	1.7143	1.4953			
+R2A_B_D2	Halobacteria_any_call	any call in the lineage		3457	174.31	152.04			
+R2A_B_H2O	methanogen	leaf calls on the guild species	1	35	2.5359	1.2924	15	0.5539	2.3333
+R2A_B_H2O	methylamine_user	leaf calls on the guild species	1	35	2.5359	1.2924	15	0.5539	2.3333
+R2A_B_H2O	mepn_consumer	leaf calls on the guild species	39	5419	392.62	200.1	5403	199.51	1.003
+R2A_B_H2O	betaine_reducer	leaf calls on the guild species	18	736	53.326	27.178	524.5	19.368	1.4032
+R2A_B_H2O	tma_candidate_one_sided	leaf calls on the guild species	36	30658	2221.3	1132.1	2.887e+05	10661	0.10619
+R2A_B_H2O	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		57	4.1298	2.1048			
+R2A_B_H2O	Methanosarcinales_any_call	any call in the lineage		92	6.6657	3.3972			
+R2A_B_H2O	Halobacteria_any_call	any call in the lineage		16432	1190.6	606.77			
+R2A_C_D1	methanogen	leaf calls on the guild species	1	3	0.17213	0.13501	1	0.045003	3
+R2A_C_D1	methylamine_user	leaf calls on the guild species	1	3	0.17213	0.13501	1	0.045003	3
+R2A_C_D1	mepn_consumer	leaf calls on the guild species	39	31099	1784.4	1399.5	56628	2548.4	0.54918
+R2A_C_D1	betaine_reducer	leaf calls on the guild species	18	504	28.918	22.681	481	21.646	1.0478
+R2A_C_D1	tma_candidate_one_sided	leaf calls on the guild species	36	100595	5771.8	4527.1	6.7688e+05	30462	0.14862
+R2A_C_D1	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		15	0.86065	0.67504			
+R2A_C_D1	Methanosarcinales_any_call	any call in the lineage		18	1.0328	0.81005			
+R2A_C_D1	Halobacteria_any_call	any call in the lineage		10699	613.87	481.49			
+R2A_C_D2	methanogen	leaf calls on the guild species	1	21	1.3119	0.78822	6	0.22521	3.5
+R2A_C_D2	methylamine_user	leaf calls on the guild species	1	21	1.3119	0.78822	6	0.22521	3.5
+R2A_C_D2	mepn_consumer	leaf calls on the guild species	39	11887	742.58	446.17	24362	914.43	0.48792
+R2A_C_D2	betaine_reducer	leaf calls on the guild species	18	393	24.551	14.751	253.5	9.515	1.5503
+R2A_C_D2	tma_candidate_one_sided	leaf calls on the guild species	36	34123	2131.6	1280.8	7.9075e+05	29681	0.043152
+R2A_C_D2	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		23	1.4368	0.86329			
+R2A_C_D2	Methanosarcinales_any_call	any call in the lineage		44	2.7487	1.6515			
+R2A_C_D2	Halobacteria_any_call	any call in the lineage		3051	190.59	114.52			
+R2A_C_H2O	methanogen	leaf calls on the guild species	1	35	1.4771	1.0945	10	0.31273	3.5
+R2A_C_H2O	methylamine_user	leaf calls on the guild species	1	35	1.4771	1.0945	10	0.31273	3.5
+R2A_C_H2O	mepn_consumer	leaf calls on the guild species	39	4885	206.17	152.77	4594.5	143.68	1.0632
+R2A_C_H2O	betaine_reducer	leaf calls on the guild species	18	397	16.755	12.415	305.5	9.5538	1.2995
+R2A_C_H2O	tma_candidate_one_sided	leaf calls on the guild species	36	77581	3274.2	2426.2	2.5839e+05	8080.6	0.30025
+R2A_C_H2O	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		133	5.6131	4.1593			
+R2A_C_H2O	Methanosarcinales_any_call	any call in the lineage		168	7.0902	5.2538			
+R2A_C_H2O	Halobacteria_any_call	any call in the lineage		11564	488.04	361.64			
+R2_A_D1	methanogen	leaf calls on the guild species	1	10700	666.74	338.56	11186	353.96	0.95651
+R2_A_D1	methylamine_user	leaf calls on the guild species	1	10700	666.74	338.56	11186	353.96	0.95651
+R2_A_D1	mepn_consumer	leaf calls on the guild species	39	337694	21042	10685	1.6259e+06	51447	0.20769
+R2_A_D1	betaine_reducer	leaf calls on the guild species	18	101491	6324.1	3211.3	1.4164e+06	44818	0.071652
+R2_A_D1	tma_candidate_one_sided	leaf calls on the guild species	36	137564	8571.9	4352.7	9.9121e+05	31363	0.13878
+R2_A_D1	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		382	23.803	12.087			
+R2_A_D1	Methanosarcinales_any_call	any call in the lineage		11082	690.54	350.65			
+R2_A_D1	Halobacteria_any_call	any call in the lineage		455955	28411	14427			
+R2_A_D2	methanogen	leaf calls on the guild species	1	1595	160.31	59.833	1511.5	56.701	1.0552
+R2_A_D2	methylamine_user	leaf calls on the guild species	1	1595	160.31	59.833	1511.5	56.701	1.0552
+R2_A_D2	mepn_consumer	leaf calls on the guild species	39	261071	26239	9793.6	1.6008e+06	60052	0.16309
+R2_A_D2	betaine_reducer	leaf calls on the guild species	18	100323	10083	3763.4	1.536e+05	5761.9	0.65316
+R2_A_D2	tma_candidate_one_sided	leaf calls on the guild species	36	129957	13062	4875.1	1.6472e+05	6179.1	0.78896
+R2_A_D2	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		119	11.96	4.4641			
+R2_A_D2	Methanosarcinales_any_call	any call in the lineage		1714	172.27	64.297			
+R2_A_D2	Halobacteria_any_call	any call in the lineage		1219372	1.2256e+05	45742			
+R2_A_H2O	methanogen	leaf calls on the guild species	1	21	6.1309	0.86546	9.5	0.39152	2.2105
+R2_A_H2O	methylamine_user	leaf calls on the guild species	1	21	6.1309	0.86546	9.5	0.39152	2.2105
+R2_A_H2O	mepn_consumer	leaf calls on the guild species	39	12792	3734.6	527.19	1.6466e+06	67862	0.0077685
+R2_A_H2O	betaine_reducer	leaf calls on the guild species	18	797	232.68	32.846	641.5	26.438	1.2424
+R2_A_H2O	tma_candidate_one_sided	leaf calls on the guild species	36	621	181.3	25.593	727.5	29.982	0.85361
+R2_A_H2O	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		11	3.2114	0.45334			
+R2_A_H2O	Methanosarcinales_any_call	any call in the lineage		32	9.3423	1.3188			
+R2_A_H2O	Halobacteria_any_call	any call in the lineage		646521	1.8875e+05	26645			
+R2_B_D1	methanogen	leaf calls on the guild species	1	10355	707.08	437.69	27789	1174.6	0.37263
+R2_B_D1	methylamine_user	leaf calls on the guild species	1	10355	707.08	437.69	27789	1174.6	0.37263
+R2_B_D1	mepn_consumer	leaf calls on the guild species	39	390150	26641	16491	1.092e+06	46156	0.35729
+R2_B_D1	betaine_reducer	leaf calls on the guild species	18	148976	10173	6297	3.534e+05	14938	0.42154
+R2_B_D1	tma_candidate_one_sided	leaf calls on the guild species	36	153294	10468	6479.5	8.1038e+05	34254	0.18916
+R2_B_D1	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		310	21.168	13.103			
+R2_B_D1	Methanosarcinales_any_call	any call in the lineage		10665	728.25	450.79			
+R2_B_D1	Halobacteria_any_call	any call in the lineage		671694	45866	28392			
+R2_B_D2	methanogen	leaf calls on the guild species	1	12310	697.03	318.25	13292	343.64	0.92612
+R2_B_D2	methylamine_user	leaf calls on the guild species	1	12310	697.03	318.25	13292	343.64	0.92612
+R2_B_D2	mepn_consumer	leaf calls on the guild species	39	283835	16072	7338	3.32e+06	85833	0.085491
+R2_B_D2	betaine_reducer	leaf calls on the guild species	18	133186	7541.4	3443.3	1.0499e+06	27143	0.12685
+R2_B_D2	tma_candidate_one_sided	leaf calls on the guild species	36	134418	7611.2	3475.1	2.2069e+06	57054	0.060909
+R2_B_D2	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		689	39.013	17.813			
+R2_B_D2	Methanosarcinales_any_call	any call in the lineage		12999	736.04	336.06			
+R2_B_D2	Halobacteria_any_call	any call in the lineage		680821	38550	17601			
+R2_B_H2O	methanogen	leaf calls on the guild species	1	51	16.607	2.6407	44	2.2783	1.1591
+R2_B_H2O	methylamine_user	leaf calls on the guild species	1	51	16.607	2.6407	44	2.2783	1.1591
+R2_B_H2O	mepn_consumer	leaf calls on the guild species	39	14104	4592.7	730.29	1.262e+06	65344	0.011176
+R2_B_H2O	betaine_reducer	leaf calls on the guild species	18	1208	393.36	62.549	1042	53.954	1.1593
+R2_B_H2O	tma_candidate_one_sided	leaf calls on the guild species	36	1962	638.88	101.59	1935.5	100.22	1.0137
+R2_B_H2O	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		9	2.9307	0.46601			
+R2_B_H2O	Methanosarcinales_any_call	any call in the lineage		60	19.538	3.1068			
+R2_B_H2O	Halobacteria_any_call	any call in the lineage		541150	1.7621e+05	28020			
+R2_C_D1	methanogen	leaf calls on the guild species	1	11320	867.34	424.99	24112	905.23	0.46949
+R2_C_D1	methylamine_user	leaf calls on the guild species	1	11320	867.34	424.99	24112	905.23	0.46949
+R2_C_D1	mepn_consumer	leaf calls on the guild species	39	298401	22864	11203	1.4949e+06	56126	0.19961
+R2_C_D1	betaine_reducer	leaf calls on the guild species	18	138159	10586	5187	2.7434e+05	10300	0.50361
+R2_C_D1	tma_candidate_one_sided	leaf calls on the guild species	36	105533	8086	3962.1	1.0832e+06	40668	0.097426
+R2_C_D1	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		353	27.047	13.253			
+R2_C_D1	Methanosarcinales_any_call	any call in the lineage		11673	894.39	438.25			
+R2_C_D1	Halobacteria_any_call	any call in the lineage		420293	32203	15779			
+R2_C_D2	methanogen	leaf calls on the guild species	1	3231	322.65	182.15	3054.5	172.2	1.0578
+R2_C_D2	methylamine_user	leaf calls on the guild species	1	3231	322.65	182.15	3054.5	172.2	1.0578
+R2_C_D2	mepn_consumer	leaf calls on the guild species	39	341422	34095	19248	1.0532e+06	59377	0.32417
+R2_C_D2	betaine_reducer	leaf calls on the guild species	18	117229	11707	6609	4.8736e+05	27476	0.24054
+R2_C_D2	tma_candidate_one_sided	leaf calls on the guild species	36	200843	20057	11323	4.5606e+05	25711	0.44039
+R2_C_D2	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		160	15.978	9.0203			
+R2_C_D2	Methanosarcinales_any_call	any call in the lineage		3391	338.63	191.17			
+R2_C_D2	Halobacteria_any_call	any call in the lineage		311196	31077	17544			
+R2_C_H2O	methanogen	leaf calls on the guild species	1	32	10.066	1.3065	27.5	1.1228	1.1636
+R2_C_H2O	methylamine_user	leaf calls on the guild species	1	32	10.066	1.3065	27.5	1.1228	1.1636
+R2_C_H2O	mepn_consumer	leaf calls on the guild species	39	14770	4646.2	603.02	1.7958e+06	73318	0.0082247
+R2_C_H2O	betaine_reducer	leaf calls on the guild species	18	1538	483.81	62.792	1367	55.811	1.1251
+R2_C_H2O	tma_candidate_one_sided	leaf calls on the guild species	36	1698	534.14	69.325	1832	74.796	0.92686
+R2_C_H2O	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		7	2.202	0.28579			
+R2_C_H2O	Methanosarcinales_any_call	any call in the lineage		39	12.268	1.5923			
+R2_C_H2O	Halobacteria_any_call	any call in the lineage		626670	1.9713e+05	25585			
+R2_restored_C_black	methanogen	leaf calls on the guild species	1	7238	552.42	267.76	31066	1149.2	0.23299
+R2_restored_C_black	methylamine_user	leaf calls on the guild species	1	7238	552.42	267.76	31066	1149.2	0.23299
+R2_restored_C_black	mepn_consumer	leaf calls on the guild species	39	222426	16976	8228.5	1.2932e+06	47843	0.17199
+R2_restored_C_black	betaine_reducer	leaf calls on the guild species	18	70811	5404.4	2619.6	1.336e+05	4942.5	0.53001
+R2_restored_C_black	tma_candidate_one_sided	leaf calls on the guild species	36	116354	8880.4	4304.4	9.2849e+05	34349	0.12532
+R2_restored_C_black	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		296	22.591	10.95			
+R2_restored_C_black	Methanosarcinales_any_call	any call in the lineage		7534	575.01	278.71			
+R2_restored_C_black	Halobacteria_any_call	any call in the lineage		238201	18180	8812.1			
+R2_restored_D_shore	methanogen	leaf calls on the guild species	1	338	32.981	15.473	319.5	14.626	1.0579
+R2_restored_D_shore	methylamine_user	leaf calls on the guild species	1	338	32.981	15.473	319.5	14.626	1.0579
+R2_restored_D_shore	mepn_consumer	leaf calls on the guild species	39	37232	3633	1704.4	1.7516e+05	8018.3	0.21256
+R2_restored_D_shore	betaine_reducer	leaf calls on the guild species	18	4220	411.78	193.18	3377	154.59	1.2496
+R2_restored_D_shore	tma_candidate_one_sided	leaf calls on the guild species	36	101868	9940.1	4663.3	1.7028e+05	7795	0.59824
+R2_restored_D_shore	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		15	1.4637	0.68667			
+R2_restored_D_shore	Methanosarcinales_any_call	any call in the lineage		353	34.445	16.16			
+R2_restored_D_shore	Halobacteria_any_call	any call in the lineage		162765	15882	7451			
+R2_restored_H2O	methanogen	leaf calls on the guild species	1	1	0.42525	0.03809	1	0.03809	1
+R2_restored_H2O	methylamine_user	leaf calls on the guild species	1	1	0.42525	0.03809	1	0.03809	1
+R2_restored_H2O	mepn_consumer	leaf calls on the guild species	39	3491	1484.6	132.97	4458.5	169.82	0.783
+R2_restored_H2O	betaine_reducer	leaf calls on the guild species	18	823	349.98	31.348	49	1.8664	16.796
+R2_restored_H2O	tma_candidate_one_sided	leaf calls on the guild species	36	1804	767.16	68.715	1642.5	62.563	1.0983
+R2_restored_H2O	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		0	0	0			
+R2_restored_H2O	Methanosarcinales_any_call	any call in the lineage		1	0.42525	0.03809			
+R2_restored_H2O	Halobacteria_any_call	any call in the lineage		1373	583.87	52.298			
+SF2_A_D1	methanogen	leaf calls on the guild species	1	70	3.2435	2.821	5.5	0.22165	12.727
+SF2_A_D1	methylamine_user	leaf calls on the guild species	1	70	3.2435	2.821	5.5	0.22165	12.727
+SF2_A_D1	mepn_consumer	leaf calls on the guild species	39	918	42.537	36.995	770	31.03	1.1922
+SF2_A_D1	betaine_reducer	leaf calls on the guild species	18	50	2.3168	2.015	57	2.2971	0.87719
+SF2_A_D1	tma_candidate_one_sided	leaf calls on the guild species	36	40404	1872.2	1628.3	1.0538e+05	4246.9	0.3834
+SF2_A_D1	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		100	4.6336	4.0299			
+SF2_A_D1	Methanosarcinales_any_call	any call in the lineage		170	7.8771	6.8509			
+SF2_A_D1	Halobacteria_any_call	any call in the lineage		4639	214.95	186.95			
+SF2_A_D2	methanogen	leaf calls on the guild species	1	78	3.3033	2.668	77	2.6338	1.013
+SF2_A_D2	methylamine_user	leaf calls on the guild species	1	78	3.3033	2.668	77	2.6338	1.013
+SF2_A_D2	mepn_consumer	leaf calls on the guild species	39	3007	127.35	102.86	3017.5	103.22	0.99652
+SF2_A_D2	betaine_reducer	leaf calls on the guild species	18	151	6.3949	5.165	117.5	4.0191	1.2851
+SF2_A_D2	tma_candidate_one_sided	leaf calls on the guild species	36	72890	3086.9	2493.2	4.1343e+05	14142	0.1763
+SF2_A_D2	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		820	34.727	28.049			
+SF2_A_D2	Methanosarcinales_any_call	any call in the lineage		898	38.031	30.717			
+SF2_A_D2	Halobacteria_any_call	any call in the lineage		60822	2575.8	2080.4			
+SF2_A_H2O	methanogen	leaf calls on the guild species	1	338	14.636	10.519	30	0.93364	11.267
+SF2_A_H2O	methylamine_user	leaf calls on the guild species	1	338	14.636	10.519	30	0.93364	11.267
+SF2_A_H2O	mepn_consumer	leaf calls on the guild species	39	1202	52.049	37.408	1844.5	57.404	0.65167
+SF2_A_H2O	betaine_reducer	leaf calls on the guild species	18	156	6.7551	4.855	143.5	4.4659	1.0871
+SF2_A_H2O	tma_candidate_one_sided	leaf calls on the guild species	36	41498	1796.9	1291.5	2.3389e+05	7278.9	0.17743
+SF2_A_H2O	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		316	13.683	9.8344			
+SF2_A_H2O	Methanosarcinales_any_call	any call in the lineage		654	28.319	20.353			
+SF2_A_H2O	Halobacteria_any_call	any call in the lineage		3988	172.69	124.11			
+SF2_B_D1	methanogen	leaf calls on the guild species	1	43	1.892	1.5637	19	0.69093	2.2632
+SF2_B_D1	methylamine_user	leaf calls on the guild species	1	43	1.892	1.5637	19	0.69093	2.2632
+SF2_B_D1	mepn_consumer	leaf calls on the guild species	39	6404	281.78	232.88	5121.5	186.24	1.2504
+SF2_B_D1	betaine_reducer	leaf calls on the guild species	18	307	13.508	11.164	247	8.9821	1.2429
+SF2_B_D1	tma_candidate_one_sided	leaf calls on the guild species	36	73099	3216.4	2658.2	85531	3110.3	0.85465
+SF2_B_D1	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		209	9.196	7.6003			
+SF2_B_D1	Methanosarcinales_any_call	any call in the lineage		252	11.088	9.164			
+SF2_B_D1	Halobacteria_any_call	any call in the lineage		199691	8786.4	7261.7			
+SF2_B_D2	methanogen	leaf calls on the guild species	1	45	1.9864	1.666	25.5	0.94409	1.7647
+SF2_B_D2	methylamine_user	leaf calls on the guild species	1	45	1.9864	1.666	25.5	0.94409	1.7647
+SF2_B_D2	mepn_consumer	leaf calls on the guild species	39	13969	616.62	517.18	11600	429.45	1.2043
+SF2_B_D2	betaine_reducer	leaf calls on the guild species	18	914	40.346	33.839	757	28.026	1.2074
+SF2_B_D2	tma_candidate_one_sided	leaf calls on the guild species	36	102788	4537.3	3805.5	1.2472e+05	4617.5	0.82415
+SF2_B_D2	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		313	13.816	11.588			
+SF2_B_D2	Methanosarcinales_any_call	any call in the lineage		358	15.803	13.254			
+SF2_B_D2	Halobacteria_any_call	any call in the lineage		404720	17865	14984			
+SF2_B_H2O	methanogen	leaf calls on the guild species	1	164	12.242	6.2476	25	0.95239	6.56
+SF2_B_H2O	methylamine_user	leaf calls on the guild species	1	164	12.242	6.2476	25	0.95239	6.56
+SF2_B_H2O	mepn_consumer	leaf calls on the guild species	39	914	68.227	34.819	1821.5	69.391	0.50178
+SF2_B_H2O	betaine_reducer	leaf calls on the guild species	18	229	17.094	8.7238	220	8.381	1.0409
+SF2_B_H2O	tma_candidate_one_sided	leaf calls on the guild species	36	22034	1644.8	839.39	2.295e+05	8743	0.096007
+SF2_B_H2O	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		229	17.094	8.7238			
+SF2_B_H2O	Methanosarcinales_any_call	any call in the lineage		393	29.336	14.971			
+SF2_B_H2O	Halobacteria_any_call	any call in the lineage		2421	180.72	92.229			
+SF2_C_D1	methanogen	leaf calls on the guild species	1	53	2.3212	2.0499	27	1.0443	1.963
+SF2_C_D1	methylamine_user	leaf calls on the guild species	1	53	2.3212	2.0499	27	1.0443	1.963
+SF2_C_D1	mepn_consumer	leaf calls on the guild species	39	2166	94.861	83.775	1708.5	66.08	1.2678
+SF2_C_D1	betaine_reducer	leaf calls on the guild species	18	143	6.2628	5.5308	134.5	5.2021	1.0632
+SF2_C_D1	tma_candidate_one_sided	leaf calls on the guild species	36	68813	3013.7	2661.5	85232	3296.6	0.80736
+SF2_C_D1	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		395	17.299	15.277			
+SF2_C_D1	Methanosarcinales_any_call	any call in the lineage		448	19.62	17.327			
+SF2_C_D1	Halobacteria_any_call	any call in the lineage		41135	1801.5	1591			
+SF2_C_D2	methanogen	leaf calls on the guild species	1	28	1.7607	1.27	17.5	0.79375	1.6
+SF2_C_D2	methylamine_user	leaf calls on the guild species	1	28	1.7607	1.27	17.5	0.79375	1.6
+SF2_C_D2	mepn_consumer	leaf calls on the guild species	39	9909	623.11	449.45	10676	484.23	0.92816
+SF2_C_D2	betaine_reducer	leaf calls on the guild species	18	471	29.618	21.363	415.5	18.846	1.1336
+SF2_C_D2	tma_candidate_one_sided	leaf calls on the guild species	36	51492	3238	2335.5	8.9674e+05	40674	0.057421
+SF2_C_D2	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		252	15.847	11.43			
+SF2_C_D2	Methanosarcinales_any_call	any call in the lineage		280	17.607	12.7			
+SF2_C_D2	Halobacteria_any_call	any call in the lineage		342718	21551	15545			
+SF2_C_H2O	methanogen	leaf calls on the guild species	1	227	15.318	7.0871	22	0.68686	10.318
+SF2_C_H2O	methylamine_user	leaf calls on the guild species	1	227	15.318	7.0871	22	0.68686	10.318
+SF2_C_H2O	mepn_consumer	leaf calls on the guild species	39	559	37.721	17.452	1796	56.073	0.31125
+SF2_C_H2O	betaine_reducer	leaf calls on the guild species	18	262	17.68	8.1798	263	8.2111	0.9962
+SF2_C_H2O	tma_candidate_one_sided	leaf calls on the guild species	36	20212	1363.9	631.03	1.9839e+05	6194	0.10188
+SF2_C_H2O	Methanosarcinaceae_family_or_genus_call	family/genus calls (80-95 % identity)		276	18.625	8.6169			
+SF2_C_H2O	Methanosarcinales_any_call	any call in the lineage		503	33.943	15.704			
+SF2_C_H2O	Halobacteria_any_call	any call in the lineage		5301	357.71	165.5			

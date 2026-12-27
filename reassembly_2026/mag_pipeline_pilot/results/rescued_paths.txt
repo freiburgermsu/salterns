@@ -1,0 +1,2 @@
+/home/freiburger/Documents/prFBA/mag_pipeline/runs/R2A_B_H2O.v2/recruit/bins_gated/R2A_B_H2O__maxbin2.Bin.025.fa
+/home/freiburger/Documents/prFBA/mag_pipeline/runs/R2A_B_H2O.v2/recruit/bins_gated/R2A_B_H2O__maxbin2.Bin.054_sub.fa

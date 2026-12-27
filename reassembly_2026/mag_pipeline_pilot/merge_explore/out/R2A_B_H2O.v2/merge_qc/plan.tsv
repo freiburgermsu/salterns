@@ -1,0 +1,31 @@
+genome	mag	clusters	level	n_add	bp_add	bp_mag
+concoct.bin.090__ctrl	R2A_B_H2O__concoct.bin.090		control	0	0	2754521
+maxbin2.Bin.015__ctrl	R2A_B_H2O__maxbin2.Bin.015		control	0	0	2528254
+maxbin2.Bin.017__ctrl	R2A_B_H2O__maxbin2.Bin.017		control	0	0	1132531
+maxbin2.Bin.027__ctrl	R2A_B_H2O__maxbin2.Bin.027		control	0	0	2328428
+maxbin2.Bin.054_sub__ctrl	R2A_B_H2O__maxbin2.Bin.054_sub		control	0	0	1140444
+metabat2.bin.004__ctrl	R2A_B_H2O__metabat2.bin.004		control	0	0	2052815
+metabat2.bin.016__ctrl	R2A_B_H2O__metabat2.bin.016		control	0	0	1286396
+metabat2.bin.028__ctrl	R2A_B_H2O__metabat2.bin.028		control	0	0	1842589
+metabat2.bin.043__ctrl	R2A_B_H2O__metabat2.bin.043		control	0	0	1494519
+metabat2.bin.045__ctrl	R2A_B_H2O__metabat2.bin.045		control	0	0	2208431
+metabat2.bin.050__ctrl	R2A_B_H2O__metabat2.bin.050		control	0	0	2347856
+maxbin2.Bin.015__plus_c0000	R2A_B_H2O__maxbin2.Bin.015	0	species	828	4811569	2528254
+maxbin2.Bin.017__plus_c0791	R2A_B_H2O__maxbin2.Bin.017	791	species	2	3292	1132531
+maxbin2.Bin.017__plus_c0834	R2A_B_H2O__maxbin2.Bin.017	834	species	8	17774	1132531
+maxbin2.Bin.017__plus_c0791_c0834	R2A_B_H2O__maxbin2.Bin.017	791;834	species	10	21066	1132531
+maxbin2.Bin.054_sub__plus_c0047	R2A_B_H2O__maxbin2.Bin.054_sub	47	species	35	99555	1140444
+metabat2.bin.028__plus_c0043	R2A_B_H2O__metabat2.bin.028	43	species	43	144631	1842589
+metabat2.bin.043__plus_c0037	R2A_B_H2O__metabat2.bin.043	37	species	73	234632	1494519
+concoct.bin.090__plus_c0186	R2A_B_H2O__concoct.bin.090	186	genus	24	113276	2754521
+maxbin2.Bin.015__plus_c0026	R2A_B_H2O__maxbin2.Bin.015	26	genus	214	876781	2528254
+maxbin2.Bin.017__plus_c0005	R2A_B_H2O__maxbin2.Bin.017	5	genus	166	478715	1132531
+maxbin2.Bin.027__plus_c0046	R2A_B_H2O__maxbin2.Bin.027	46	genus	86	627542	2328428
+metabat2.bin.004__plus_c0041	R2A_B_H2O__metabat2.bin.004	41	genus	37	79017	2052815
+metabat2.bin.016__plus_c0141	R2A_B_H2O__metabat2.bin.016	141	genus	33	152492	1286396
+metabat2.bin.043__plus_c0018	R2A_B_H2O__metabat2.bin.043	18	genus	106	269038	1494519
+metabat2.bin.045__plus_c0021	R2A_B_H2O__metabat2.bin.045	21	genus	120	264544	2208431
+metabat2.bin.050__plus_c0160	R2A_B_H2O__metabat2.bin.050	160	genus	20	64494	2347856
+maxbin2.Bin.015__plus_c0000_c0026	R2A_B_H2O__maxbin2.Bin.015	0;26	species+genus	1042	5688350	2528254
+maxbin2.Bin.017__plus_c0791_c0834_c0005	R2A_B_H2O__maxbin2.Bin.017	791;834;5	species+genus	176	499781	1132531
+metabat2.bin.043__plus_c0037_c0018	R2A_B_H2O__metabat2.bin.043	37;18	species+genus	179	503670	1494519

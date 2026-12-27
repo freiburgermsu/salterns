@@ -1,0 +1,29 @@
+mag	passing	refs	n_refs_unmapped	gtdbtk_r232_family	gtdbtk_r232_genus	gtdbtk_r232_species	ref_r226_family	ref_r226_genus	ref_r226_species	genus_agree	species_agree
+R2A_B_H2O__concoct.bin.031_sub	False		0								
+R2A_B_H2O__concoct.bin.090	True		0	JAHEIH01	JAHEIH01						
+R2A_B_H2O__maxbin2.Bin.005	False		0								
+R2A_B_H2O__maxbin2.Bin.015	True	1899355.40	0	Balneatricaceae	Marinobacterium_E	Marinobacterium_E sp013373575	Balneatricaceae	Marinobacterium_E	Marinobacterium_E sp013373575	True	True
+R2A_B_H2O__maxbin2.Bin.017	True	1883427.1417	0	Actinomarinaceae	Actinomarina	Actinomarina sp014384285	Actinomarinaceae	Actinomarina	Actinomarina sp014384285	True	True
+R2A_B_H2O__maxbin2.Bin.019	False		0								
+R2A_B_H2O__maxbin2.Bin.020	False	2304492.38	0				Microbacteriaceae	Pontimonas	Pontimonas sp030728325		
+R2A_B_H2O__maxbin2.Bin.025	False	2026775.30	0				Pelagibacteraceae	Pelagibacter	Pelagibacter sp008638165		
+R2A_B_H2O__maxbin2.Bin.027	True	197508.14	0	Arcobacteraceae	JALRJW01	JALRJW01 sp937138295	Arcobacteraceae	JALRJW01	JALRJW01 sp937138295	True	True
+R2A_B_H2O__maxbin2.Bin.028	False	2497619.64	0				Ilumatobacteraceae	Casp-actino5	Casp-actino5 sp017859785		
+R2A_B_H2O__maxbin2.Bin.030	False		0								
+R2A_B_H2O__maxbin2.Bin.033	False		0								
+R2A_B_H2O__maxbin2.Bin.036	True		0	Rhodobacteraceae	CAJXSD01	CAJXSD01 sp964633145					
+R2A_B_H2O__maxbin2.Bin.049	False	2780116.103	0				Pelagibacteraceae	Pelagibacter	Pelagibacter sp028229795		
+R2A_B_H2O__maxbin2.Bin.054_sub	True	2975063.3	0				Methylophilaceae	BACL14	BACL14 sp017852315		
+R2A_B_H2O__maxbin2.Bin.055	False	91750.1600	0				Marisalimonadaceae	Marisalimonas	Marisalimonas sp937142855		
+R2A_B_H2O__maxbin2.Bin.058	False		0								
+R2A_B_H2O__maxbin2.Bin.060	False	666509.3	0				Rhodobacteraceae	Planktomarina	Planktomarina temperata		
+R2A_B_H2O__maxbin2.Bin.066_sub	False	1871037.622	0				Flavobacteriaceae	UBA3478	UBA3478 sp024638165		
+R2A_B_H2O__maxbin2.Bin.072_sub	False	2562116.4	0				Schleiferiaceae	UBA10364	UBA10364 sp018402665		
+R2A_B_H2O__metabat2.bin.004	True	2026719.12	0	Puniceispirillaceae	UBA3439	UBA3439 sp017859295	Puniceispirillaceae	UBA3439	UBA3439 sp017859295	True	True
+R2A_B_H2O__metabat2.bin.016	True	2030880.40	0	D2472	D2472	D2472 sp016779285	D2472	D2472	D2472 sp016779285	True	True
+R2A_B_H2O__metabat2.bin.017	False	165436.436	0				Flavobacteriaceae	MAG-120531	MAG-120531 sp937136755		
+R2A_B_H2O__metabat2.bin.023_sub	False		0								
+R2A_B_H2O__metabat2.bin.028	True	2077313.3	0	Litorivicinaceae	HIMB30	HIMB30 sp002691485	Litorivicinaceae	HIMB30	HIMB30 sp002691485	True	True
+R2A_B_H2O__metabat2.bin.043	True	1871037.254	0	Flavobacteriaceae	MAG-120531	MAG-120531 sp013373635	Flavobacteriaceae	MAG-120531	MAG-120531 sp013373635	True	True
+R2A_B_H2O__metabat2.bin.045	True		0	Schleiferiaceae	UBA10364						
+R2A_B_H2O__metabat2.bin.050	True		0	Alteromonadaceae	Opacimonas						

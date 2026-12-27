@@ -1,0 +1,12 @@
+bucket	AMBIGUOUS	DECOY	LOW_IDENTITY	UNCLASSIFIED
+pooled	0	12	753	395
+same_ref_pass	36	197	37864	2588
+same_species_pass	0	0	0	0
+species_fail_only	507	2198	48873	1819
+genus_unresolved_pass1	58	803	11331	2871
+genus_unresolved_passN	0	0	0	0
+genus_other_species_pass	10	1808	5435	349
+family_pass1	55	2590	9115	29278
+family_passN	0	0	0	0
+no_pass_in_family	83	9019	32908	50311
+unknown	39	66	1673	65245

@@ -1,0 +1,14 @@
+{
+ "sample": "SF2_A_D1",
+ "subthreshold_pairs": 15114361,
+ "sampled": 200000,
+ "with_stored_row": 200000,
+ "longest_columns_q10_q50_q90": [
+  19.0,
+  21.0,
+  54.0
+ ],
+ "share_longest_ge50": 0.109,
+ "share_longest_ge100": 0.043,
+ "seed_k": 19
+}

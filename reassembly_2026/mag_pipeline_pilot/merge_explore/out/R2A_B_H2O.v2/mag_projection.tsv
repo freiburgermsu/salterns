@@ -1,0 +1,13 @@
+mag	hq	compl	contam	has_reference	binned_pairs_est	recruited_pairs	add_species_scaled	add_genus_even_scaled	add_genus_prop_scaled	current	gain_pct_species	gain_pct_genus_even	gain_pct_genus_prop
+R2A_B_H2O__concoct.bin.090	True	98.16	0.02	False	705412	82	0	1506	1506	705494	0.0	0.2	0.2
+R2A_B_H2O__maxbin2.Bin.015	False	82.32	2.44	True	3824830	111542	364581	14201	14201	3936372	9.3	0.4	0.4
+R2A_B_H2O__maxbin2.Bin.017	True	93.03	1.96	True	203685	439	639	70901	70901	204124	0.3	34.7	34.7
+R2A_B_H2O__maxbin2.Bin.027	True	99.74	0.25	True	329327	784	19	5823	5823	330111	0.0	1.8	1.8
+R2A_B_H2O__maxbin2.Bin.036	True	93.65	2.35	False	280717	49	0	0	0	280766	0.0	0.0	0.0
+R2A_B_H2O__maxbin2.Bin.054_sub	True	92.0	0.02	True	78961	517	6281	610	610	79478	7.9	0.8	0.8
+R2A_B_H2O__metabat2.bin.004	True	96.66	0.04	True	82897	447	0	7425	7425	83344	0.0	8.9	8.9
+R2A_B_H2O__metabat2.bin.016	False	83.92	2.03	True	117296	240	0	1067	1067	117536	0.0	0.9	0.9
+R2A_B_H2O__metabat2.bin.028	True	98.59	0.02	True	151408	821	6862	0	0	152229	4.5	0.0	0.0
+R2A_B_H2O__metabat2.bin.043	False	65.55	1.44	True	39676	5261	9388	21750	21750	44937	20.9	48.4	48.4
+R2A_B_H2O__metabat2.bin.045	True	98.82	0.99	False	202767	36	0	19186	19186	202803	0.0	9.5	9.5
+R2A_B_H2O__metabat2.bin.050	True	97.33	0.0	False	269729	23	0	1096	1096	269752	0.0	0.4	0.4

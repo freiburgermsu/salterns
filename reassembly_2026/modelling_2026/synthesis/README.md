@@ -6,6 +6,10 @@ One table and one figure (manuscript Figure 10) that set the hypothesized methan
 |---|---|
 | `pathway_summary.py` | `pathway_summary.json`, `pathway_abundance.tsv` (per sample, per 100 genome equivalents, reads and MAGs), `pathway_turnover.tsv` (per core: substrate pool turnover, d; doubling times, h), `attribution.tsv` (per core and scenario) |
 | `figure10_pathways.py` | `figure10_pathways.png` / `.svg` |
+| `dot_product_correlation.py` (2026-12-03) | `dot_product_correlation.tsv` / `.json`: measured CH4 against Σ read abundance × per-gram CH4 yield (mcrA × 126.5, phnJ × 0.043/0.164/0.661, grdI × 191 via TMA), 12 cores and the 6 unrestored, two bases, a panel-KO null and a depth-merge sensitivity |
+| `dot_product_figure.py` | `dot_product_correlation.png` |
+| `methanogen_n_proton_ledger.py` (2026-12-03) | `methanogen_n_proton_ledger.json`: nitrogen, H⁺ and Na⁺ ledgers of the curated Methanolobus model on TMA (growth, per g biomass; zero growth, per TMA), with FVA; the same runs with TMA and/or NH₃ crossing the membrane as neutral molecules; and the sediment NH₄⁺ pool against methanogen release |
+| `tma_thermodynamics.py` (2026-12-03) | `tma_thermodynamics.json`: ΔG'° of the full net reactions TMA, DMA, MMA and methanol → CH₄ from ModelSEEDDatabase `dev` (canonical deltag and the eQuilibrator, group-contribution and dGPredictor estimates), each asserted balanced in every element and in charge with the database's own formulas; the in-situ form with bicarbonate; protonated fraction of TMA and NH₄⁺ at each site's measured pH; kJ per ATP from the model; pathway-step energies |
 
 **Pathways** (the manuscript's hypotheses):
 - methylphosphonate via C–P lyase;

@@ -1,0 +1,110 @@
+{
+ "n_samples": 39,
+ "runs_dir": "/home/freiburger/Documents/unassembled_nt_lca/salterns/runs",
+ "dataset_tier": "1,455 salterns MAGs -> 585 species leaves (final585); identical genome list in all 39",
+ "by_group": {
+  "unrestored_cores_12": {
+   "n": 12,
+   "unassembled_share_min_med_max": [
+    0.34917,
+    0.46374499999999996,
+    0.61901
+   ],
+   "placed_of_unassembled_min_med_max": [
+    0.2523010199573563,
+    0.31996727219914295,
+    0.34996983204823384
+   ],
+   "leaf_of_unassembled_min_med_max": [
+    0.15461283855417124,
+    0.19304670863402928,
+    0.2260223822721763
+   ],
+   "U_of_total_min_med_max": [
+    0.23965864811944423,
+    0.31122814190120185,
+    0.42943034969068505
+   ]
+  },
+  "sediments_all": {
+   "n": 26,
+   "unassembled_share_min_med_max": [
+    0.34917,
+    0.582695,
+    0.91493
+   ],
+   "placed_of_unassembled_min_med_max": [
+    0.07097977317921822,
+    0.19598960505300617,
+    0.34996983204823384
+   ],
+   "leaf_of_unassembled_min_med_max": [
+    0.018021546658323697,
+    0.10299204697505512,
+    0.2260223822721763
+   ],
+   "U_of_total_min_med_max": [
+    0.23965864811944423,
+    0.41405820539019,
+    0.8079847255988556
+   ]
+  },
+  "waters": {
+   "n": 13,
+   "unassembled_share_min_med_max": [
+    0.08957,
+    0.33395,
+    0.74099
+   ],
+   "placed_of_unassembled_min_med_max": [
+    0.05418116509499371,
+    0.20678061692829253,
+    0.37970575802858897
+   ],
+   "leaf_of_unassembled_min_med_max": [
+    0.01896885010163937,
+    0.08145834316362321,
+    0.3450517832189541
+   ],
+   "U_of_total_min_med_max": [
+    0.05555994015579331,
+    0.28487928004508023,
+    0.6693260919833202
+   ]
+  }
+ },
+ "unrestored_guilds_pooled": {
+  "Halobacteria_any_call": {
+   "unassembled_pairs": 6664420,
+   "coverm_pairs": null
+  },
+  "Methanosarcinaceae_family_or_genus_call": {
+   "unassembled_pairs": 4587,
+   "coverm_pairs": null
+  },
+  "Methanosarcinales_any_call": {
+   "unassembled_pairs": 99190,
+   "coverm_pairs": null
+  },
+  "betaine_reducer": {
+   "unassembled_pairs": 1622567,
+   "coverm_pairs": 9009424.0
+  },
+  "mepn_consumer": {
+   "unassembled_pairs": 3328512,
+   "coverm_pairs": 19367546.5
+  },
+  "methanogen": {
+   "unassembled_pairs": 94603,
+   "coverm_pairs": 329130.5
+  },
+  "methylamine_user": {
+   "unassembled_pairs": 94603,
+   "coverm_pairs": 329130.5
+  },
+  "tma_candidate_one_sided": {
+   "unassembled_pairs": 1296373,
+   "coverm_pairs": 14695228.0
+  }
+ }
+}

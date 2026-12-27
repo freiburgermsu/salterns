@@ -1,0 +1,2523 @@
+{
+ "sites": {
+  "n_cores": 12,
+  "n_sediment_samples": 24,
+  "ch4_unrestored": [
+   490.0,
+   1607.0
+  ],
+  "ch4_other": [
+   -24.0,
+   41.0
+  ],
+  "salinity_unrestored": [
+   97.0,
+   232.0
+  ],
+  "salinity_other": [
+   29.0,
+   46.0
+  ],
+  "ch4_by_core": {
+   "R1_A": 737.3,
+   "R1_B": 1347.1,
+   "R1_C": 490.5,
+   "R2_A": 1327.2,
+   "R2_B": 1607.1,
+   "R2_C": 1588.6,
+   "SF2_A": 4.4,
+   "SF2_B": 41.5,
+   "SF2_C": 10.5,
+   "R2A_A": -24.3,
+   "R2A_B": -1.8,
+   "R2A_C": -7.1
+  }
+ },
+ "magsets": {
+  "orig_total": 450,
+  "orig_kept": 345,
+  "orig_hq": 174,
+  "first_kept": 603,
+  "first_hq": 145,
+  "first_mags_all": 1324,
+  "first_species": 557,
+  "second_kept": 935,
+  "second_hq": 473,
+  "n50_orig": 17.2,
+  "n50_first": 5.4,
+  "n50_second": 18.0,
+  "coasm_bins": 718,
+  "coasm_kept": 520,
+  "coasm_hq": 212,
+  "final_mags": 1455,
+  "final_species": 585,
+  "final_hq_reps": 275,
+  "final_archaeal_species": 57,
+  "orig_species": 296,
+  "orig_archaeal_species": 30,
+  "orig_dereplicated": 310,
+  "originals_recovered": 268,
+  "species_rollout_only": 148,
+  "species_coasm_only": 212,
+  "species_both": 225
+ },
+ "guilds": {
+  "mepn_species": 39,
+  "mepn_mags": 109,
+  "mepn_rhodobacteraceae": 19,
+  "mepn_haloarchaea": 6,
+  "betaine_species": 18,
+  "betaine_mags": 53,
+  "betaine_bacillota": 17,
+  "methanogen_species": 1,
+  "methanogen_mags": 4,
+  "tma_complete": 0,
+  "cutC_only_mags": 13,
+  "cntA_only_mags": 70,
+  "grdH_before": 10,
+  "grdH_after": 58,
+  "mttB_without_mcrA": 355,
+  "rast_mepn_species": 21,
+  "rast_mepn_recovered": 15,
+  "mepn_new_species": 20,
+  "rast_betaine_species": 8,
+  "albimonas_mepn": 0,
+  "albimonas_mags": 6
+ },
+ "reads": {
+  "methanogen": {
+   "fold_median": 1.8127,
+   "fold_range": [
+    0.92,
+    14.6
+   ],
+   "pooled_reads": 830,
+   "frac_in_mag": 0.267,
+   "frac_unassembled": 0.572
+  },
+  "mepn_consumer": {
+   "fold_median": 2.0505,
+   "fold_range": [
+    1.72,
+    2.38
+   ],
+   "pooled_reads": 19396,
+   "frac_in_mag": 0.29,
+   "frac_unassembled": 0.415
+  },
+  "betaine_reducer": {
+   "fold_median": 1.6938,
+   "fold_range": [
+    1.35,
+    2.42
+   ],
+   "pooled_reads": 15353,
+   "frac_in_mag": 0.419,
+   "frac_unassembled": 0.366
+  },
+  "tma_candidate_one_sided": {
+   "fold_median": 1.3576,
+   "fold_range": [
+    1.2,
+    3.21
+   ],
+   "pooled_reads": 17004,
+   "frac_in_mag": 0.336,
+   "frac_unassembled": 0.43
+  }
+ },
+ "read_survey": {
+  "version": "v2"
+ },
+ "mcrA": {
+  "reads": 792,
+  "genus_share": {
+   "Methanolobus": 0.605,
+   "Methanohalophilus": 0.178,
+   "Methanogenium": 0.072,
+   "Methanococcoides": 0.064
+  },
+  "group_share": {
+   "methylotrophic": 0.907,
+   "hydrogenotrophic": 0.09,
+   "acetoclastic": 0.004
+  },
+  "methanolobus_in_mag": 0.449,
+  "non_methanolobus_unassembled": 0.952,
+  "n_genera": 19
+ },
+ "corr": {
+  "old_mepn_consumer_raw": [
+   0.755,
+   0.3235
+  ],
+  "old_mepn_consumer_dna": [
+   0.916,
+   0.0067
+  ],
+  "mepn_consumer_raw": [
+   0.748,
+   0.2735
+  ],
+  "mepn_consumer_dna": [
+   0.783,
+   0.0915
+  ],
+  "betaine_reducer_raw": [
+   0.643,
+   0.4607
+  ],
+  "betaine_reducer_dna": [
+   0.755,
+   0.1365
+  ],
+  "methanogen_raw": [
+   0.734,
+   0.3723
+  ],
+  "methanogen_dna": [
+   0.804,
+   0.3738
+  ],
+  "tma_candidate_one_sided_raw": [
+   0.678,
+   0.4843
+  ],
+  "tma_candidate_one_sided_dna": [
+   0.35,
+   0.666
+  ],
+  "archaea_raw": [
+   0.755,
+   0.2662
+  ],
+  "archaea_dna": [
+   0.692,
+   0.203
+  ],
+  "per_species_q05": 480,
+  "n_species": 585,
+  "network_nodes": 62,
+  "network_edges": 117,
+  "fdr_pass": 0,
+  "louvain_Q": 0.741,
+  "modules": 7,
+  "null_n": 20,
+  "null_edges": [
+   236,
+   617
+  ],
+  "obs_edges_all": 194,
+  "null_frac_Q_ge": 0.1,
+  "mepn_dna_six": [
+   0.83,
+   0.042,
+   0.192
+  ]
+ },
+ "ceiling": {
+  "n_inputs": 30,
+  "n_p05": 0,
+  "best": [
+   "Betaine",
+   0.83,
+   0.058
+  ],
+  "n_shown": 12,
+  "rest_max_abs_rho": 0.43
+ },
+ "oldfit": {
+  "steps": [
+   [
+    "Draft text both axes ÷ DNA",
+    0.978,
+    0.54
+   ],
+   [
+    "Submitted Fig. 7 measured ÷ DNA",
+    0.886,
+    0.6
+   ],
+   [
+    "'Areal' input still ÷ DNA",
+    0.37,
+    0.6
+   ],
+   [
+    "Consistent basis",
+    0.08,
+    -0.2
+   ],
+   [
+    "3 artefact models repaired",
+    0.054,
+    -0.09
+   ],
+   [
+    "2026 models 38 species",
+    0.023,
+    0.03
+   ]
+  ],
+  "mag_over_measured_before": 0.56,
+  "mag_over_measured_repaired": 0.19,
+  "new_over_measured_007": 0.14,
+  "betaine_old_text_r2": 0.862
+ },
+ "models": {
+  "k_mpn_007": 0.043,
+  "k_mpn_033": 0.164,
+  "k_mpn_onlyP": 0.66,
+  "k_methanogen": 126.5,
+  "fold_methanogen_vs_mpn": 2900.0,
+  "k_betaine_ch4": [
+   2.9,
+   11.5
+  ],
+  "dt_mpn_007_min": [
+   2.0,
+   15.0
+  ],
+  "dt_mpn_onlyP_h": [
+   0.5,
+   3.8
+  ],
+  "dt_meth_h": [
+   0.9,
+   38.0
+  ],
+  "dt_meth_reads_h": [
+   2.0,
+   69.0
+  ],
+  "rank_range_mag": [
+   -0.43,
+   0.03
+  ],
+  "rank_meth_reads": [
+   -0.66,
+   0.17
+  ],
+  "n_mepn_models": 38,
+  "n_betaine_models": 18
+ },
+ "attribution": {
+  "mpn_0.07 x1": {
+   "MPn": [
+    1.0,
+    7.0
+   ],
+   "methylotrophic": [
+    84.0,
+    90.0
+   ],
+   "hydrogenotrophic": [
+    8.0,
+    9.0
+   ],
+   "acetoclastic": [
+    0.0,
+    0.0
+   ]
+  },
+  "mpn_0.33 x1": {
+   "MPn": [
+    3.0,
+    24.0
+   ],
+   "methylotrophic": [
+    69.0,
+    88.0
+   ],
+   "hydrogenotrophic": [
+    7.0,
+    9.0
+   ],
+   "acetoclastic": [
+    0.0,
+    0.0
+   ]
+  },
+  "mpn_onlyP x1": {
+   "MPn": [
+    9.0,
+    55.0
+   ],
+   "methylotrophic": [
+    40.0,
+    82.0
+   ],
+   "hydrogenotrophic": [
+    4.0,
+    8.0
+   ],
+   "acetoclastic": [
+    0.0,
+    0.0
+   ]
+  },
+  "mpn_0.07 x10": {
+   "MPn": [
+    6.0,
+    45.0
+   ],
+   "methylotrophic": [
+    50.0,
+    85.0
+   ],
+   "hydrogenotrophic": [
+    5.0,
+    8.0
+   ],
+   "acetoclastic": [
+    0.0,
+    0.0
+   ]
+  },
+  "mpn_onlyP x10": {
+   "MPn": [
+    51.0,
+    93.0
+   ],
+   "methylotrophic": [
+    7.0,
+    44.0
+   ],
+   "hydrogenotrophic": [
+    1.0,
+    4.0
+   ],
+   "acetoclastic": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "turnover_d": {
+  "methylamines": [
+   0.9,
+   3.4
+  ],
+  "betaine": [
+   60.5,
+   167.8
+  ],
+  "acetate": [
+   7.7,
+   334.8
+  ],
+  "methanol": [
+   0.6,
+   3.0
+  ]
+ },
+ "magreads": {
+  "all_mags": 0.509,
+  "lobus_mag": 0.49,
+  "mpn_mags": 0.019,
+  "reads_only": 0.491,
+  "per_core_mag": [
+   20.0,
+   80.0
+  ],
+  "by_scenario": {
+   "mpn_0.07 x1": 0.509,
+   "mpn_0.33 x1": 0.507,
+   "mpn_onlyP x1": 0.504
+  }
+ },
+ "panel": {
+  "modules": 31,
+  "modules_q05": 28,
+  "module_genes": 102,
+  "highest": {
+   "reference": 12,
+   "restored": 8,
+   "unrestored": 8
+  },
+  "gene_meta": {
+   "source": "read",
+   "survey": "/home/freiburger/Documents/salterns/reassembly_2026/read_markers_v2/results",
+   "n_panel": 108,
+   "n_surveyed": 108,
+   "n_detected": 107,
+   "n_q05": 100,
+   "ward_k3_purity": 1.0,
+   "ward_k3_matches_restoration": true
+  }
+ },
+ "status": {
+  "zenodo_dois": [
+   "10.5281/zenodo.24571881",
+   "10.5281/zenodo.24571883",
+   "10.5281/zenodo.24571885"
+  ]
+ },
+ "abundance": {
+  "methanogen": {
+   "mag_un": [
+    0.0297,
+    0.4059
+   ],
+   "mag_other": [
+    0.0,
+    0.0003
+   ],
+   "reads_un": [
+    0.1521,
+    0.7084
+   ],
+   "reads_other": [
+    0.0,
+    0.0642
+   ],
+   "share_un": [
+    0.0205,
+    0.2634
+   ],
+   "share_other": [
+    0.0,
+    0.0001
+   ],
+   "reads_median_un": 0.1976,
+   "by_core": {
+    "R1_A": [
+     0.40592,
+     0.70843
+    ],
+    "R1_B": [
+     0.10945,
+     0.23129
+    ],
+    "R1_C": [
+     0.19972,
+     0.26196
+    ],
+    "R2_A": [
+     0.02975,
+     0.16389
+    ],
+    "R2_B": [
+     0.12615,
+     0.15214
+    ],
+    "R2_C": [
+     0.09119,
+     0.15541
+    ],
+    "SF2_A": [
+     0.00031,
+     0.06424
+    ],
+    "SF2_B": [
+     0.00017,
+     0.02173
+    ],
+    "SF2_C": [
+     0.00019,
+     0.01526
+    ],
+    "R2A_A": [
+     5e-05,
+     0.0
+    ],
+    "R2A_B": [
+     0.00021,
+     0.0
+    ],
+    "R2A_C": [
+     3e-05,
+     0.0
+    ]
+   }
+  },
+  "mepn_consumer": {
+   "mag_un": [
+    4.9876,
+    7.0533
+   ],
+   "mag_other": [
+    0.0089,
+    0.3282
+   ],
+   "reads_un": [
+    9.4258,
+    15.1784
+   ],
+   "reads_other": [
+    0.7616,
+    4.7905
+   ],
+   "share_un": [
+    4.7256,
+    6.6435
+   ],
+   "share_other": [
+    0.0067,
+    0.2059
+   ],
+   "reads_median_un": 13.0828,
+   "by_core": {
+    "R1_A": [
+     4.98757,
+     9.42579
+    ],
+    "R1_B": [
+     7.05332,
+     14.4632
+    ],
+    "R1_C": [
+     6.0588,
+     13.7088
+    ],
+    "R2_A": [
+     6.03808,
+     10.74156
+    ],
+    "R2_B": [
+     6.90383,
+     15.17845
+    ],
+    "R2_C": [
+     6.24431,
+     12.4567
+    ],
+    "SF2_A": [
+     0.00886,
+     0.76158
+    ],
+    "SF2_B": [
+     0.04013,
+     1.30571
+    ],
+    "SF2_C": [
+     0.0339,
+     1.26594
+    ],
+    "R2A_A": [
+     0.29074,
+     4.79047
+    ],
+    "R2A_B": [
+     0.27767,
+     4.24775
+    ],
+    "R2A_C": [
+     0.32818,
+     4.19113
+    ]
+   }
+  },
+  "betaine_reducer": {
+   "mag_un": [
+    2.7239,
+    7.6125
+   ],
+   "mag_other": [
+    0.0006,
+    0.0085
+   ],
+   "reads_un": [
+    4.4408,
+    12.0626
+   ],
+   "reads_other": [
+    0.048,
+    0.4449
+   ],
+   "share_un": [
+    1.8164,
+    5.2076
+   ],
+   "share_other": [
+    0.0003,
+    0.0057
+   ],
+   "reads_median_un": 5.5722,
+   "by_core": {
+    "R1_A": [
+     7.61248,
+     12.0626
+    ],
+    "R1_B": [
+     3.78887,
+     6.33578
+    ],
+    "R1_C": [
+     2.72393,
+     5.06801
+    ],
+    "R2_A": [
+     3.22736,
+     4.44076
+    ],
+    "R2_B": [
+     3.08095,
+     5.28031
+    ],
+    "R2_C": [
+     2.8943,
+     5.86409
+    ],
+    "SF2_A": [
+     0.00063,
+     0.04801
+    ],
+    "SF2_B": [
+     0.00365,
+     0.0996
+    ],
+    "SF2_C": [
+     0.00227,
+     0.08962
+    ],
+    "R2A_A": [
+     0.00851,
+     0.44492
+    ],
+    "R2A_B": [
+     0.00765,
+     0.08847
+    ],
+    "R2A_C": [
+     0.00267,
+     0.1082
+    ]
+   }
+  },
+  "ref_mepn_reads": [
+   4.19,
+   4.79
+  ],
+  "ref_mepn_mag_max": 0.33
+ },
+ "kopanel": {
+  "n": 138,
+  "classes": [
+   {
+    "name": "Methylamines and TMAO",
+    "n": 26,
+    "genes": "tmm, tdm, torAZ, tmd, dmmABC, mauAB, gmaS, mgsABC, mgdA–D, amtB, mttBC, mtbABC, mtmBC",
+    "kept": 6,
+    "replaced": 0,
+    "added": 20,
+    "detected": 26,
+    "differ": 26
+   },
+   {
+    "name": "Choline, carnitine, betaine and its demethylation",
+    "n": 27,
+    "genes": "cutCD, cntAB, grdHI, mtgB, bhmt, gbcAB, dmgdh, dmgo, dgcA, sardh, soxABDG, glyA, sdaA, betAB, gbsB, CMO, gsdmt, sdmt",
+    "kept": 11,
+    "replaced": 0,
+    "added": 16,
+    "detected": 27,
+    "differ": 25
+   },
+   {
+    "name": "Methanol and one-carbon",
+    "n": 18,
+    "genes": "mtaABC, mxaFI, xoxF, mdh, mdo, AOX, frmA, gfa, fghA, fae, fdhA, fdh, folD, purU, fhs",
+    "kept": 9,
+    "replaced": 5,
+    "added": 4,
+    "detected": 17,
+    "differ": 15
+   },
+   {
+    "name": "Methylated sulfur",
+    "n": 22,
+    "genes": "mtsA, dmoA, ddhABC, dmsA, mddA, MTO, sfnG, ssuD/msuD, msmAB, dmdA–D, dddDLPWXY",
+    "kept": 8,
+    "replaced": 1,
+    "added": 13,
+    "detected": 22,
+    "differ": 20
+   },
+   {
+    "name": "Phosphonates (C–P lyase)",
+    "n": 12,
+    "genes": "phnG–M, phnDYZ, mpnS, hepD",
+    "kept": 0,
+    "replaced": 0,
+    "added": 12,
+    "detected": 12,
+    "differ": 11
+   },
+   {
+    "name": "Methanogenesis",
+    "n": 33,
+    "genes": "mcrABG, ackA, pta, eutD, acs, cdhA–E, fwdA–H, ftr, mch, mer, mtrA–H",
+    "kept": 0,
+    "replaced": 0,
+    "added": 33,
+    "detected": 33,
+    "differ": 30
+   }
+  ],
+  "kept": 34,
+  "relabel": 6,
+  "replaced": 6,
+  "added": 68,
+  "figS4": 30,
+  "generic": 21,
+  "old_n": 39,
+  "screen_total": 286,
+  "screen_targets": 140,
+  "screen_decoys": 136,
+  "screen_markers": 10,
+  "extra_targets": [
+   "mmoX",
+   "pmoA"
+  ]
+ },
+ "readlen": {
+  "total": 2084152888,
+  "min": 45,
+  "full": 150,
+  "full_share": 0.8492,
+  "mean": 148.55,
+  "median": 150,
+  "lt100": 0.0058,
+  "ge140": 0.9634,
+  "full_mate1": [
+   76.5,
+   87.2
+  ],
+  "full_mate2": [
+   80.6,
+   90.6
+  ],
+  "sample_mean": [
+   147.2,
+   149.2
+  ]
+ },
+ "conc": {
+  "betaine": {
+   "Unrestored": {
+    "min": 160.2,
+    "max": 953.5,
+    "median": 475.6,
+    "n": 12,
+    "text": "160–950"
+   },
+   "Restored": {
+    "min": 2050.1,
+    "max": 2050.1,
+    "median": 2050.1,
+    "n": 1,
+    "text": "2,100"
+   },
+   "Reference": {
+    "min": 20.4,
+    "max": 542.8,
+    "median": 96.1,
+    "n": 6,
+    "text": "20–540"
+   }
+  },
+  "tma": {
+   "Unrestored": {
+    "min": 2.0,
+    "max": 30.3,
+    "median": 6.4,
+    "n": 12,
+    "text": "2.0–30"
+   },
+   "Restored": {
+    "min": 0.8,
+    "max": 0.8,
+    "median": 0.8,
+    "n": 1,
+    "text": "0.80"
+   },
+   "Reference": {
+    "min": 0.0,
+    "max": 1.0,
+    "median": 0.15000000000000002,
+    "n": 6,
+    "text": "nd–1.0"
+   }
+  },
+  "dma": {
+   "Unrestored": {
+    "min": 0.0,
+    "max": 4.3,
+    "median": 0.45,
+    "n": 12,
+    "text": "nd–4.3"
+   },
+   "Restored": {
+    "min": 19.5,
+    "max": 19.5,
+    "median": 19.5,
+    "n": 1,
+    "text": "20"
+   },
+   "Reference": {
+    "min": 0.7,
+    "max": 21.9,
+    "median": 8.75,
+    "n": 6,
+    "text": "0.70–22"
+   }
+  },
+  "mma": {
+   "Unrestored": {
+    "min": 0.0,
+    "max": 10.9,
+    "median": 1.7,
+    "n": 12,
+    "text": "nd–11"
+   },
+   "Restored": {
+    "min": 1.0,
+    "max": 1.0,
+    "median": 1.0,
+    "n": 1,
+    "text": "1.0"
+   },
+   "Reference": {
+    "min": 0.0,
+    "max": 0.5,
+    "median": 0.0,
+    "n": 6,
+    "text": "nd–0.50"
+   }
+  },
+  "methanol": {
+   "Unrestored": {
+    "min": 7.2,
+    "max": 30.3,
+    "median": 13.649999999999999,
+    "n": 12,
+    "text": "7.2–30"
+   },
+   "Restored": {
+    "min": 45.6,
+    "max": 45.6,
+    "median": 45.6,
+    "n": 1,
+    "text": "46"
+   },
+   "Reference": {
+    "min": 0.0,
+    "max": 36.4,
+    "median": 14.75,
+    "n": 6,
+    "text": "nd–36"
+   }
+  },
+  "acetate": {
+   "Unrestored": {
+    "min": 55.3,
+    "max": 5601.7,
+    "median": 301.29999999999995,
+    "n": 12,
+    "text": "55–5,600"
+   },
+   "Restored": {
+    "min": 119.0,
+    "max": 119.0,
+    "median": 119.0,
+    "n": 1,
+    "text": "120"
+   },
+   "Reference": {
+    "min": 17.8,
+    "max": 90.4,
+    "median": 43.45,
+    "n": 6,
+    "text": "18–90"
+   }
+  },
+  "dmg": {
+   "Unrestored": {
+    "min": 0.0,
+    "max": 20.8,
+    "median": 1.0,
+    "n": 12,
+    "text": "nd–21"
+   },
+   "Restored": {
+    "min": 9.3,
+    "max": 9.3,
+    "median": 9.3,
+    "n": 1,
+    "text": "9.3"
+   },
+   "Reference": {
+    "min": 0.2,
+    "max": 2.2,
+    "median": 0.8,
+    "n": 6,
+    "text": "0.20–2.2"
+   }
+  },
+  "formate": {
+   "Unrestored": {
+    "min": 0.0,
+    "max": 28.6,
+    "median": 11.850000000000001,
+    "n": 12,
+    "text": "nd–29"
+   },
+   "Restored": {
+    "min": 3.8,
+    "max": 3.8,
+    "median": 3.8,
+    "n": 1,
+    "text": "3.8"
+   },
+   "Reference": {
+    "min": 0.0,
+    "max": 34.8,
+    "median": 14.75,
+    "n": 6,
+    "text": "nd–35"
+   }
+  },
+  "olsen_p": {
+   "Unrestored": {
+    "min": 4.7,
+    "max": 50.3,
+    "median": 13.899999999999999,
+    "n": 12,
+    "text": "4.7–50"
+   },
+   "Restored": {
+    "min": 33.9,
+    "max": 65.9,
+    "median": 45.900000000000006,
+    "n": 6,
+    "text": "34–66"
+   },
+   "Reference": {
+    "min": 14.7,
+    "max": 52.7,
+    "median": 19.5,
+    "n": 6,
+    "text": "15–53"
+   }
+  },
+  "nh4": {
+   "Unrestored": {
+    "min": 15.52,
+    "max": 714.8,
+    "median": 151.2,
+    "n": 12,
+    "text": "16–710"
+   },
+   "Restored": {
+    "min": 12.29,
+    "max": 48.62,
+    "median": 28.18,
+    "n": 6,
+    "text": "12–49"
+   },
+   "Reference": {
+    "min": 2.45,
+    "max": 11.31,
+    "median": 7.0,
+    "n": 6,
+    "text": "2.5–11"
+   }
+  },
+  "ch4": {
+   "Unrestored": {
+    "min": 490.47,
+    "max": 1607.09,
+    "median": 1337.1550000000002,
+    "n": 12,
+    "text": "490–1,600"
+   },
+   "Restored": {
+    "min": 4.43,
+    "max": 41.45,
+    "median": 10.5,
+    "n": 6,
+    "text": "4.4–41"
+   },
+   "Reference": {
+    "min": -24.3,
+    "max": -1.76,
+    "median": -7.1,
+    "n": 6,
+    "text": "−24 to −1.8"
+   }
+  }
+ },
+ "pathway_ids_checked": {
+  "path_methyl": 30,
+  "path_mpn": 25,
+  "path_betaine": 20
+ },
+ "dotprod": {
+  "k": {
+   "mcrA": 126.472,
+   "phnJ_0.07": 0.043,
+   "phnJ_0.33": 0.164,
+   "phnJ_onlyP": 0.661,
+   "grdI": 191.032
+  },
+  "term12": [
+   0.75,
+   0.007,
+   0.43
+  ],
+  "term6": [
+   -0.77,
+   0.103,
+   -0.6
+  ],
+  "bet12": [
+   0.68,
+   0.018,
+   0.68
+  ],
+  "bet6": [
+   -0.09,
+   0.919,
+   -0.43
+  ],
+  "areal_term12": [
+   0.75,
+   0.007,
+   0.24
+  ],
+  "areal_term6": [
+   -0.71,
+   0.136,
+   -0.51
+  ],
+  "share_mcrA_terminal": [
+   95.2,
+   99.5
+  ],
+  "share_phnJ_terminal": [
+   0.5,
+   4.8
+  ],
+  "share_phnJ_terminal_onlyP": [
+   7.0,
+   44.0
+  ],
+  "share_grdI_betaine": [
+   96.0,
+   99.0
+  ],
+  "ko_n": 140,
+  "ko_ge_term": 9,
+  "ko_ge_bet": 22,
+  "ko_top": [
+   [
+    "mcrG",
+    0.817
+   ],
+   [
+    "dmmC",
+    0.797
+   ]
+  ],
+  "sens_term6": [
+   -0.6,
+   -0.54
+  ],
+  "sens_p6": [
+   0.24,
+   0.3
+  ],
+  "sens_term12": [
+   0.76,
+   0.76
+  ],
+  "so4": 0.97,
+  "nh4": 0.82,
+  "salinity": 0.79,
+  "mcrA_per100GE_R1A": 0.69,
+  "mcrA_per100GE_other_unrestored": [
+   0.12,
+   0.25
+  ],
+  "mcrA_R2A_zero": true,
+  "all": {
+   "term_mcrA": [
+    0.75,
+    0.007,
+    -0.77,
+    0.1
+   ],
+   "term_phnJ_0.07": [
+    0.75,
+    0.007,
+    0.54,
+    0.3
+   ],
+   "term_grdI": [
+    0.68,
+    0.018,
+    -0.09,
+    0.92
+   ],
+   "D_terminal_0.07": [
+    0.75,
+    0.007,
+    -0.77,
+    0.1
+   ],
+   "D_mcrA_grdI": [
+    0.68,
+    0.018,
+    -0.09,
+    0.92
+   ],
+   "D_with_betaine_0.07": [
+    0.68,
+    0.018,
+    -0.09,
+    0.92
+   ]
+  },
+  "share_grdI_mg": [
+   96.0,
+   99.0
+  ],
+  "r2a_ch4": [
+   -24.3,
+   -7.1,
+   -1.8
+  ],
+  "unres_ch4": [
+   490.0,
+   1607.0
+  ],
+  "r2": {
+   "term_mcrA": [
+    0.82,
+    0.38
+   ],
+   "term_phnJ_0.07": [
+    0.4,
+    0.08
+   ],
+   "term_grdI": [
+    0.66,
+    0.09
+   ],
+   "D_terminal_0.07": [
+    0.82,
+    0.38
+   ],
+   "D_mcrA_grdI": [
+    0.68,
+    0.09
+   ],
+   "D_with_betaine_0.07": [
+    0.68,
+    0.09
+   ]
+  },
+  "r2_thresh": {
+   "term_mcrA": [
+    0.86,
+    0.82,
+    0.78
+   ],
+   "term_phnJ_0.07": [
+    0.19,
+    0.4,
+    0.53
+   ],
+   "term_grdI": [
+    0.48,
+    0.66,
+    0.77
+   ],
+   "D_terminal_0.07": [
+    0.86,
+    0.82,
+    0.79
+   ],
+   "D_mcrA_grdI": [
+    0.51,
+    0.68,
+    0.78
+   ],
+   "D_with_betaine_0.07": [
+    0.51,
+    0.68,
+    0.78
+   ]
+  },
+  "r2_linear": {
+   "term_mcrA": 0.18,
+   "term_phnJ_0.07": 0.74,
+   "term_grdI": 0.48,
+   "D_terminal_0.07": 0.19,
+   "D_mcrA_grdI": 0.47,
+   "D_with_betaine_0.07": 0.47
+  },
+  "rho_low6": {
+   "term_mcrA": 0.7,
+   "term_phnJ_0.07": -0.6,
+   "term_grdI": -0.54,
+   "D_terminal_0.07": 0.71,
+   "D_mcrA_grdI": -0.54,
+   "D_with_betaine_0.07": -0.54
+  },
+  "cutC12": [
+   -0.8,
+   0.003
+  ]
+ },
+ "ledger": {
+  "tma_N": 66.2,
+  "excreted": 52.0,
+  "to_biomass": 14.2,
+  "gdh": 13.0,
+  "other_assim": 1.2,
+  "excreted_share": 0.785,
+  "h_out": {
+   "Fpo": 197.5,
+   "HdrDE": 252.9,
+   "ATPsynthase": -376.1,
+   "antiporter": -61.0,
+   "succinate": 0.8,
+   "exported": 14.1
+  },
+  "na_out": {
+   "rxa45615_c0": 83.1,
+   "rxn03020_c0": -144.1,
+   "rxn05209_c0": 61.0
+  },
+  "atp_synthase_flux": 94.037,
+  "gogat_min": 3.171,
+  "gs_fva": [
+   0.0,
+   0.0
+  ],
+  "fixed_ok": true,
+  "zero": {
+   "ATP": 2.0625,
+   "Fpo": 3.0,
+   "HdrDE": 4.5,
+   "antiporter": 0.75,
+   "ATPsynthase": -8.25,
+   "Rnf_Na": 2.25,
+   "Mtr_Na": -1.5,
+   "h_exchange": 0.0
+  },
+  "nh4_per_ch4": 0.4108,
+  "years": {
+   "R1_A": 43.5,
+   "R1_B": 19.6,
+   "R1_C": 25.0,
+   "R2_A": 2.5,
+   "R2_B": 2.5,
+   "R2_C": 2.7
+  },
+  "release": {
+   "R1_A": 0.303,
+   "R1_B": 0.553,
+   "R1_C": 0.201,
+   "R2_A": 0.545,
+   "R2_B": 0.66,
+   "R2_C": 0.653
+  },
+  "pool": {
+   "R1_A": 4809.6,
+   "R1_B": 3957.1,
+   "R1_C": 1842.7,
+   "R2_A": 507.4,
+   "R2_B": 610.7,
+   "R2_C": 649.0
+  },
+  "nh4_mgkg": {
+   "R1_A": 605.0,
+   "R1_B": 519.7,
+   "R1_C": 271.4,
+   "R2_A": 54.6,
+   "R2_B": 68.4,
+   "R2_C": 87.2,
+   "R2A_A": 4.4,
+   "R2A_B": 7.7,
+   "R2A_C": 7.2,
+   "SF2_A": 24.2,
+   "SF2_B": 39.9,
+   "SF2_C": 23.6
+  },
+  "rho_nh4": {
+   "12_cores": [
+    0.82,
+    0.001
+   ],
+   "6_unrestored": [
+    -0.43,
+    0.397
+   ]
+  },
+  "variants": {
+   "cations (as modelled)": {
+    "k": 126.472,
+    "atp": 2.0625,
+    "h_transporters": 0,
+    "h_exchange": 14.139
+   },
+   "TMA in as neutral amine": {
+    "k": 110.377,
+    "atp": 2.3125,
+    "h_transporters": 59.017,
+    "h_exchange": 14.139
+   },
+   "NH3 out by diffusion": {
+    "k": 142.595,
+    "atp": 1.8125,
+    "h_transporters": -59.115,
+    "h_exchange": 14.139
+   },
+   "both neutral": {
+    "k": 122.594,
+    "atp": 2.0625,
+    "h_transporters": 14.221,
+    "h_exchange": 14.139
+   }
+  },
+  "variants_detail": {
+   "cations (as modelled)": {
+    "CH4": 126.472,
+    "TMA": 66.17,
+    "NH4_excreted": 51.95,
+    "H_exchange": 14.139,
+    "Fpo_H": 197.528,
+    "HdrDE_H": 252.944,
+    "ATP_synthase": 94.037,
+    "antiporter_H": -60.954,
+    "H_via_transporters": 0
+   },
+   "TMA in as neutral amine": {
+    "CH4": 110.377,
+    "TMA": 59.017,
+    "NH4_excreted": 44.796,
+    "H_exchange": 14.139,
+    "Fpo_H": 176.068,
+    "HdrDE_H": 220.753,
+    "ATP_synthase": 94.037,
+    "antiporter_H": -66.319,
+    "H_via_transporters": 59.017
+   },
+   "NH3 out by diffusion": {
+    "CH4": 142.595,
+    "TMA": 73.336,
+    "NH4_excreted": 59.115,
+    "H_exchange": 14.139,
+    "Fpo_H": 219.025,
+    "HdrDE_H": 285.189,
+    "ATP_synthase": 94.037,
+    "antiporter_H": -55.58,
+    "H_via_transporters": -59.115
+   },
+   "both neutral": {
+    "CH4": 122.594,
+    "TMA": 64.447,
+    "NH4_excreted": 50.226,
+    "H_exchange": 14.139,
+    "Fpo_H": 192.357,
+    "HdrDE_H": 245.188,
+    "ATP_synthase": 94.037,
+    "antiporter_H": -62.247,
+    "H_via_transporters": 14.221
+   }
+  }
+ },
+ "thermo": {
+  "commit": "a6591a40",
+  "commit_date": "2026-09-06",
+  "ref": "dev",
+  "conditions": "standard transformed: 1 M dissolved species, pH 7, 25 C (eQuilibrator: I 0.25 M, pMg 3)",
+  "tma": {
+   "canonical": {
+    "kJ_per_reaction": -514.5,
+    "kJ_per_substrate": -128.6,
+    "kJ_per_CH4": -57.2,
+    "kJ_per_ATP": 62.4
+   },
+   "eQuilibrator": {
+    "kJ_per_reaction": -513.7,
+    "kJ_per_substrate": -128.4,
+    "kJ_per_CH4": -57.1,
+    "kJ_per_ATP": 62.3
+   },
+   "Group contribution": {
+    "kJ_per_reaction": -437.8,
+    "kJ_per_substrate": -109.4,
+    "kJ_per_CH4": -48.6,
+    "kJ_per_ATP": 53.1
+   },
+   "dGPredictor": {
+    "kJ_per_reaction": -550.3,
+    "kJ_per_substrate": -137.6,
+    "kJ_per_CH4": -61.1,
+    "kJ_per_ATP": 66.7
+   }
+  },
+  "balance": {
+   "TMA": {
+    "reactants": {
+     "C": 12,
+     "H": 52,
+     "N": 4,
+     "O": 6,
+     "charge": 4
+    },
+    "products": {
+     "C": 12,
+     "H": 52,
+     "N": 4,
+     "O": 6,
+     "charge": 4
+    },
+    "balanced": true
+   },
+   "DMA": {
+    "reactants": {
+     "C": 4,
+     "H": 20,
+     "N": 2,
+     "O": 2,
+     "charge": 2
+    },
+    "products": {
+     "C": 4,
+     "H": 20,
+     "N": 2,
+     "O": 2,
+     "charge": 2
+    },
+    "balanced": true
+   },
+   "MMA": {
+    "reactants": {
+     "C": 4,
+     "H": 28,
+     "N": 4,
+     "O": 2,
+     "charge": 4
+    },
+    "products": {
+     "C": 4,
+     "H": 28,
+     "N": 4,
+     "O": 2,
+     "charge": 4
+    },
+    "balanced": true
+   },
+   "methanol": {
+    "reactants": {
+     "C": 4,
+     "H": 16,
+     "O": 4,
+     "charge": 0
+    },
+    "products": {
+     "C": 4,
+     "H": 16,
+     "O": 4,
+     "charge": 0
+    },
+    "balanced": true
+   }
+  },
+  "equation": {
+   "TMA": "4 C3H10N+ + 6 H2O -> 9 CH4 + 3 CO2 + 4 H4N+",
+   "DMA": "2 C2H8N+ + 2 H2O -> 3 CH4 + 1 CO2 + 2 H4N+",
+   "MMA": "4 CH6N+ + 2 H2O -> 3 CH4 + 1 CO2 + 4 H4N+",
+   "methanol": "4 CH4O -> 3 CH4 + 1 CO2 + 2 H2O"
+  },
+  "all_balanced": true,
+  "gc_vs_eq": {
+   "kcal_per_H": {
+    "cpd00001": -9.84,
+    "cpd00013": -9.718,
+    "cpd00067": -10.85,
+    "cpd00116": -9.74,
+    "cpd00187": -9.71,
+    "cpd00242": -9.729,
+    "cpd00425": -9.783,
+    "cpd00441": -10.152,
+    "cpd01024": -9.736
+   },
+   "uniform_kcal_per_H_used": -9.736,
+   "TMA_reaction_gap_kJ": 75.9,
+   "TMA_reaction_gap_from_TMA_species_kJ": 69.6
+  },
+  "insitu": {
+   "stoichiometry": {
+    "cpd00441": -4,
+    "cpd00001": -9,
+    "cpd01024": 9,
+    "cpd00242": 3,
+    "cpd00013": 4,
+    "cpd00067": 3
+   },
+   "equation": "4 C3H10N+ + 9 H2O -> 9 CH4 + 3 CHO3- + 4 H4N+ + 3 H+",
+   "balance": {
+    "reactants": {
+     "C": 12,
+     "H": 58,
+     "N": 4,
+     "O": 9,
+     "charge": 4
+    },
+    "products": {
+     "C": 12,
+     "H": 58,
+     "N": 4,
+     "O": 9,
+     "charge": 4
+    },
+    "balanced": true
+   },
+   "H+_formation_kcal": {
+    "canonical": 0.0,
+    "eQuilibrator": 1.35,
+    "Group contribution": -9.5,
+    "dGPredictor": null
+   },
+   "canonical": -530.3,
+   "eQuilibrator": -512.6,
+   "Group contribution": -448.0,
+   "dGPredictor": null
+  },
+  "speciation": {
+   "pKa_25C": {
+    "TMA": 9.8,
+    "NH4": 9.25
+   },
+   "by_site": {
+    "R1": {
+     "sediment_pH": [
+      7.23,
+      7.63
+     ],
+     "TMA_protonated_pct_sediment_pH": [
+      99.33,
+      99.73
+     ],
+     "NH4_protonated_pct_sediment_pH": [
+      97.66,
+      99.05
+     ],
+     "water_pH": [
+      7.36,
+      7.75
+     ],
+     "TMA_protonated_pct_water_pH": [
+      99.12,
+      99.64
+     ],
+     "NH4_protonated_pct_water_pH": [
+      96.93,
+      98.73
+     ]
+    },
+    "R2": {
+     "sediment_pH": [
+      6.72,
+      7.23
+     ],
+     "TMA_protonated_pct_sediment_pH": [
+      99.73,
+      99.92
+     ],
+     "NH4_protonated_pct_sediment_pH": [
+      99.05,
+      99.71
+     ],
+     "water_pH": [
+      7.19,
+      8.14
+     ],
+     "TMA_protonated_pct_water_pH": [
+      97.86,
+      99.76
+     ],
+     "NH4_protonated_pct_water_pH": [
+      92.8,
+      99.14
+     ]
+    },
+    "SF2": {
+     "sediment_pH": [
+      6.91,
+      7.32
+     ],
+     "TMA_protonated_pct_sediment_pH": [
+      99.67,
+      99.87
+     ],
+     "NH4_protonated_pct_sediment_pH": [
+      98.84,
+      99.54
+     ],
+     "water_pH": [
+      6.69,
+      6.73
+     ],
+     "TMA_protonated_pct_water_pH": [
+      99.91,
+      99.92
+     ],
+     "NH4_protonated_pct_water_pH": [
+      99.7,
+      99.73
+     ]
+    },
+    "R2A": {
+     "sediment_pH": [
+      5.86,
+      6.41
+     ],
+     "TMA_protonated_pct_sediment_pH": [
+      99.96,
+      99.99
+     ],
+     "NH4_protonated_pct_sediment_pH": [
+      99.86,
+      99.96
+     ],
+     "water_pH": [
+      7.11,
+      8.44
+     ],
+     "TMA_protonated_pct_water_pH": [
+      95.82,
+      99.8
+     ],
+     "NH4_protonated_pct_water_pH": [
+      86.59,
+      99.28
+     ]
+    }
+   },
+   "neutral_TMA_standard_shift_kJ_per_TMA_at_pH7": 16.0
+  },
+  "steps_status": {
+   "rxn24612": "OK",
+   "rxn24613": "OK",
+   "rxn24610": "OK",
+   "rxn24608": "OK",
+   "rxn03127": "OK",
+   "rxn03020": "OK",
+   "rxn00062": "OK",
+   "rxn00085": "OK"
+  },
+  "per_ch4": {
+   "TMA": {
+    "canonical": -57.2,
+    "eQuilibrator": -57.1,
+    "Group contribution": -48.6,
+    "dGPredictor": -61.1
+   },
+   "DMA": {
+    "canonical": -56.7,
+    "eQuilibrator": -55.9,
+    "Group contribution": -54.1,
+    "dGPredictor": -56.3
+   },
+   "MMA": {
+    "canonical": -60.8,
+    "eQuilibrator": -57.5,
+    "Group contribution": -57.5,
+    "dGPredictor": -47.9
+   },
+   "methanol": {
+    "canonical": -88.4,
+    "eQuilibrator": -86.9,
+    "Group contribution": -87.4,
+    "dGPredictor": -75.5
+   }
+  },
+  "atp_per_tma": 2.0625,
+  "kj_per_atp_range": [
+   53.1,
+   66.7
+  ],
+  "steps": {
+   "rxn24612": {
+    "eQ": null,
+    "canonical": 32.8,
+    "label": "MttB/MttC: TMA -> DMA + methyl-MttC"
+   },
+   "rxn24613": {
+    "eQ": null,
+    "canonical": 32.8,
+    "label": "MtbA: methyl-MttC + CoM -> CH3-S-CoM"
+   },
+   "rxn24610": {
+    "eQ": null,
+    "canonical": 32.8,
+    "label": "MtbB/MtbC: DMA -> MMA + methyl-MtbC"
+   },
+   "rxn24608": {
+    "eQ": null,
+    "canonical": 32.8,
+    "label": "MtmB/MtmC: MMA -> NH4+ + methyl-MtmC"
+   },
+   "rxn03127": {
+    "eQ": [
+     -26.5,
+     4.4,
+     "="
+    ],
+    "canonical": -25.7,
+    "label": "Mcr: CH3-S-CoM + CoB-SH -> CH4 + CoM-S-S-CoB"
+   },
+   "rxn03020": {
+    "eQ": [
+     -34.6,
+     7.4,
+     ">"
+    ],
+    "canonical": -46.5,
+    "label": "Mtr: CH3-H4MPT + CoM <-> CH3-S-CoM + H4MPT (run in reverse)"
+   },
+   "rxn00062": {
+    "eQ": [
+     -25.5,
+     0.3,
+     ">"
+    ],
+    "canonical": -25.8,
+    "label": "ATP + H2O -> ADP + Pi"
+   },
+   "rxn00085": {
+    "eQ": [
+     49.5,
+     1.0,
+     "="
+    ],
+    "canonical": 48.2,
+    "label": "GOGAT: 2 Glu + NADP+ <-> Gln + 2-OG + NADPH"
+   }
+  }
+ },
+ "unasm": {
+  "n": 39,
+  "pairs_B": 1.04,
+  "unasm_B": 0.56,
+  "hosts": {
+   "TF": 10,
+   "poplar": 14,
+   "FM": 15
+  },
+  "unrestored": {
+   "unasm": [
+    35.0,
+    62.0
+   ],
+   "U_total": [
+    24.0,
+    43.0
+   ],
+   "U_unasm": [
+    65.0,
+    75.0
+   ],
+   "leaf_unasm": [
+    15.0,
+    23.0
+   ],
+   "mag_reads": [
+    37.0,
+    54.0
+   ]
+  },
+  "r2a_sf2_sed": {
+   "unasm": [
+    60.0,
+    91.0
+   ],
+   "U_total": [
+    53.0,
+    81.0
+   ],
+   "U_unasm": [
+    85.0,
+    93.0
+   ],
+   "mag_reads": [
+    6.0,
+    25.0
+   ]
+  },
+  "U_subthreshold": [
+   65.0,
+   84.0
+  ],
+  "U_nohit": [
+   16.0,
+   35.0
+  ],
+  "max_U_plus_mag": 0.88,
+  "sub_check": [
+   {
+    "sample": "R2_A_D1",
+    "subthreshold_pairs": 9135203,
+    "sampled": 200000,
+    "with_stored_row": 200000,
+    "longest_columns_q10_q50_q90": [
+     19.0,
+     21.0,
+     63.0
+    ],
+    "share_longest_ge50": 0.123,
+    "share_longest_ge100": 0.051,
+    "seed_k": 19
+   },
+   {
+    "sample": "SF2_A_D1",
+    "subthreshold_pairs": 15114361,
+    "sampled": 200000,
+    "with_stored_row": 200000,
+    "longest_columns_q10_q50_q90": [
+     19.0,
+     21.0,
+     54.0
+    ],
+    "share_longest_ge50": 0.109,
+    "share_longest_ge100": 0.043,
+    "seed_k": 19
+   }
+  ],
+  "bars": [
+   [
+    "R1 sediments (6)",
+    0.595,
+    0.0784,
+    0.0545,
+    0.272
+   ],
+   [
+    "R2 sediments (6)",
+    0.5068,
+    0.0902,
+    0.0537,
+    0.3494
+   ],
+   [
+    "R2 restored sediments (2)",
+    0.5222,
+    0.0487,
+    0.0464,
+    0.3827
+   ],
+   [
+    "R2A sediments (6)",
+    0.1968,
+    0.0415,
+    0.0631,
+    0.6987
+   ],
+   [
+    "SF2 sediments (6)",
+    0.1735,
+    0.0277,
+    0.0518,
+    0.7469
+   ],
+   [
+    "R1 waters (3)",
+    0.7343,
+    0.0442,
+    0.0176,
+    0.204
+   ],
+   [
+    "R2 waters (3)",
+    0.8579,
+    0.0107,
+    0.0198,
+    0.1116
+   ],
+   [
+    "R2 restored waters (1)",
+    0.9104,
+    0.0309,
+    0.0031,
+    0.0556
+   ],
+   [
+    "R2A waters (3)",
+    0.395,
+    0.0538,
+    0.0298,
+    0.5215
+   ],
+   [
+    "SF2 waters (3)",
+    0.4325,
+    0.0114,
+    0.0232,
+    0.533
+   ]
+  ],
+  "fam_unrestored_sed": [
+   [
+    "Rhodobacteraceae",
+    4.9
+   ],
+   [
+    "Haloferacaceae",
+    2.3
+   ],
+   [
+    "Pirellulaceae",
+    1.2
+   ]
+  ],
+  "fam_r2_water": [
+   [
+    "Haloferacaceae",
+    13.1
+   ],
+   [
+    "Haloarculaceae",
+    4.8
+   ],
+   [
+    "Nanosalinaceae",
+    0.5
+   ]
+  ],
+  "fam_r2a_sf2_sed": [
+   [
+    "Rhodobacteraceae",
+    0.8
+   ],
+   [
+    "Flavobacteriaceae",
+    0.4
+   ],
+   [
+    "SZUA-36",
+    0.3
+   ]
+  ]
+ },
+ "lobus": {
+  "full_ratio": [
+   0.93,
+   1.06
+  ],
+  "home_ratio": 0.009,
+  "join_in_rep": 97.0,
+  "join_leaf": 10700,
+  "join_rep_pairs": 11503,
+  "join_unasm": 90.5,
+  "repeat_pairs": 1020,
+  "leaf_pairs": 116932,
+  "raw_ratio_max": 12.7,
+  "clean_ratio_low": [
+   0.5,
+   1.4
+  ],
+  "leaf12": 94603,
+  "fam12": 4587,
+  "pooled12": 0.29,
+  "mpn12": 0.17,
+  "bet12": 0.18,
+  "novel": {
+   "species": 585,
+   "no_species": 357,
+   "no_genus": 60,
+   "no_family": 11
+  }
+ },
+ "magp": {
+  "sample": "R2A_B_H2O",
+  "mags": 28,
+  "refs": 85,
+  "unbinned": 50463,
+  "unbinned_mbp": 130.9,
+  "recruited": 735,
+  "recruited_mbp": 2.8,
+  "recruited_mags": 18,
+  "unclassified": 38573,
+  "unclassified_mbp": 85.2,
+  "stages_done": [
+   "refine",
+   "checkm1-final",
+   "checkm1-fixed",
+   "recruit",
+   "recruit-qc",
+   "fragments",
+   "cluster"
+  ],
+  "keep_hq": [
+   11,
+   12,
+   7,
+   9
+  ],
+  "fragments_run": true,
+  "clusters_run": true,
+  "gate": {
+   "created": "2026-12-04 10:54:26 CST",
+   "mags_accepted": 13,
+   "mags_reverted": 5,
+   "recruited_kept": 284,
+   "reverted_contigs": 451
+  },
+  "s7": {
+   "pool_contigs": 50179,
+   "own_genome": 11658,
+   "to_step8": 38521,
+   "genomes": 735,
+   "mbp": 37.3,
+   "l_e1": 150,
+   "l_e2": 2000
+  },
+  "s8": {
+   "pairs_uncredited": 19062088,
+   "pairs": 2000000,
+   "seed": 1729,
+   "contigs": 38521,
+   "contig_mbp": 92.7,
+   "ref_genomes": 12424,
+   "pairs_clustered": 318289,
+   "pairs_no_hit": 1673084,
+   "pairs_uninformative": 8627,
+   "contigs_clustered": 9552,
+   "contigs_no_hit": 28943,
+   "contigs_uninformative": 26
+  },
+  "s9": {
+   "rule": "nbhd-pre-85",
+   "k": 5171,
+   "clusters": 3307,
+   "built": 2323,
+   "too_small": 984,
+   "tiers": {
+    "species": 1193,
+    "genus": 1129,
+    "family": 1
+   },
+   "finished": "2026-12-04 13:22:14 CST",
+   "tier_certified": false,
+   "mag_ref": {
+    "genomes": 72,
+    "pairs": 97974,
+    "pairs_built": 311411,
+    "mags": 16
+   }
+  },
+  "pool": {
+   "created": "2026-12-05 23:23:04 CST",
+   "code_dirty": true,
+   "mags": 12,
+   "mags_hq": 9,
+   "clusters": 1,
+   "clusters_hq": 0,
+   "failed": 1141,
+   "not_assessable": 1181,
+   "flagged_failed": 55,
+   "flagged_not_assessable": 17,
+   "flagged_pooled": 0,
+   "pooled": [
+    {
+     "name": "cluster.0027",
+     "tier": "genus",
+     "compl": 54.9,
+     "contam": 8.8,
+     "n_contigs": 370,
+     "mbp": 1.7,
+     "refs": [
+      "1899355.102"
+     ],
+     "taxon_shared": [
+      [
+       "maxbin2.Bin.015",
+       "1899355.40"
+      ]
+     ],
+     "taxon_name": "Oceanospirillaceae",
+     "refs_step6_decoy": [
+      "1899355.102"
+     ]
+    }
+   ],
+   "mags_no_genome": [
+    "concoct.bin.090",
+    "metabat2.bin.045",
+    "metabat2.bin.050"
+   ]
+  },
+  "gated": 11155,
+  "gated_mbp": 42.9,
+  "low_identity": 5270,
+  "decoy": 4911,
+  "sim": {
+   "passed": true,
+   "date": "2026-12-04 08:02:04 CST",
+   "rule": "nbhd-pre-85",
+   "sources": 120,
+   "clusters": 2203,
+   "eligible": 1913,
+   "leading": 95,
+   "per_source_median": 6,
+   "per_source_max": 374,
+   "c4_separated": 0,
+   "c4_groups": 8,
+   "ari": 0.72,
+   "purity": 0.87,
+   "v1_passed": false,
+   "eligible_merged": 1558
+  },
+  "reads": {
+   "pairs": 27080937,
+   "unbinned": 19253881,
+   "unclassified": 17456756,
+   "db_genomes": 113
+  },
+  "abstain_hq": [
+   "concoct.bin.090",
+   "metabat2.bin.045",
+   "metabat2.bin.050"
+  ],
+  "abstain_hq_gtdbtk": {
+   "concoct.bin.090": {
+    "genus": "JAHEIH01",
+    "species": ""
+   },
+   "metabat2.bin.045": {
+    "genus": "UBA10364",
+    "species": ""
+   },
+   "metabat2.bin.050": {
+    "genus": "Opacimonas",
+    "species": ""
+   }
+  }
+ },
+ "magp_audit": {
+  "refine": {
+   "bins": 28,
+   "bins_changed": 18,
+   "contigs_removed": 1477,
+   "bp_removed": 4167129,
+   "rules": [
+    "competitive"
+   ],
+   "decisions": [
+    "REMOVE_COMPETITOR"
+   ],
+   "flagged_kept": 129,
+   "median_d_completeness": -1.26,
+   "median_d_contamination": -1.07,
+   "median_d_q": 3.55,
+   "n_completeness_drop_gt2": 7,
+   "worst_completeness": [
+    58.5,
+    32.3,
+    "maxbin2.Bin.055"
+   ],
+   "keep": [
+    11,
+    12
+   ],
+   "hq": [
+    7,
+    9
+   ],
+   "reasons": {
+    "no_own_alignment": 1317,
+    "beats_own": 145,
+    "no_own_reference": 15
+   }
+  },
+  "recruit": {
+   "bins_offered": 18,
+   "contigs_offered": 735,
+   "bp_offered": 2803366,
+   "bins_accepted": 13,
+   "contigs_accepted": 284,
+   "bp_accepted": 996976,
+   "bins_reverted": 5,
+   "contigs_reverted": 451,
+   "bp_reverted": 1806390,
+   "reverted_d_contamination": [
+    1.05,
+    1.72,
+    3.48,
+    3.88,
+    4.58
+   ],
+   "keep": [
+    12,
+    13
+   ],
+   "hq": [
+    9,
+    9
+   ]
+  },
+  "salterns": {
+   "n": 11,
+   "n_set": 1455,
+   "moved_gt2": [
+    "maxbin2.Bin.015",
+    "maxbin2.Bin.017"
+   ],
+   "contigs_removed": 51,
+   "bp_removed": 177546,
+   "bins_pruned": 5,
+   "contigs_recruited": 56,
+   "bp_recruited": 252318,
+   "max_contamination_0": 6.08,
+   "hq_gained": [
+    "maxbin2.Bin.017"
+   ],
+   "recruits_accepted": [
+    "concoct.bin.090",
+    "maxbin2.Bin.015",
+    "maxbin2.Bin.027",
+    "metabat2.bin.004",
+    "metabat2.bin.016",
+    "metabat2.bin.028",
+    "metabat2.bin.045"
+   ],
+   "recruits_reverted": [
+    "maxbin2.Bin.036",
+    "metabat2.bin.043"
+   ]
+  },
+  "rescued": [
+   {
+    "bin": "maxbin2.Bin.025",
+    "completeness": [
+     45.95,
+     45.95,
+     57.12
+    ],
+    "contamination": [
+     0.27,
+     0.27,
+     0.4
+    ],
+    "keep": [
+     0,
+     0,
+     1
+    ],
+    "hq": [
+     0,
+     0,
+     0
+    ],
+    "nearest_salterns": {
+     "mag": "SF2_B_H2O__maxbin2.Bin.053",
+     "ani": 99.83,
+     "af_query": 69.88,
+     "af_ref": 87.26
+    },
+    "new_species": false
+   },
+   {
+    "bin": "maxbin2.Bin.054_sub",
+    "completeness": [
+     98.06,
+     92.0,
+     99.52
+    ],
+    "contamination": [
+     13.97,
+     0.02,
+     0.05
+    ],
+    "keep": [
+     0,
+     1,
+     1
+    ],
+    "hq": [
+     0,
+     1,
+     1
+    ],
+    "nearest_salterns": {
+     "mag": "SF2_A_H2O__metabat2.bin.033",
+     "ani": 99.61,
+     "af_query": 90.16,
+     "af_ref": 96.8
+    },
+    "new_species": false
+   }
+  ],
+  "still_contaminated_ge10": [
+   [
+    "maxbin2.Bin.033",
+    45.43
+   ],
+   [
+    "metabat2.bin.023_sub",
+    41.11
+   ],
+   [
+    "maxbin2.Bin.066_sub",
+    40.41
+   ],
+   [
+    "maxbin2.Bin.058",
+    24.26
+   ],
+   [
+    "metabat2.bin.017",
+    12.05
+   ],
+   [
+    "maxbin2.Bin.049",
+    11.43
+   ]
+  ],
+  "moved": {
+   "maxbin2.Bin.015": {
+    "completeness": [
+     83.17,
+     82.32,
+     86.37
+    ],
+    "contamination": [
+     2.42,
+     2.44,
+     1.82
+    ],
+    "bp_0": 2536554,
+    "contigs_removed": 2,
+    "bp_removed": 8300
+   },
+   "maxbin2.Bin.017": {
+    "completeness": [
+     93.93,
+     93.03,
+     93.03
+    ],
+    "contamination": [
+     6.08,
+     1.96,
+     1.96
+    ],
+    "bp_0": 1264024,
+    "contigs_removed": 43,
+    "bp_removed": 131493
+   }
+  }
+ },
+ "magp_validation": {
+  "planted": {
+   "criterion": {
+    "pooled_min_bp_precision": 0.95,
+    "class_min_bp_precision": 0.9,
+    "class_min_planted_contigs": 20,
+    "eligible": [
+     "competitive",
+     "combined"
+    ]
+   },
+   "pilot_chimeras": 12,
+   "pilot_samples": [
+    "R2A_B_H2O"
+   ],
+   "default_rule": "competitive",
+   "pilot_default": {
+    "bp_precision": 1.0,
+    "bp_recall": 0.306
+   },
+   "full_samples": 13,
+   "full_chimeras": 1679,
+   "full_scored": true,
+   "full": {
+    "rule": "combined",
+    "grid": "combined:031",
+    "is_default": false,
+    "bp_precision": 0.982,
+    "bp_recall": 0.65,
+    "n_qualifying": 80,
+    "samples": 13,
+    "chimeras": 1679,
+    "partial": false,
+    "scope": "sample"
+   },
+   "full_wo_pilot": {
+    "rule": "combined",
+    "grid": "combined:031",
+    "is_default": false,
+    "bp_precision": 0.982,
+    "bp_recall": 0.644,
+    "n_qualifying": 80,
+    "samples": 12,
+    "chimeras": 1619,
+    "partial": false,
+    "scope": "sample"
+   },
+   "full_default": {
+    "bp_precision": 0.996,
+    "bp_recall": 0.346
+   },
+   "chain_done": true
+  },
+  "checkm1": {
+   "median_d_contamination": -2.12,
+   "better": 10,
+   "worse": 0,
+   "n": 18
+  },
+  "holdout": {
+   "frac": 0.1,
+   "n_mags": 12,
+   "n": 110,
+   "back": 54,
+   "wrong": 0,
+   "precision": 1.0,
+   "recall": 0.4909,
+   "recall_grouped": 0.6667,
+   "recall_noref": 0.0,
+   "absent_n": 1100,
+   "absent_false": 0
+  },
+  "length": {
+   "n_genomes": 1000,
+   "windows": 3,
+   "ladder": [
+    150,
+    50000
+   ],
+   "common": 920,
+   "l_star_e1": 150,
+   "l_star_e2": 2000,
+   "e1_diff": 0.049,
+   "e1_ci_lo": 0.022,
+   "e1_resolve": 0.149,
+   "v4_answer": 0.876,
+   "e1_pop_diff": -0.39,
+   "read_diff": 0.038,
+   "read_ci_lo": 0.015,
+   "read_resolve": 0.128,
+   "read_holds": true
+  },
+  "cluster": {
+   "sources": 120,
+   "phyla": 26,
+   "targets": 9633,
+   "pairs": 2000000,
+   "fragments": 20000,
+   "clustered_pairs": 0.441,
+   "c1": 0.175,
+   "c1_lo": 0.127,
+   "c1_n": 47,
+   "c1_related": 76,
+   "c1_pop_all": -0.037
+  }
+ }
+}

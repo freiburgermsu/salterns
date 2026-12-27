@@ -1,0 +1,1067 @@
+{
+ "sample": "R2A_B_H2O",
+ "run": "/home/freiburger/Documents/prFBA/mag_pipeline/runs/R2A_B_H2O.v2",
+ "refine": {
+  "bins": 28,
+  "bins_changed": 18,
+  "contigs_removed": 1477,
+  "bp_removed": 4167129,
+  "rules": [
+   "competitive"
+  ],
+  "decisions": [
+   "REMOVE_COMPETITOR"
+  ],
+  "flagged_kept": 129,
+  "median_d_completeness": -1.26,
+  "median_d_contamination": -1.07,
+  "median_d_q": 3.55,
+  "n_completeness_drop_gt2": 7,
+  "worst_completeness": [
+   58.5,
+   32.3,
+   "maxbin2.Bin.055"
+  ],
+  "keep": [
+   11,
+   12
+  ],
+  "hq": [
+   7,
+   9
+  ],
+  "reasons": {
+   "no_own_alignment": 1317,
+   "beats_own": 145,
+   "no_own_reference": 15
+  }
+ },
+ "recruit": {
+  "bins_offered": 18,
+  "contigs_offered": 735,
+  "bp_offered": 2803366,
+  "bins_accepted": 13,
+  "contigs_accepted": 284,
+  "bp_accepted": 996976,
+  "bins_reverted": 5,
+  "contigs_reverted": 451,
+  "bp_reverted": 1806390,
+  "reverted_d_contamination": [
+   1.05,
+   1.72,
+   3.48,
+   3.88,
+   4.58
+  ],
+  "keep": [
+   12,
+   13
+  ],
+  "hq": [
+   9,
+   9
+  ]
+ },
+ "salterns": {
+  "n": 11,
+  "n_set": 1455,
+  "moved_gt2": [
+   "maxbin2.Bin.015",
+   "maxbin2.Bin.017"
+  ],
+  "contigs_removed": 51,
+  "bp_removed": 177546,
+  "bins_pruned": 5,
+  "contigs_recruited": 56,
+  "bp_recruited": 252318,
+  "max_contamination_0": 6.08,
+  "hq_gained": [
+   "maxbin2.Bin.017"
+  ],
+  "recruits_accepted": [
+   "concoct.bin.090",
+   "maxbin2.Bin.015",
+   "maxbin2.Bin.027",
+   "metabat2.bin.004",
+   "metabat2.bin.016",
+   "metabat2.bin.028",
+   "metabat2.bin.045"
+  ],
+  "recruits_reverted": [
+   "maxbin2.Bin.036",
+   "metabat2.bin.043"
+  ]
+ },
+ "rescued": [
+  {
+   "bin": "maxbin2.Bin.025",
+   "completeness": [
+    45.95,
+    45.95,
+    57.12
+   ],
+   "contamination": [
+    0.27,
+    0.27,
+    0.4
+   ],
+   "keep": [
+    0,
+    0,
+    1
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ],
+   "nearest_salterns": {
+    "mag": "SF2_B_H2O__maxbin2.Bin.053",
+    "ani": 99.83,
+    "af_query": 69.88,
+    "af_ref": 87.26
+   },
+   "new_species": false
+  },
+  {
+   "bin": "maxbin2.Bin.054_sub",
+   "completeness": [
+    98.06,
+    92.0,
+    99.52
+   ],
+   "contamination": [
+    13.97,
+    0.02,
+    0.05
+   ],
+   "keep": [
+    0,
+    1,
+    1
+   ],
+   "hq": [
+    0,
+    1,
+    1
+   ],
+   "nearest_salterns": {
+    "mag": "SF2_A_H2O__metabat2.bin.033",
+    "ani": 99.61,
+    "af_query": 90.16,
+    "af_ref": 96.8
+   },
+   "new_species": false
+  }
+ ],
+ "still_contaminated_ge10": [
+  [
+   "maxbin2.Bin.033",
+   45.43
+  ],
+  [
+   "metabat2.bin.023_sub",
+   41.11
+  ],
+  [
+   "maxbin2.Bin.066_sub",
+   40.41
+  ],
+  [
+   "maxbin2.Bin.058",
+   24.26
+  ],
+  [
+   "metabat2.bin.017",
+   12.05
+  ],
+  [
+   "maxbin2.Bin.049",
+   11.43
+  ]
+ ],
+ "per_bin": [
+  {
+   "bin": "concoct.bin.031_sub",
+   "in_salterns": false,
+   "status": "IDENTITY_CONFLICT",
+   "bp_0": 656853,
+   "contigs_removed": 0,
+   "bp_removed": 0,
+   "completeness": [
+    28.97,
+    28.97,
+    28.97
+   ],
+   "contamination": [
+    0.57,
+    0.57,
+    0.57
+   ],
+   "recruited": 0,
+   "recruited_bp": 0,
+   "recruit_gate": "not a target",
+   "keep": [
+    0,
+    0,
+    0
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "concoct.bin.090",
+   "in_salterns": true,
+   "status": "ABSTAINED_NO_CHANGE",
+   "bp_0": 2754521,
+   "contigs_removed": 0,
+   "bp_removed": 0,
+   "completeness": [
+    98.16,
+    98.16,
+    98.16
+   ],
+   "contamination": [
+    0.02,
+    0.02,
+    0.02
+   ],
+   "recruited": 2,
+   "recruited_bp": 3055,
+   "recruit_gate": "accepted",
+   "keep": [
+    1,
+    1,
+    1
+   ],
+   "hq": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "bin": "maxbin2.Bin.005",
+   "in_salterns": false,
+   "status": "CONVERGED",
+   "bp_0": 230876,
+   "contigs_removed": 2,
+   "bp_removed": 19256,
+   "completeness": [
+    30.28,
+    28.61,
+    28.61
+   ],
+   "contamination": [
+    0.01,
+    0.0,
+    0.0
+   ],
+   "recruited": 0,
+   "recruited_bp": 0,
+   "recruit_gate": null,
+   "keep": [
+    0,
+    0,
+    0
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "maxbin2.Bin.015",
+   "in_salterns": true,
+   "status": "CONVERGED",
+   "bp_0": 2536554,
+   "contigs_removed": 2,
+   "bp_removed": 8300,
+   "completeness": [
+    83.17,
+    82.32,
+    86.37
+   ],
+   "contamination": [
+    2.42,
+    2.44,
+    1.82
+   ],
+   "recruited": 37,
+   "recruited_bp": 198110,
+   "recruit_gate": "accepted",
+   "keep": [
+    1,
+    1,
+    1
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "maxbin2.Bin.017",
+   "in_salterns": true,
+   "status": "CONVERGED",
+   "bp_0": 1264024,
+   "contigs_removed": 43,
+   "bp_removed": 131493,
+   "completeness": [
+    93.93,
+    93.03,
+    93.03
+   ],
+   "contamination": [
+    6.08,
+    1.96,
+    1.96
+   ],
+   "recruited": 0,
+   "recruited_bp": 0,
+   "recruit_gate": null,
+   "keep": [
+    1,
+    1,
+    1
+   ],
+   "hq": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "bin": "maxbin2.Bin.019",
+   "in_salterns": false,
+   "status": "FROZEN_QC",
+   "bp_0": 2756209,
+   "contigs_removed": 12,
+   "bp_removed": 41493,
+   "completeness": [
+    64.08,
+    64.08,
+    64.08
+   ],
+   "contamination": [
+    1.23,
+    1.15,
+    1.15
+   ],
+   "recruited": 0,
+   "recruited_bp": 0,
+   "recruit_gate": null,
+   "keep": [
+    0,
+    0,
+    0
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "maxbin2.Bin.020",
+   "in_salterns": false,
+   "status": "CONVERGED",
+   "bp_0": 1659650,
+   "contigs_removed": 61,
+   "bp_removed": 78100,
+   "completeness": [
+    93.02,
+    92.32,
+    94.77
+   ],
+   "contamination": [
+    3.79,
+    3.68,
+    3.49
+   ],
+   "recruited": 1,
+   "recruited_bp": 1845,
+   "recruit_gate": "accepted",
+   "keep": [
+    0,
+    0,
+    0
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "maxbin2.Bin.025",
+   "in_salterns": false,
+   "status": "CONVERGED",
+   "bp_0": 487390,
+   "contigs_removed": 0,
+   "bp_removed": 0,
+   "completeness": [
+    45.95,
+    45.95,
+    57.12
+   ],
+   "contamination": [
+    0.27,
+    0.27,
+    0.4
+   ],
+   "recruited": 33,
+   "recruited_bp": 126529,
+   "recruit_gate": "accepted",
+   "keep": [
+    0,
+    0,
+    1
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ],
+   "nearest_salterns": {
+    "mag": "SF2_B_H2O__maxbin2.Bin.053",
+    "ani": 99.83,
+    "af_query": 69.88,
+    "af_ref": 87.26
+   },
+   "new_species": false
+  },
+  {
+   "bin": "maxbin2.Bin.027",
+   "in_salterns": true,
+   "status": "CONVERGED",
+   "bp_0": 2328428,
+   "contigs_removed": 0,
+   "bp_removed": 0,
+   "completeness": [
+    99.74,
+    99.74,
+    99.73
+   ],
+   "contamination": [
+    0.25,
+    0.25,
+    0.25
+   ],
+   "recruited": 1,
+   "recruited_bp": 3661,
+   "recruit_gate": "accepted",
+   "keep": [
+    1,
+    1,
+    1
+   ],
+   "hq": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "bin": "maxbin2.Bin.028",
+   "in_salterns": false,
+   "status": "FROZEN_QC",
+   "bp_0": 786102,
+   "contigs_removed": 0,
+   "bp_removed": 0,
+   "completeness": [
+    43.03,
+    43.03,
+    43.03
+   ],
+   "contamination": [
+    3.45,
+    3.45,
+    3.45
+   ],
+   "recruited": 0,
+   "recruited_bp": 0,
+   "recruit_gate": null,
+   "keep": [
+    0,
+    0,
+    0
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "maxbin2.Bin.030",
+   "in_salterns": false,
+   "status": "CONVERGED",
+   "bp_0": 2125819,
+   "contigs_removed": 28,
+   "bp_removed": 53388,
+   "completeness": [
+    72.33,
+    71.49,
+    71.49
+   ],
+   "contamination": [
+    6.19,
+    3.27,
+    3.27
+   ],
+   "recruited": 0,
+   "recruited_bp": 0,
+   "recruit_gate": null,
+   "keep": [
+    0,
+    0,
+    0
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "maxbin2.Bin.033",
+   "in_salterns": false,
+   "status": "CONVERGED",
+   "bp_0": 6091021,
+   "contigs_removed": 1,
+   "bp_removed": 1390,
+   "completeness": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "contamination": [
+    45.43,
+    45.43,
+    45.43
+   ],
+   "recruited": 0,
+   "recruited_bp": 0,
+   "recruit_gate": null,
+   "keep": [
+    0,
+    0,
+    0
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "maxbin2.Bin.036",
+   "in_salterns": true,
+   "status": "CONVERGED",
+   "bp_0": 2727172,
+   "contigs_removed": 0,
+   "bp_removed": 0,
+   "completeness": [
+    93.65,
+    93.65,
+    93.65
+   ],
+   "contamination": [
+    2.35,
+    2.35,
+    2.35
+   ],
+   "recruited": 3,
+   "recruited_bp": 4711,
+   "recruit_gate": "contamination +1.05 > 1.0",
+   "keep": [
+    1,
+    1,
+    1
+   ],
+   "hq": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "bin": "maxbin2.Bin.049",
+   "in_salterns": false,
+   "status": "CONVERGED",
+   "bp_0": 1236092,
+   "contigs_removed": 117,
+   "bp_removed": 440744,
+   "completeness": [
+    63.17,
+    58.01,
+    58.01
+   ],
+   "contamination": [
+    28.39,
+    11.43,
+    11.43
+   ],
+   "recruited": 48,
+   "recruited_bp": 266312,
+   "recruit_gate": "contamination +3.88 > 1.0",
+   "keep": [
+    0,
+    0,
+    0
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "maxbin2.Bin.054_sub",
+   "in_salterns": false,
+   "status": "CONVERGED",
+   "bp_0": 1570770,
+   "contigs_removed": 25,
+   "bp_removed": 430326,
+   "completeness": [
+    98.06,
+    92.0,
+    99.52
+   ],
+   "contamination": [
+    13.97,
+    0.02,
+    0.05
+   ],
+   "recruited": 6,
+   "recruited_bp": 89477,
+   "recruit_gate": "accepted",
+   "keep": [
+    0,
+    1,
+    1
+   ],
+   "hq": [
+    0,
+    1,
+    1
+   ],
+   "nearest_salterns": {
+    "mag": "SF2_A_H2O__metabat2.bin.033",
+    "ani": 99.61,
+    "af_query": 90.16,
+    "af_ref": 96.8
+   },
+   "new_species": false
+  },
+  {
+   "bin": "maxbin2.Bin.055",
+   "in_salterns": false,
+   "status": "CONVERGED",
+   "bp_0": 1397166,
+   "contigs_removed": 131,
+   "bp_removed": 737179,
+   "completeness": [
+    58.5,
+    32.34,
+    32.34
+   ],
+   "contamination": [
+    12.81,
+    0.32,
+    0.32
+   ],
+   "recruited": 152,
+   "recruited_bp": 1016626,
+   "recruit_gate": "contamination +4.58 > 1.0",
+   "keep": [
+    0,
+    0,
+    0
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "maxbin2.Bin.058",
+   "in_salterns": false,
+   "status": "CONVERGED",
+   "bp_0": 1996998,
+   "contigs_removed": 170,
+   "bp_removed": 435773,
+   "completeness": [
+    94.92,
+    83.42,
+    83.42
+   ],
+   "contamination": [
+    38.53,
+    24.26,
+    24.26
+   ],
+   "recruited": 0,
+   "recruited_bp": 0,
+   "recruit_gate": null,
+   "keep": [
+    0,
+    0,
+    0
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "maxbin2.Bin.060",
+   "in_salterns": false,
+   "status": "CONVERGED",
+   "bp_0": 3198249,
+   "contigs_removed": 784,
+   "bp_removed": 1292901,
+   "completeness": [
+    84.96,
+    74.7,
+    70.91
+   ],
+   "contamination": [
+    29.73,
+    6.61,
+    7.38
+   ],
+   "recruited": 134,
+   "recruited_bp": 276109,
+   "recruit_gate": "accepted",
+   "keep": [
+    0,
+    0,
+    0
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "maxbin2.Bin.066_sub",
+   "in_salterns": false,
+   "status": "CONVERGED",
+   "bp_0": 2741670,
+   "contigs_removed": 24,
+   "bp_removed": 65699,
+   "completeness": [
+    98.78,
+    97.17,
+    100.0
+   ],
+   "contamination": [
+    41.36,
+    39.76,
+    40.41
+   ],
+   "recruited": 50,
+   "recruited_bp": 192131,
+   "recruit_gate": "accepted",
+   "keep": [
+    0,
+    0,
+    0
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "maxbin2.Bin.072_sub",
+   "in_salterns": false,
+   "status": "CONVERGED",
+   "bp_0": 1844707,
+   "contigs_removed": 9,
+   "bp_removed": 90600,
+   "completeness": [
+    73.15,
+    70.9,
+    75.31
+   ],
+   "contamination": [
+    4.44,
+    3.9,
+    4.08
+   ],
+   "recruited": 4,
+   "recruited_bp": 58567,
+   "recruit_gate": "accepted",
+   "keep": [
+    0,
+    0,
+    0
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "metabat2.bin.004",
+   "in_salterns": true,
+   "status": "CONVERGED",
+   "bp_0": 2075455,
+   "contigs_removed": 2,
+   "bp_removed": 22640,
+   "completeness": [
+    97.24,
+    96.66,
+    96.61
+   ],
+   "contamination": [
+    0.08,
+    0.04,
+    0.04
+   ],
+   "recruited": 5,
+   "recruited_bp": 9776,
+   "recruit_gate": "accepted",
+   "keep": [
+    1,
+    1,
+    1
+   ],
+   "hq": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "bin": "metabat2.bin.016",
+   "in_salterns": true,
+   "status": "CONVERGED",
+   "bp_0": 1290181,
+   "contigs_removed": 1,
+   "bp_removed": 3785,
+   "completeness": [
+    84.52,
+    83.92,
+    83.89
+   ],
+   "contamination": [
+    2.29,
+    2.03,
+    2.39
+   ],
+   "recruited": 4,
+   "recruited_bp": 7668,
+   "recruit_gate": "accepted",
+   "keep": [
+    1,
+    1,
+    1
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "metabat2.bin.017",
+   "in_salterns": false,
+   "status": "CONVERGED",
+   "bp_0": 2049583,
+   "contigs_removed": 62,
+   "bp_removed": 302734,
+   "completeness": [
+    96.99,
+    86.17,
+    86.17
+   ],
+   "contamination": [
+    16.68,
+    12.05,
+    12.05
+   ],
+   "recruited": 54,
+   "recruited_bp": 130219,
+   "recruit_gate": "contamination +3.48 > 1.0",
+   "keep": [
+    0,
+    0,
+    0
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "metabat2.bin.023_sub",
+   "in_salterns": false,
+   "status": "MINORITY_ANCHOR",
+   "bp_0": 2636157,
+   "contigs_removed": 0,
+   "bp_removed": 0,
+   "completeness": [
+    84.31,
+    84.31,
+    84.31
+   ],
+   "contamination": [
+    41.11,
+    41.11,
+    41.11
+   ],
+   "recruited": 0,
+   "recruited_bp": 0,
+   "recruit_gate": null,
+   "keep": [
+    0,
+    0,
+    0
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "metabat2.bin.028",
+   "in_salterns": true,
+   "status": "CONVERGED",
+   "bp_0": 1842589,
+   "contigs_removed": 0,
+   "bp_removed": 0,
+   "completeness": [
+    98.59,
+    98.59,
+    98.44
+   ],
+   "contamination": [
+    0.02,
+    0.02,
+    0.02
+   ],
+   "recruited": 5,
+   "recruited_bp": 26419,
+   "recruit_gate": "accepted",
+   "keep": [
+    1,
+    1,
+    1
+   ],
+   "hq": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "bin": "metabat2.bin.043",
+   "in_salterns": true,
+   "status": "CONVERGED",
+   "bp_0": 1505847,
+   "contigs_removed": 3,
+   "bp_removed": 11328,
+   "completeness": [
+    65.7,
+    65.55,
+    65.55
+   ],
+   "contamination": [
+    1.44,
+    1.44,
+    1.44
+   ],
+   "recruited": 194,
+   "recruited_bp": 388522,
+   "recruit_gate": "contamination +1.72 > 1.0",
+   "keep": [
+    1,
+    1,
+    1
+   ],
+   "hq": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "bin": "metabat2.bin.045",
+   "in_salterns": true,
+   "status": "ABSTAINED_NO_CHANGE",
+   "bp_0": 2208431,
+   "contigs_removed": 0,
+   "bp_removed": 0,
+   "completeness": [
+    98.82,
+    98.82,
+    98.88
+   ],
+   "contamination": [
+    0.99,
+    0.99,
+    1.17
+   ],
+   "recruited": 2,
+   "recruited_bp": 3629,
+   "recruit_gate": "accepted",
+   "keep": [
+    1,
+    1,
+    1
+   ],
+   "hq": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "bin": "metabat2.bin.050",
+   "in_salterns": true,
+   "status": "ABSTAINED_NO_CHANGE",
+   "bp_0": 2347856,
+   "contigs_removed": 0,
+   "bp_removed": 0,
+   "completeness": [
+    97.33,
+    97.33,
+    97.33
+   ],
+   "contamination": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "recruited": 0,
+   "recruited_bp": 0,
+   "recruit_gate": null,
+   "keep": [
+    1,
+    1,
+    1
+   ],
+   "hq": [
+    1,
+    1,
+    1
+   ]
+  }
+ ]
+}

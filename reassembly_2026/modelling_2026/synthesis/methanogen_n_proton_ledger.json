@@ -1,0 +1,314 @@
+{
+ "model": "reassembly_2026/modelling_2026/models/methanogen/R1_A_D1__concoct.bin.007__curated.json",
+ "growth_per_g_biomass": {
+  "exchanges": {
+   "EX_cpd00036_e0": 0.7682,
+   "EX_cpd00067_e0": 14.1395,
+   "EX_cpd00001_e0": -66.6786,
+   "EX_cpd00013_e0": 51.9499,
+   "EX_cpd00009_e0": -0.7609,
+   "EX_cpd01024_e0": 126.4721,
+   "EX_cpd00011_e0": 25.7086,
+   "EX_cpd00441_e0": -66.1704,
+   "EX_cpd00239_e0": -0.2655
+  },
+  "nh4_ledger": {
+   "rxn00726_c0": -0.0526,
+   "rxn10484_c0": -0.3232,
+   "rxn00410_c0": -0.1053,
+   "rxn02475_c0": 0.0055,
+   "rxn00343_c0": -0.2232,
+   "rxn10499_c0": 0.0055,
+   "rxn10479_c0": 0.0055,
+   "rxn00138_c0": -0.0219,
+   "rxn00113_c0": -0.5088,
+   "rxn00182_c0": -13.002,
+   "rxn05466_c0": -51.9499,
+   "rxn24608_c0": 66.1704
+  },
+  "h_to_outside": {
+   "rxn05654_c0": 0.7682,
+   "EX_cpd00067_e0": -14.1395,
+   "rxn08173_c0": -376.147,
+   "rxn05209_c0": -60.9542,
+   "MCUR_HDRDE_c0": 252.9443,
+   "MCUR_FPO_c0": 197.5282
+  },
+  "na_to_outside": {
+   "rxa45615_c0": 83.1241,
+   "rxn03020_c0": -144.0783,
+   "rxn05209_c0": 60.9542
+  },
+  "tma_N_in": 66.17,
+  "nh4_excreted": 51.95,
+  "N_to_biomass": 14.221,
+  "h_exported_net": 14.139,
+  "net_charge_of_exchanges": 0.17,
+  "nh4_per_ch4_exported": 0.4108,
+  "fva": {
+   "MCUR_FPO_c0": [
+    98.764,
+    98.764
+   ],
+   "MCUR_HDRDE_c0": [
+    126.472,
+    126.472
+   ],
+   "rxn08173_c0": [
+    94.037,
+    94.037
+   ],
+   "rxn05209_c0": [
+    -60.954,
+    -60.954
+   ],
+   "rxa45615_c0": [
+    27.708,
+    27.708
+   ],
+   "rxn03020_c0": [
+    -72.039,
+    -72.039
+   ],
+   "EX_cpd00067_e0": [
+    14.139,
+    14.139
+   ],
+   "EX_cpd00013_e0": [
+    51.95,
+    51.95
+   ],
+   "rxn05466_c0": [
+    -51.95,
+    -51.95
+   ],
+   "rxn00182_c0": [
+    -1000000.0,
+    999986.998
+   ],
+   "rxn00184_c0": [
+    -1000000.0,
+    999986.998
+   ],
+   "rxn00187_c0": [
+    0.0,
+    0.0
+   ],
+   "rxn00085_c0": [
+    3.171,
+    1000000.0
+   ],
+   "rxn24608_c0": [
+    66.17,
+    66.17
+   ]
+  }
+ },
+ "zero_growth_per_TMA": {
+  "ATP": 2.0625,
+  "exchanges": {
+   "EX_cpd00067_e0": 0.0,
+   "EX_cpd00001_e0": -1.5,
+   "EX_cpd00013_e0": 1.0,
+   "EX_cpd00029_e0": 0.0,
+   "EX_cpd01024_e0": 2.25,
+   "EX_cpd00011_e0": 0.75,
+   "EX_cpd00441_e0": -1.0
+  },
+  "h_to_outside": {
+   "EX_cpd00067_e0": -0.0,
+   "rxn08173_c0": -8.25,
+   "rxn05488_c0": 0.0,
+   "rxn05209_c0": 0.75,
+   "MCUR_HDRDE_c0": 4.5,
+   "MCUR_FPO_c0": 3.0
+  },
+  "na_to_outside": {
+   "rxa45615_c0": 2.25,
+   "rxn03020_c0": -1.5,
+   "rxn05209_c0": -0.75
+  },
+  "nh4_ledger": {
+   "rxn05466_c0": -1.0,
+   "rxn24608_c0": 1.0
+  }
+ },
+ "transport_variants": {
+  "cations (as modelled)": {
+   "growth_per_g": {
+    "CH4": 126.472,
+    "TMA": 66.17,
+    "NH4_excreted": 51.95,
+    "H_exchange": 14.139,
+    "Fpo_H": 197.528,
+    "HdrDE_H": 252.944,
+    "ATP_synthase": 94.037,
+    "antiporter_H": -60.954,
+    "H_via_transporters": 0
+   },
+   "zero_growth_per_TMA": {
+    "ATP": 2.0625,
+    "H_exchange": 0,
+    "antiporter_H": 0.75,
+    "H_via_transporters": 0
+   }
+  },
+  "TMA in as neutral amine": {
+   "growth_per_g": {
+    "CH4": 110.377,
+    "TMA": 59.017,
+    "NH4_excreted": 44.796,
+    "H_exchange": 14.139,
+    "Fpo_H": 176.068,
+    "HdrDE_H": 220.753,
+    "ATP_synthase": 94.037,
+    "antiporter_H": -66.319,
+    "H_via_transporters": 59.017
+   },
+   "zero_growth_per_TMA": {
+    "ATP": 2.3125,
+    "H_exchange": 0,
+    "antiporter_H": 0.75,
+    "H_via_transporters": 1.0
+   }
+  },
+  "NH3 out by diffusion": {
+   "growth_per_g": {
+    "CH4": 142.595,
+    "TMA": 73.336,
+    "NH4_excreted": 59.115,
+    "H_exchange": 14.139,
+    "Fpo_H": 219.025,
+    "HdrDE_H": 285.189,
+    "ATP_synthase": 94.037,
+    "antiporter_H": -55.58,
+    "H_via_transporters": -59.115
+   },
+   "zero_growth_per_TMA": {
+    "ATP": 1.8125,
+    "H_exchange": 0,
+    "antiporter_H": 0.75,
+    "H_via_transporters": -1.0
+   }
+  },
+  "both neutral": {
+   "growth_per_g": {
+    "CH4": 122.594,
+    "TMA": 64.447,
+    "NH4_excreted": 50.226,
+    "H_exchange": 14.139,
+    "Fpo_H": 192.357,
+    "HdrDE_H": 245.188,
+    "ATP_synthase": 94.037,
+    "antiporter_H": -62.247,
+    "H_via_transporters": 14.221
+   },
+   "zero_growth_per_TMA": {
+    "ATP": 2.0625,
+    "H_exchange": 0.0,
+    "antiporter_H": 0.75,
+    "H_via_transporters": 0.0
+   }
+  }
+ },
+ "names": {
+  "rxn00410_c0": "UTP:ammonia ligase (ADP-forming) [c0]",
+  "rxn10499_c0": "7,8-didemethyl-8-hydroxy-5-deazariboflavin synthetase",
+  "rxn03020_c0": "5-Methyl-5,6,7,8-tetrahydromethanopterin:2-mercaptoethanesulfonate 2-methyltransferas [c0]",
+  "rxn08173_c0": "F(1)-ATPase [c0]",
+  "rxn00184_c0": "L-Glutamate:NADP+ oxidoreductase (deaminating) [c0]",
+  "rxn02475_c0": "2,5-Diamino-6-hydroxy-4-(5-phosphoribosylamino)-pyrimidine 2-aminohydrolase",
+  "MCUR_FPO_c0": "F420H2:methanophenazine oxidoreductase Fpo (EC 1.5.98.3), 2 H+ translocated per 2 e-",
+  "rxn10484_c0": "diaminopimelate dehydrogenase",
+  "rxn00138_c0": "deamido-NAD+:ammonia ligase (AMP-forming) [c0]",
+  "rxa45615_c0": "rxa45615_c [c0]",
+  "rxn10479_c0": "coenzyme M synthase",
+  "rxn00187_c0": "L-Glutamate:ammonia ligase (ADP-forming) [c0]",
+  "rxn00343_c0": "3-Cyano-L-alanine aminohydrolase",
+  "rxn00113_c0": "Carbon-dioxide:ammonia ligase (ADP-forming,carbamate-phosphorylating) [c0]",
+  "rxn00085_c0": "L-Glutamate:NADP+ oxidoreductase (transaminating) [c0]",
+  "rxn05466_c0": "TRANS-RXN-173.ce [c0]",
+  "rxn00182_c0": "L-glutamate:NAD+ oxidoreductase (deaminating) [c0]",
+  "rxn05654_c0": "Transport of succinate, extracellular [c0]",
+  "EX_cpd00013_e0": "Exchange for NH3 [e0]",
+  "EX_cpd00067_e0": "Exchange for H+ [e0]",
+  "rxn24608_c0": "methylamine-corrinoid protein Co-methyltransferase [c0]",
+  "rxn00726_c0": "chorismate pyruvate-lyase (amino-accepting; anthranilate-forming) [c0]",
+  "rxn05209_c0": "TRANS-RXNBWI-115525.ce.maizeexp.NA+_NA+ [c0]",
+  "MCUR_HDRDE_c0": "CoB-CoM heterodisulfide reductase HdrDE (EC 1.8.98.1), methanophenazine, 2 H+ translocated"
+ },
+ "labels": {
+  "MCUR_FPO_c0": "Fpo (F420H2 -> methanophenazine)",
+  "MCUR_HDRDE_c0": "HdrDE (heterodisulfide reductase)",
+  "rxn08173_c0": "A1AO ATP synthase",
+  "rxn05209_c0": "Na+/H+ antiporter",
+  "rxa45615_c0": "Rnf/MmcA",
+  "rxn03020_c0": "Mtr (reverse)",
+  "EX_cpd00067_e0": "H+ exchange",
+  "EX_cpd00013_e0": "NH4+ exchange",
+  "rxn05466_c0": "Amt NH4+ transport",
+  "rxn00182_c0": "glutamate dehydrogenase (NAD)",
+  "rxn00184_c0": "glutamate dehydrogenase (NADP)",
+  "rxn00187_c0": "glutamine synthetase",
+  "rxn00085_c0": "GOGAT",
+  "rxn24608_c0": "MtmB (MMA demethylation)"
+ },
+ "gpr": {
+  "rxn00182_c0": "NODE_1306_length_27034_cov_3.325343_31 or NODE_664_length_40856_cov_4.023939_39",
+  "rxn00184_c0": "(NODE_209_length_84323_cov_3.905554_26 or NODE_209_length_84323_cov_3.905554_21) or (NODE_1306_length_27034_cov_3.325343_31 or NODE_664_length_40856_cov_4.023939_39)",
+  "rxn00187_c0": "NODE_209_length_84323_cov_3.905554_23 or NODE_209_length_84323_cov_3.905554_28",
+  "rxn00085_c0": "NODE_209_length_84323_cov_3.905554_26 or NODE_209_length_84323_cov_3.905554_21",
+  "rxn05466_c0": "NODE_9836_length_6013_cov_3.431872_4 or NODE_1782_length_21825_cov_3.672090_15"
+ },
+ "sediment": {
+  "pool_mmolN_m2_0_15cm": {
+   "R1_A": 4809.6,
+   "R1_B": 3957.1,
+   "R1_C": 1842.7,
+   "R2_A": 507.4,
+   "R2_B": 610.7,
+   "R2_C": 649.0
+  },
+  "release_mmol_m2_d_if_all_CH4_from_TMA": {
+   "R1_A": 0.303,
+   "R1_B": 0.553,
+   "R1_C": 0.201,
+   "R2_A": 0.545,
+   "R2_B": 0.66,
+   "R2_C": 0.653
+  },
+  "pool_over_release_years": {
+   "R1_A": 43.5,
+   "R1_B": 19.6,
+   "R1_C": 25.0,
+   "R2_A": 2.5,
+   "R2_B": 2.5,
+   "R2_C": 2.7
+  },
+  "bulk_density_g_cm3": 0.7,
+  "nh4_mgN_kg_core_mean": {
+   "R1_A": 605.0,
+   "R1_B": 519.7,
+   "R1_C": 271.4,
+   "R2_A": 54.6,
+   "R2_B": 68.4,
+   "R2_C": 87.2,
+   "R2A_A": 4.4,
+   "R2A_B": 7.7,
+   "R2A_C": 7.2,
+   "SF2_A": 24.2,
+   "SF2_B": 39.9,
+   "SF2_C": 23.6
+  },
+  "spearman_nh4_vs_ch4": {
+   "12_cores": [
+    0.8181818181818183,
+    0.0011431050868040606
+   ],
+   "6_unrestored": [
+    -0.4285714285714286,
+    0.3965014577259473
+   ]
+  }
+ }
+}

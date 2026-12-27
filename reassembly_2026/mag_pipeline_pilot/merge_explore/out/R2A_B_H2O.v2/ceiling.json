@@ -1,0 +1,449 @@
+{
+ "run_dir": "/home/freiburger/Documents/prFBA/mag_pipeline/runs/R2A_B_H2O.v2",
+ "sample": "R2A_B_H2O",
+ "refine_rule": null,
+ "subsample_pairs": 2000000,
+ "pool_pairs": 19062088,
+ "scale": 9.531,
+ "total_pairs": 27080937,
+ "pairs_in_mags": 8018849,
+ "clustered_pairs": 318289,
+ "clustered_pairs_scaled": 3033626,
+ "passing_mags": [
+  "R2A_B_H2O__concoct.bin.090",
+  "R2A_B_H2O__maxbin2.Bin.015",
+  "R2A_B_H2O__maxbin2.Bin.017",
+  "R2A_B_H2O__maxbin2.Bin.027",
+  "R2A_B_H2O__maxbin2.Bin.036",
+  "R2A_B_H2O__maxbin2.Bin.054_sub",
+  "R2A_B_H2O__metabat2.bin.004",
+  "R2A_B_H2O__metabat2.bin.016",
+  "R2A_B_H2O__metabat2.bin.028",
+  "R2A_B_H2O__metabat2.bin.043",
+  "R2A_B_H2O__metabat2.bin.045",
+  "R2A_B_H2O__metabat2.bin.050"
+ ],
+ "pooled_clusters": [
+  "R2A_B_H2O__cluster.0027"
+ ],
+ "failing_mags": 16,
+ "gtdb_map": {
+  "bvbrc_ids": 143509,
+  "multi_lineage_ids": 0
+ },
+ "cluster_refs": {
+  "n": 5847,
+  "mapped": 3531,
+  "clusters_no_mapped_ref": 832
+ },
+ "on_mag_reference_built": {
+  "this_script": 72,
+  "cluster_qc": 72
+ },
+ "buckets": [
+  {
+   "bucket": "pooled",
+   "clusters": 1,
+   "read_pairs": 1160,
+   "contigs": 370,
+   "contig_bp": 1696534,
+   "pairs_pct_of_clustered": 0.3644486614366189,
+   "pairs_scaled": 11056
+  },
+  {
+   "bucket": "same_ref_pass",
+   "clusters": 14,
+   "read_pairs": 40685,
+   "contigs": 990,
+   "contig_bp": 5313552,
+   "pairs_pct_of_clustered": 12.782408440128311,
+   "pairs_scaled": 387771
+  },
+  {
+   "bucket": "same_species_pass",
+   "clusters": 0,
+   "read_pairs": 0,
+   "contigs": 0,
+   "contig_bp": 0,
+   "pairs_pct_of_clustered": 0.0,
+   "pairs_scaled": 0
+  },
+  {
+   "bucket": "species_fail_only",
+   "clusters": 41,
+   "read_pairs": 53397,
+   "contigs": 567,
+   "contig_bp": 1907810,
+   "pairs_pct_of_clustered": 16.776263081664776,
+   "pairs_scaled": 508929
+  },
+  {
+   "bucket": "genus_unresolved_pass1",
+   "clusters": 33,
+   "read_pairs": 15063,
+   "contigs": 1084,
+   "contig_bp": 4061754,
+   "pairs_pct_of_clustered": 4.732491540706716,
+   "pairs_scaled": 143566
+  },
+  {
+   "bucket": "genus_unresolved_passN",
+   "clusters": 0,
+   "read_pairs": 0,
+   "contigs": 0,
+   "contig_bp": 0,
+   "pairs_pct_of_clustered": 0.0,
+   "pairs_scaled": 0
+  },
+  {
+   "bucket": "genus_other_species_pass",
+   "clusters": 12,
+   "read_pairs": 7602,
+   "contigs": 349,
+   "contig_bp": 937176,
+   "pairs_pct_of_clustered": 2.388395451932049,
+   "pairs_scaled": 72455
+  },
+  {
+   "bucket": "family_pass1",
+   "clusters": 586,
+   "read_pairs": 41038,
+   "contigs": 1922,
+   "contig_bp": 5930855,
+   "pairs_pct_of_clustered": 12.893313937962041,
+   "pairs_scaled": 391135
+  },
+  {
+   "bucket": "family_passN",
+   "clusters": 0,
+   "read_pairs": 0,
+   "contigs": 0,
+   "contig_bp": 0,
+   "pairs_pct_of_clustered": 0.0,
+   "pairs_scaled": 0
+  },
+  {
+   "bucket": "no_pass_in_family",
+   "clusters": 1603,
+   "read_pairs": 92321,
+   "contigs": 2233,
+   "contig_bp": 6728298,
+   "pairs_pct_of_clustered": 29.005400752146635,
+   "pairs_scaled": 879916
+  },
+  {
+   "bucket": "unknown",
+   "clusters": 1017,
+   "read_pairs": 67023,
+   "contigs": 2037,
+   "contig_bp": 7248376,
+   "pairs_pct_of_clustered": 21.057278134022855,
+   "pairs_scaled": 638799
+  }
+ ],
+ "bucket_tiers": [
+  {
+   "bucket": "pooled",
+   "below": 0,
+   "family": 0,
+   "genus": 1,
+   "species": 0
+  },
+  {
+   "bucket": "same_ref_pass",
+   "below": 0,
+   "family": 0,
+   "genus": 0,
+   "species": 14
+  },
+  {
+   "bucket": "same_species_pass",
+   "below": 0,
+   "family": 0,
+   "genus": 0,
+   "species": 0
+  },
+  {
+   "bucket": "species_fail_only",
+   "below": 0,
+   "family": 0,
+   "genus": 0,
+   "species": 41
+  },
+  {
+   "bucket": "genus_unresolved_pass1",
+   "below": 0,
+   "family": 0,
+   "genus": 31,
+   "species": 2
+  },
+  {
+   "bucket": "genus_unresolved_passN",
+   "below": 0,
+   "family": 0,
+   "genus": 0,
+   "species": 0
+  },
+  {
+   "bucket": "genus_other_species_pass",
+   "below": 0,
+   "family": 0,
+   "genus": 0,
+   "species": 12
+  },
+  {
+   "bucket": "family_pass1",
+   "below": 0,
+   "family": 3,
+   "genus": 460,
+   "species": 123
+  },
+  {
+   "bucket": "family_passN",
+   "below": 0,
+   "family": 0,
+   "genus": 0,
+   "species": 0
+  },
+  {
+   "bucket": "no_pass_in_family",
+   "below": 0,
+   "family": 1,
+   "genus": 604,
+   "species": 998
+  },
+  {
+   "bucket": "unknown",
+   "below": 2,
+   "family": 0,
+   "genus": 344,
+   "species": 671
+  }
+ ],
+ "bucket_outcome_pairs": [
+  {
+   "bucket": "pooled",
+   "FAILED_QC": 0,
+   "NOT_ASSESSABLE": 0,
+   "POOLED_MQ": 1160,
+   "TOO_SMALL": 0
+  },
+  {
+   "bucket": "same_ref_pass",
+   "FAILED_QC": 40635,
+   "NOT_ASSESSABLE": 23,
+   "POOLED_MQ": 0,
+   "TOO_SMALL": 27
+  },
+  {
+   "bucket": "same_species_pass",
+   "FAILED_QC": 0,
+   "NOT_ASSESSABLE": 0,
+   "POOLED_MQ": 0,
+   "TOO_SMALL": 0
+  },
+  {
+   "bucket": "species_fail_only",
+   "FAILED_QC": 52737,
+   "NOT_ASSESSABLE": 578,
+   "POOLED_MQ": 0,
+   "TOO_SMALL": 82
+  },
+  {
+   "bucket": "genus_unresolved_pass1",
+   "FAILED_QC": 15056,
+   "NOT_ASSESSABLE": 0,
+   "POOLED_MQ": 0,
+   "TOO_SMALL": 7
+  },
+  {
+   "bucket": "genus_unresolved_passN",
+   "FAILED_QC": 0,
+   "NOT_ASSESSABLE": 0,
+   "POOLED_MQ": 0,
+   "TOO_SMALL": 0
+  },
+  {
+   "bucket": "genus_other_species_pass",
+   "FAILED_QC": 7562,
+   "NOT_ASSESSABLE": 22,
+   "POOLED_MQ": 0,
+   "TOO_SMALL": 18
+  },
+  {
+   "bucket": "family_pass1",
+   "FAILED_QC": 31855,
+   "NOT_ASSESSABLE": 8499,
+   "POOLED_MQ": 0,
+   "TOO_SMALL": 684
+  },
+  {
+   "bucket": "family_passN",
+   "FAILED_QC": 0,
+   "NOT_ASSESSABLE": 0,
+   "POOLED_MQ": 0,
+   "TOO_SMALL": 0
+  },
+  {
+   "bucket": "no_pass_in_family",
+   "FAILED_QC": 64701,
+   "NOT_ASSESSABLE": 23700,
+   "POOLED_MQ": 0,
+   "TOO_SMALL": 3920
+  },
+  {
+   "bucket": "unknown",
+   "FAILED_QC": 50197,
+   "NOT_ASSESSABLE": 14686,
+   "POOLED_MQ": 0,
+   "TOO_SMALL": 2140
+  }
+ ],
+ "identity_of_target_best_pairs": {
+  "count": 37074.0,
+  "mean": 0.9749,
+  "std": 0.0221,
+  "min": 0.831,
+  "5%": 0.9267,
+  "25%": 0.9667,
+  "50%": 0.98,
+  "75%": 0.9933,
+  "95%": 0.9933,
+  "max": 0.9934
+ },
+ "n_target_pairs": 40685,
+ "n_target_pairs_best_is_target": 37074,
+ "depth_calibration": {
+  "binned_pairs_est_all_bins": 6045811,
+  "read_flow_binned": 7827056,
+  "factor": 1.2946
+ },
+ "on_mag_reference_by_bucket": [
+  {
+   "bucket": "family_pass1",
+   "tier": "family",
+   "clusters": 1,
+   "pairs": 1
+  },
+  {
+   "bucket": "family_pass1",
+   "tier": "genus",
+   "clusters": 1,
+   "pairs": 996
+  },
+  {
+   "bucket": "genus_unresolved_pass1",
+   "tier": "genus",
+   "clusters": 12,
+   "pairs": 2247
+  },
+  {
+   "bucket": "no_pass_in_family",
+   "tier": "genus",
+   "clusters": 23,
+   "pairs": 751
+  },
+  {
+   "bucket": "same_ref_pass",
+   "tier": "species",
+   "clusters": 7,
+   "pairs": 40658
+  },
+  {
+   "bucket": "species_fail_only",
+   "tier": "species",
+   "clusters": 27,
+   "pairs": 53315
+  },
+  {
+   "bucket": "unknown",
+   "tier": "genus",
+   "clusters": 1,
+   "pairs": 6
+  }
+ ],
+ "contig_candidates": [
+  {
+   "targets": "R2A_B_H2O__maxbin2.Bin.015",
+   "contigs": 829,
+   "bp": 4813668,
+   "clusters": 2
+  },
+  {
+   "targets": "R2A_B_H2O__maxbin2.Bin.017",
+   "contigs": 10,
+   "bp": 21066,
+   "clusters": 2
+  },
+  {
+   "targets": "R2A_B_H2O__maxbin2.Bin.054_sub",
+   "contigs": 35,
+   "bp": 99555,
+   "clusters": 1
+  },
+  {
+   "targets": "R2A_B_H2O__metabat2.bin.028",
+   "contigs": 43,
+   "bp": 144631,
+   "clusters": 1
+  },
+  {
+   "targets": "R2A_B_H2O__metabat2.bin.043",
+   "contigs": 73,
+   "bp": 234632,
+   "clusters": 1
+  }
+ ],
+ "contig_candidate_status": [
+  {
+   "targets": "R2A_B_H2O__maxbin2.Bin.015",
+   "AMBIGUOUS": 0,
+   "COMP_COV_OUTLIER": 30,
+   "DECOY": 0,
+   "GATE_REVERTED": 0,
+   "LOW_COVERAGE": 122,
+   "LOW_IDENTITY": 265,
+   "UNCLASSIFIED": 412
+  },
+  {
+   "targets": "R2A_B_H2O__maxbin2.Bin.017",
+   "AMBIGUOUS": 0,
+   "COMP_COV_OUTLIER": 0,
+   "DECOY": 0,
+   "GATE_REVERTED": 0,
+   "LOW_COVERAGE": 0,
+   "LOW_IDENTITY": 1,
+   "UNCLASSIFIED": 9
+  },
+  {
+   "targets": "R2A_B_H2O__maxbin2.Bin.054_sub",
+   "AMBIGUOUS": 0,
+   "COMP_COV_OUTLIER": 6,
+   "DECOY": 5,
+   "GATE_REVERTED": 0,
+   "LOW_COVERAGE": 1,
+   "LOW_IDENTITY": 12,
+   "UNCLASSIFIED": 11
+  },
+  {
+   "targets": "R2A_B_H2O__metabat2.bin.028",
+   "AMBIGUOUS": 0,
+   "COMP_COV_OUTLIER": 3,
+   "DECOY": 9,
+   "GATE_REVERTED": 0,
+   "LOW_COVERAGE": 5,
+   "LOW_IDENTITY": 7,
+   "UNCLASSIFIED": 19
+  },
+  {
+   "targets": "R2A_B_H2O__metabat2.bin.043",
+   "AMBIGUOUS": 2,
+   "COMP_COV_OUTLIER": 0,
+   "DECOY": 9,
+   "GATE_REVERTED": 20,
+   "LOW_COVERAGE": 3,
+   "LOW_IDENTITY": 15,
+   "UNCLASSIFIED": 24
+  }
+ ]
+}

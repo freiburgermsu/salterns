@@ -1,0 +1,10 @@
+{
+ "sample": "R2_A_D1",
+ "pairs_on_rep_95_75": 11503,
+ "gpu_leaf_pairs": 10700,
+ "leaf_in_rep_set": 10379,
+ "leaf_in_rep_share": 0.97,
+ "rep_pairs_unassembled": 10412,
+ "rep_pairs_unassembled_share": 0.9051551769103712,
+ "rep_unassembled_not_leaf": 33
+}

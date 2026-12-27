@@ -1,0 +1,31 @@
+genome	mag	level	clusters	n_add	bp_add	bp_mag	checkm2_model	checkm2_completeness	checkm2_contamination	checkm2_general_completeness	checkm2_specific_completeness	gunc_pass	gunc_css	gunc_level	keep	hq	pool_completeness	pool_contamination	cluster_alone	gate_accepted	d_completeness	d_contamination	d_q	gate_reason	improves
+concoct.bin.090__ctrl	R2A_B_H2O__concoct.bin.090	control		0	0	2754521	general	98.16	0.02	98.16	99.85	True	0.1	class	True	True	98.16	0.02							
+maxbin2.Bin.015__ctrl	R2A_B_H2O__maxbin2.Bin.015	control		0	0	2528254	general	82.32	2.44	82.32	83.64	True	0.39	family	True	False	82.32	2.44							
+maxbin2.Bin.017__ctrl	R2A_B_H2O__maxbin2.Bin.017	control		0	0	1132531	general	93.03	1.96	93.03	85.91	True	0.06	phylum	True	True	93.03	1.96							
+maxbin2.Bin.027__ctrl	R2A_B_H2O__maxbin2.Bin.027	control		0	0	2328428	specific	99.74	0.25	99.85	99.74	True	0.07	family	True	True	99.74	0.25							
+maxbin2.Bin.054_sub__ctrl	R2A_B_H2O__maxbin2.Bin.054_sub	control		0	0	1140444	specific	92.0	0.02	96.68	92.0	True	0.0	kingdom	True	True	92.0	0.02							
+metabat2.bin.004__ctrl	R2A_B_H2O__metabat2.bin.004	control		0	0	2052815	specific	96.66	0.04	98.58	96.66	True	0.36	genus	True	True	96.66	0.04							
+metabat2.bin.016__ctrl	R2A_B_H2O__metabat2.bin.016	control		0	0	1286396	general	83.92	2.03	83.92	80.08	True	0.0	kingdom	True	False	83.92	2.03							
+metabat2.bin.028__ctrl	R2A_B_H2O__metabat2.bin.028	control		0	0	1842589	general	98.59	0.02	98.59	99.43	True	0.18	class	True	True	98.59	0.02							
+metabat2.bin.043__ctrl	R2A_B_H2O__metabat2.bin.043	control		0	0	1494519	specific	65.55	1.44	71.4	65.55	True	0.16	class	True	False	65.55	1.44							
+metabat2.bin.045__ctrl	R2A_B_H2O__metabat2.bin.045	control		0	0	2208431	specific	98.82	0.99	99.28	98.82	True	0.07	phylum	True	True	98.82	0.99							
+metabat2.bin.050__ctrl	R2A_B_H2O__metabat2.bin.050	control		0	0	2347856	specific	97.33	0.0	98.2	97.33	True	0.01	genus	True	True	97.33	0.0							
+maxbin2.Bin.015__plus_c0000	R2A_B_H2O__maxbin2.Bin.015	species	0	828	4811569	2528254	general	94.78	32.67	94.78	96.2	True	0.44	family	False	False	82.32	2.44	c0000 48.26/15.97	False	12.46	30.23	-138.69	contamination +30.23 > 1.0	False
+maxbin2.Bin.017__plus_c0791	R2A_B_H2O__maxbin2.Bin.017	species	791	2	3292	1132531	general	93.03	1.96	93.03	85.93	True	0.06	phylum	True	True	93.03	1.96	c0791 6.38/0.0	True	0.0	0.0	0.0	accepted	False
+maxbin2.Bin.017__plus_c0834	R2A_B_H2O__maxbin2.Bin.017	species	834	8	17774	1132531	general	93.01	2.05	93.01	85.21	True	0.07	phylum	True	True	93.03	1.96	c0834 4.75/0.0	True	-0.02	0.09	-0.47	accepted	False
+maxbin2.Bin.017__plus_c0791_c0834	R2A_B_H2O__maxbin2.Bin.017	species	791;834	10	21066	1132531	general	93.01	2.05	93.01	85.23	True	0.07	phylum	True	True	93.03	1.96	c0791 6.38/0.0; c0834 4.75/0.0	True	-0.02	0.09	-0.47	accepted	False
+maxbin2.Bin.054_sub__plus_c0047	R2A_B_H2O__maxbin2.Bin.054_sub	species	47	35	99555	1140444	specific	93.15	3.36	96.84	93.15	True	0.0	kingdom	True	True	92.0	0.02	c0047 5.04/0.03	False	1.15	3.34	-15.55	contamination +3.34 > 1.0	False
+metabat2.bin.028__plus_c0043	R2A_B_H2O__metabat2.bin.028	species	43	43	144631	1842589	general	98.13	0.72	98.13	95.16	True	0.29	class	True	True	98.59	0.02	c0043 4.78/0.0	True	-0.46	0.7	-3.96	accepted	False
+metabat2.bin.043__plus_c0037	R2A_B_H2O__metabat2.bin.043	species	37	73	234632	1494519	specific	68.88	4.05	79.15	68.88	False	0.81	phylum	False	False	65.55	1.44	c0037 6.96/0.04	False	3.33	2.61	-9.72	contamination +2.61 > 1.0; GUNC pass True -> False	False
+concoct.bin.090__plus_c0186	R2A_B_H2O__concoct.bin.090	genus	186	24	113276	2754521	general	97.94	0.05	97.94	99.66	True	0.12	class	True	True	98.16	0.02	c0186 4.43/0.01	True	-0.22	0.03	-0.37	accepted	False
+maxbin2.Bin.015__plus_c0026	R2A_B_H2O__maxbin2.Bin.015	genus	26	214	876781	2528254	general	88.44	24.93	88.44	90.16	True	0.38	family	False	False	82.32	2.44	c0026 29.38/3.78	False	6.12	22.49	-106.33	contamination +22.49 > 1.0	False
+maxbin2.Bin.017__plus_c0005	R2A_B_H2O__maxbin2.Bin.017	genus	5	166	478715	1132531	general	92.75	24.19	92.75	89.93	True	0.08	phylum	False	False	93.03	1.96	c0005 24.59/2.44	False	-0.28	22.23	-111.43	contamination +22.23 > 1.0	False
+maxbin2.Bin.027__plus_c0046	R2A_B_H2O__maxbin2.Bin.027	genus	46	86	627542	2328428	general	99.52	3.48	99.52	99.89	True	0.4	class	True	True	99.74	0.25	c0046 14.91/1.01	False	0.15	3.23	-16.0	contamination +3.23 > 1.0	False
+metabat2.bin.004__plus_c0041	R2A_B_H2O__metabat2.bin.004	genus	41	37	79017	2052815	specific	99.89	0.68	100.0	99.89	True	0.4	genus	True	True	96.66	0.04	c0041 3.9/0.04	True	3.23	0.64	0.03	accepted	True
+metabat2.bin.016__plus_c0141	R2A_B_H2O__metabat2.bin.016	genus	141	33	152492	1286396	general	84.67	8.87	84.67	77.45	True	0.0	kingdom	True	False	83.92	2.03	c0141 5.36/0.0	False	0.75	6.84	-33.45	contamination +6.84 > 1.0	False
+metabat2.bin.043__plus_c0018	R2A_B_H2O__metabat2.bin.043	genus	18	106	269038	1494519	specific	67.94	4.03	71.05	67.94	True	0.4	family	True	False	65.55	1.44	c0018 7.39/0.25	False	2.39	2.59	-10.56	contamination +2.59 > 1.0	False
+metabat2.bin.045__plus_c0021	R2A_B_H2O__metabat2.bin.045	genus	21	120	264544	2208431	general	99.05	8.95	99.05	95.62	True	0.13	phylum	True	False	98.82	0.99	c0021 10.02/0.01	False	-3.2	7.96	-43.0	contamination +7.96 > 1.0; completeness -3.20 < -2.0 and Q -43.00 < 0	False
+metabat2.bin.050__plus_c0160	R2A_B_H2O__metabat2.bin.050	genus	160	20	64494	2347856	specific	95.72	0.08	98.2	95.72	True	0.01	genus	True	True	97.33	0.0	c0160 3.67/0.01	True	-1.61	0.08	-2.01	accepted	False
+maxbin2.Bin.015__plus_c0000_c0026	R2A_B_H2O__maxbin2.Bin.015	species+genus	0;26	1042	5688350	2528254	general	94.8	46.7	94.8	90.66	True	0.43	family	False	False	82.32	2.44	c0000 48.26/15.97; c0026 29.38/3.78	False	12.48	44.26	-208.82	contamination +44.26 > 1.0	False
+maxbin2.Bin.017__plus_c0791_c0834_c0005	R2A_B_H2O__maxbin2.Bin.017	species+genus	791;834;5	176	499781	1132531	general	92.73	24.28	92.73	89.31	True	0.09	phylum	False	False	93.03	1.96	c0791 6.38/0.0; c0834 4.75/0.0; c0005 24.59/2.44	False	-0.3	22.32	-111.9	contamination +22.32 > 1.0	False
+metabat2.bin.043__plus_c0037_c0018	R2A_B_H2O__metabat2.bin.043	species+genus	37;18	179	503670	1494519	general	80.97	6.23	80.97	71.58	False	0.75	phylum	False	False	65.55	1.44	c0037 6.96/0.04; c0018 7.39/0.25	False	6.03	4.79	-17.92	contamination +4.79 > 1.0; GUNC pass True -> False	False
