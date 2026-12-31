@@ -170,12 +170,24 @@ put("abstract", 18, "replace",
     f"of {q.min():.0f}–{q.max():.0f} mmol g⁻¹ h⁻¹.",
     "per-gram framing; the Abstract states yields and required rates, the inference is in the P18 and P100 comments",
     mirror_index=19)
-put("p18_comment", 18, "comment", "a primary methanogenic substrate",
-    f"Review (2026-11-24): per gram of biomass formed, methylphosphonate assimilation releases about {fold:,.0f}-fold less "
-    "methane than methylotrophic methanogenesis (Figure 7), and the measured emissions would need the MPn consumers to "
-    "double every minutes to hours. The models therefore do not support methylphosphonate as the primary substrate "
-    "unless MPn is degraded well beyond assimilatory phosphorus demand, which they do not represent. Consider "
-    "'a' instead of 'a primary' unless the in vitro data alone carry 'primary'.", "Abstract claim", mirror_index=19)
+# 2026-12-25: the P18 and P24 'primary methanogenic substrate' claims become tracked replacements (they were comments
+# only, so the accepted view contradicted the rewritten Conclusions, P98/P100). Asked of Andrew's fourth-year-review
+# deck session (presentations/4th_year_review/SOURCE_CORRECTIONS.md section 3); the reasoning stays as a comment on the
+# undeleted text just before each replacement.
+put("p18_comment", 18, "replace", "a primary methanogenic substrate in these environments",
+    "a methanogenic substrate in these environments, although at equal growth rates most of the methane is attributed "
+    "to methylotrophic methanogenesis, with methylphosphonate degradation a secondary source",
+    "Abstract claim, aligned with the Conclusions (P98, P100)", mirror_index=19)
+put("p18_note", 18, "comment", "which supports the role of methylphosphonate being ",
+    f"Review (2026-11-24; made a tracked replacement 2026-12-25): per gram of biomass formed, methylphosphonate "
+    f"assimilation releases about {fold:,.0f}-fold less methane than methylotrophic methanogenesis (Figure 7), and the "
+    "measured emissions would need the MPn consumers to double every minutes to hours. The models therefore do not "
+    "support methylphosphonate as the primary substrate unless MPn is degraded well beyond assimilatory phosphorus "
+    "demand, which they do not represent; 'primary' is replaced to agree with the Conclusions. Two points for the "
+    "authors: the Abstract is now above the 150–250 words of its heading, and 'methylphosphonic acid increases methane "
+    "production' is stronger than the Results (P65), where the MPn-acid microcosms tended to produce the most methane "
+    "but not significantly more than the controls.",
+    "Abstract claim", mirror_index=19)
 p35 = next(e for e in base["edits"] if e["paragraph"] == 35 and e["kind"] == "replace_paragraph")
 put("p35", 35, "replace_paragraph", p35["old"],
     p35["new"] + " The model of the only *mcrA*-carrying species among the MAGs (*Methanolobus*.1) grew by converting "
@@ -370,14 +382,19 @@ put("p96_unassembled", 96, "insert_before", "The unrestored systems are relative
     "doubling times required of each guild by about these factors but does not change the conclusions of the models "
     "(Figure 7b). ",
     "why the unbinned fraction is large (assembly-limited), and the read-based guild abundance")
-put("p24_comment", 24, "comment", "converged on methylphosphonate being the primary methanogenic substrate",
-    "Review (2026-11-24): as for the Abstract (P18) and the Conclusions (P100), the models do not support 'primary'. Per "
-    f"gram of biomass formed, methylphosphonate assimilation releases about {fold:,.0f}-fold less methane than "
-    "methylotrophic methanogenesis (Figure 7), and the reads carry mcrA of several methylotrophic methanogens besides "
-    "Methanolobus. Consider 'converged on methylphosphonate as a methanogenic substrate, alongside methylotrophic "
-    "methanogenesis'. The paragraph's last sentence is unfinished ('...revealing that restoration efforts should').",
-    "Introduction claim (Andrew's 2026-11-23 rewrite of P24)")
-NEW["p24_comment"]["min_mirror"] = "2026-11-24"                  # the anchor exists only from the 11-23 rewrite on
+put("p24_comment", 24, "replace", "converged on methylphosphonate being the primary methanogenic substrate",
+    "converged on methylotrophic methanogenesis as the main source of the methane, with methylphosphonate degradation a "
+    "secondary source", "Introduction claim (Andrew's 2026-11-23 rewrite of P24), aligned with the Conclusions")
+put("p24_note", 24, "comment", "These diverse perspectives of this hypersaline microbiome ",
+    "Review (2026-11-24; made a tracked replacement 2026-12-25): as for the Abstract (P18) and the Conclusions (P100), "
+    f"the models do not support 'primary'. Per gram of biomass formed, methylphosphonate assimilation releases about "
+    f"{fold:,.0f}-fold less methane than methylotrophic methanogenesis (Figure 7), and the reads carry mcrA of several "
+    "methylotrophic methanogens besides Methanolobus. The paragraph's last sentence is unfinished ('...revealing that "
+    "restoration efforts should').", "Introduction claim (Andrew's 2026-11-23 rewrite of P24)")
+for _k in ("p24_comment", "p24_note"):
+    NEW[_k]["min_mirror"] = "2026-11-24"                         # the anchor exists only from the 11-23 rewrite on
+for _k in ("p18_comment", "p18_note", "p24_comment", "p24_note"):
+    NEW[_k]["date"] = "2026-12-25T00:00:00Z"
 put("p36_comment", 36, "comment", "The MAG-derived models were subjected",
     "2026 models (reassembly_2026/modelling_2026/models/README.md). Built with ModelSEEDpy (fork sync-cshenry-main "
     "311f720) on the curated templates of modelling_2026/templates/; RAST (arm A) won the pre-registered annotation "

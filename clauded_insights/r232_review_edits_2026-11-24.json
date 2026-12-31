@@ -313,13 +313,13 @@
   },
   {
    "paragraph": 18,
-   "kind": "comment",
-   "old": "a primary methanogenic substrate",
-   "new": "Review (2026-11-24): per gram of biomass formed, methylphosphonate assimilation releases about 2,900-fold less methane than methylotrophic methanogenesis (Figure 7), and the measured emissions would need the MPn consumers to double every minutes to hours. The models therefore do not support methylphosphonate as the primary substrate unless MPn is degraded well beyond assimilatory phosphorus demand, which they do not represent. Consider 'a' instead of 'a primary' unless the in vitro data alone carry 'primary'.",
-   "rationale": "Abstract claim",
+   "kind": "replace",
+   "old": "a primary methanogenic substrate in these environments",
+   "new": "a methanogenic substrate in these environments, although at equal growth rates most of the methane is attributed to methylotrophic methanogenesis, with methylphosphonate degradation a secondary source",
+   "rationale": "Abstract claim, aligned with the Conclusions (P98, P100)",
    "sources": "reassembly_2026/modelling_2026/simulations/{per_gram_yields,specific_rates}.tsv (per_gram_yields.py, specific_rates.py); models/methanogen/CURATION.md; community_eval/methanogen_test_curated.tsv; reassembly_2026/read_markers/README.md (read-based guild abundance)",
    "origin": "modelling_2026_per_gram",
-   "date": "2026-11-24T00:00:00Z",
+   "date": "2026-12-25T00:00:00Z",
    "mirror_index": 19
   },
   {
@@ -381,6 +381,17 @@
    "sources": "reassembly_2026/modelling_2026/simulations/consistent_basis_final.json (consistent_basis_final.py; fluxes from simulate_guilds.py on TF); models: reassembly_2026/modelling_2026/models/README.md, models_summary.tsv",
    "origin": "modelling_2026",
    "date": "2026-11-23T00:00:00Z"
+  },
+  {
+   "paragraph": 18,
+   "kind": "comment",
+   "old": "which supports the role of methylphosphonate being ",
+   "new": "Review (2026-11-24; made a tracked replacement 2026-12-25): per gram of biomass formed, methylphosphonate assimilation releases about 2,900-fold less methane than methylotrophic methanogenesis (Figure 7), and the measured emissions would need the MPn consumers to double every minutes to hours. The models therefore do not support methylphosphonate as the primary substrate unless MPn is degraded well beyond assimilatory phosphorus demand, which they do not represent; 'primary' is replaced to agree with the Conclusions. Two points for the authors: the Abstract is now above the 150–250 words of its heading, and 'methylphosphonic acid increases methane production' is stronger than the Results (P65), where the MPn-acid microcosms tended to produce the most methane but not significantly more than the controls.",
+   "rationale": "Abstract claim",
+   "sources": "reassembly_2026/modelling_2026/simulations/{per_gram_yields,specific_rates}.tsv (per_gram_yields.py, specific_rates.py); models/methanogen/CURATION.md; community_eval/methanogen_test_curated.tsv; reassembly_2026/read_markers/README.md (read-based guild abundance)",
+   "origin": "modelling_2026_per_gram",
+   "date": "2026-12-25T00:00:00Z",
+   "mirror_index": 19
   },
   {
    "paragraph": 36,
@@ -484,13 +495,24 @@
   },
   {
    "paragraph": 24,
-   "kind": "comment",
+   "kind": "replace",
    "old": "converged on methylphosphonate being the primary methanogenic substrate",
-   "new": "Review (2026-11-24): as for the Abstract (P18) and the Conclusions (P100), the models do not support 'primary'. Per gram of biomass formed, methylphosphonate assimilation releases about 2,900-fold less methane than methylotrophic methanogenesis (Figure 7), and the reads carry mcrA of several methylotrophic methanogens besides Methanolobus. Consider 'converged on methylphosphonate as a methanogenic substrate, alongside methylotrophic methanogenesis'. The paragraph's last sentence is unfinished ('...revealing that restoration efforts should').",
+   "new": "converged on methylotrophic methanogenesis as the main source of the methane, with methylphosphonate degradation a secondary source",
+   "rationale": "Introduction claim (Andrew's 2026-11-23 rewrite of P24), aligned with the Conclusions",
+   "sources": "reassembly_2026/modelling_2026/simulations/{per_gram_yields,specific_rates}.tsv (per_gram_yields.py, specific_rates.py); models/methanogen/CURATION.md; community_eval/methanogen_test_curated.tsv; reassembly_2026/read_markers/README.md (read-based guild abundance)",
+   "origin": "modelling_2026_per_gram",
+   "date": "2026-12-25T00:00:00Z",
+   "min_mirror": "2026-11-24"
+  },
+  {
+   "paragraph": 24,
+   "kind": "comment",
+   "old": "These diverse perspectives of this hypersaline microbiome ",
+   "new": "Review (2026-11-24; made a tracked replacement 2026-12-25): as for the Abstract (P18) and the Conclusions (P100), the models do not support 'primary'. Per gram of biomass formed, methylphosphonate assimilation releases about 2,900-fold less methane than methylotrophic methanogenesis (Figure 7), and the reads carry mcrA of several methylotrophic methanogens besides Methanolobus. The paragraph's last sentence is unfinished ('...revealing that restoration efforts should').",
    "rationale": "Introduction claim (Andrew's 2026-11-23 rewrite of P24)",
    "sources": "reassembly_2026/modelling_2026/simulations/{per_gram_yields,specific_rates}.tsv (per_gram_yields.py, specific_rates.py); models/methanogen/CURATION.md; community_eval/methanogen_test_curated.tsv; reassembly_2026/read_markers/README.md (read-based guild abundance)",
    "origin": "modelling_2026_per_gram",
-   "date": "2026-11-24T00:00:00Z",
+   "date": "2026-12-25T00:00:00Z",
    "min_mirror": "2026-11-24"
   }
  ],
