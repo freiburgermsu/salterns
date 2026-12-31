@@ -1,0 +1,35 @@
+{
+ "document": "1idf01km9tbuGXXXMU4Hw7BvU0UGpdX2BgShv7BVHcTw",
+ "date": "2026-12-30",
+ "time_CST": "about 10:45 PM",
+ "account": "A. Freiburger (commenter; SUGGEST mode)",
+ "approved_by": "Andrew, 2026-12-30 (\"yes to all 3\")",
+ "revision_before": "AIABs5_MTLs-qLftvp3yyS1MRfGJH6OdORydV8BsSlnM0wDEMUBMCpmUDMfYdWm8pf7jwTXmTlkceS2HVu08DA",
+ "revision_after": "AIABs58EjeOx35fjnmJkKB8P2IH8Kn6Ua5iMOR3lH7S61oAbtqFe4c3RWeuvgH_dlNRt2USHHzclew-F463skQ",
+ "doc_modified_before": "2026-12-01T05:12:24Z (the 2026-11-30 batch; no edits by others since)",
+ "ops": [
+  {
+   "key": "p18_primary",
+   "anchor": "which supports the role of methylphosphonate being",
+   "kind": "replace",
+   "old": "a primary methanogenic substrate in these environments",
+   "new": "a methanogenic substrate in these environments, although at equal growth rates most of the methane is attributed to methylotrophic methanogenesis, with methylphosphonate degradation a secondary source",
+   "expect": "being a methanogenic substrate in these environments, although at equal growth rates most of the methane is attributed to methylotrophic methanogenesis, with methylphosphonate degradation a secondary source."
+  },
+  {
+   "key": "p24_primary",
+   "anchor": "These diverse perspectives of this hypersaline microbiome",
+   "kind": "replace",
+   "old": "converged on methylphosphonate being the primary methanogenic substrate",
+   "new": "converged on methylotrophic methanogenesis as the main source of the methane, with methylphosphonate degradation a secondary source",
+   "expect": "microbiome converged on methylotrophic methanogenesis as the main source of the methane, with methylphosphonate degradation a secondary source, revealing that"
+  }
+ ],
+ "tool": "tools/text_delta.py plan/verify on fresh Docs API reads",
+ "suggestion_ids": {
+  "p18_primary": "suggest.brqczii4inf6",
+  "p24_primary": "suggest.rqpnbtbdw1tq"
+ },
+ "verified": "text_delta.py verify OK on a read after the update; base text unchanged; proposed text +206 characters",
+ "review_commit": "33c9b72"
+}
